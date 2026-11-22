@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.zip
+*.bz2
+python/output/raw_html/
+spark_lucene/input/
+spark_lucene/output/wiki_games.txt
+spark_lucene/output/lucene_index/

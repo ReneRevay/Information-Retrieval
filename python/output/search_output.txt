@@ -1,0 +1,225 @@
+Query: multiplayer 0,00 2026
+TF: custom | IDF: custom | Operator: AND | Top: 10
+------------------------------------------------------------
+1. MapleStory M
+   App ID: 3969080 | Score: 16.9563
+   Release date: 18 Mar, 2026 | Price: 0,00 | Reviews: mixed
+   Publishers: NEXON | Developers: NEXON
+   Genres: Adventure|Casual|Massively Multiplayer|RPG|Free To Play
+   Tags: Adventure|Casual|RPG|MMORPG|Massively Multiplayer|2D Platformer|2D|Anime|PvE|Free to Play|Co-op|Multiplayer|Singleplayer
+
+2. Feudums
+   App ID: 2241100 | Score: 16.8995
+   Release date: 2026 | Price: 0,00 | Reviews: 
+   Publishers: Kalamona Studios | Developers: Kalamona Studios
+   Genres: Massively Multiplayer|RPG|Simulation|Strategy|Free To Play
+   Tags: Asynchronous Multiplayer|4X|Grand Strategy|Simulation|Medieval|Sandbox|Political Sim|Strategy|Replay Value|PvP|Diplomacy|Massively Multiplayer|Wargame|Moddable|Hex Grid|Turn-Based Strategy|Management|Hand-drawn|Economy|Board Game
+
+3. Fishing Planet
+   App ID: 380600 | Score: 16.8995
+   Release date: 11 Aug, 2015 | Price: 0,00 | Reviews: positive
+   Publishers: Fishing Planet LLC | Developers: Fishing Planet LLC
+   Genres: Massively Multiplayer|Simulation|Sports|Free To Play
+   Tags: Fishing|Free to Play|Multiplayer|Simulation|Relaxing|Sports|Realistic|Massively Multiplayer|Co-op|First-Person|Open World|Online Co-Op|Singleplayer|VR|Adventure|Family Friendly|Casual|Action|MMORPG|Farming Sim
+
+4. 非凡仙途
+   App ID: 4511370 | Score: 16.8995
+   Release date: 2 Apr, 2026 | Price: 0,00 | Reviews: positive
+   Publishers: Bee Studio | Developers: Bee Studio
+   Genres: Action|Adventure|Casual|Massively Multiplayer|RPG|Strategy|Free To Play
+   Tags: Strategy|Casual|Card Game|Adventure|Action|RPG|2D|Multiplayer|Asynchronous Multiplayer|2D Fighter|Action-Adventure|Free to Play|Roguelike|2D Platformer|Card Battler|Massively Multiplayer|Combat|Roguelite|Cartoon|Cute
+
+5. A.V.A Global
+   App ID: 1473480 | Score: 16.3631
+   Release date: 23 Aug, 2022 | Price: 0,00 | Reviews: mixed
+   Publishers: Valiant | Developers: Valiant
+   Genres: Action|Massively Multiplayer|Free To Play
+   Tags: FPS|Free to Play|PvP|Shooter|Competitive|First-Person|Multiplayer|Action|Military|Sniper|Singleplayer|Massively Multiplayer|Sexual Content|Violent|PvE|Online Co-Op|Co-op|Co-op Campaign|Strategy|Zombies
+
+6. STALZONE
+   App ID: 1818450 | Score: 16.3631
+   Release date: 9 Dec, 2022 | Price: 0,00 | Reviews: mixed
+   Publishers: EXBO | Developers: EXBO
+   Genres: Action|Massively Multiplayer|RPG|Free To Play
+   Tags: Extraction Shooter|Online Co-Op|Open World|MMORPG|Post-apocalyptic|Free to Play|FPS|Survival|PvE|PvP|Multiplayer|Shooter|Action|Looter Shooter|Massively Multiplayer|Combat|RPG|Story Rich|Tactical|Team-Based
+
+7. World of Tanks: HEAT
+   App ID: 2100280 | Score: 16.3631
+   Release date: 25 May, 2026 | Price: 0,00 | Reviews: mixed
+   Publishers: Wargaming Group Limited | Developers: Wargaming Group Limited
+   Genres: Action|Casual|Massively Multiplayer|Simulation|Free To Play
+   Tags: Free to Play|Shooter|Multiplayer|Tanks|Hero Shooter|PvP|Action|Military|Combat|Vehicular Combat|Team-Based|3D|Massively Multiplayer|Third-Person Shooter|Competitive|Alternate History|Class-Based|Sci-fi|Cold War|Tactical
+
+8. Global Strike
+   App ID: 2322660 | Score: 16.3631
+   Release date: 7 May, 2023 | Price: 0,00 | Reviews: mixed
+   Publishers: Quzhou Wooduan Network Technologies Ltd.|STARCORE NEXUS | Developers: Quzhou Wooduan Network Technologies Ltd.
+   Genres: Action|Massively Multiplayer|Free To Play
+   Tags: Free to Play|FPS|Action|Massively Multiplayer|PvP|Shooter|3D|Zombies|Multiplayer|Online Co-Op|First-Person|MOBA|3D Platformer|Realistic|Tactical|Hack and Slash|Co-op|Adventure|Wargame|War
+
+9. Sky: Children of the Light
+   App ID: 2325290 | Score: 16.3631
+   Release date: 10 Apr, 2024 | Price: 0,00 | Reviews: positive
+   Publishers: thatgamecompany | Developers: thatgamecompany
+   Genres: Adventure|Casual|Indie|Massively Multiplayer|RPG|Free To Play|Early Access
+   Tags: Early Access|Multiplayer|Cozy|Open World|Exploration|Adventure|Cute|Online Co-Op|Atmospheric|Massively Multiplayer|Wholesome|Emotional|Puzzle|Character Customization|Fantasy|Casual|Family Friendly|Stylized|Sandbox|Puzzle Platformer
+
+10. ONE PIECE Bounty Rush
+   App ID: 2918150 | Score: 16.3631
+   Release date: 23 Sep, 2024 | Price: 0,00 | Reviews: mixed
+   Publishers: Bandai Namco Entertainment Inc. | Developers: SEGA
+   Genres: Action|Free To Play
+   Tags: Action|Free to Play|Anime|Multiplayer|3D Fighter|PvP|Online Co-Op|Controller|Fighting|Pirates|Co-op|Singleplayer|Combat|Fantasy|Open World|Massively Multiplayer|Local Co-Op|Split Screen|Third Person|MOBA
+
+============================================================
+
+Query: multiplayer 0,00 2026
+TF: max | IDF: custom | Operator: AND | Top: 10
+------------------------------------------------------------
+1. Tyr
+   App ID: 2445260 | Score: 19.8098
+   Release date: 2 Sep, 2026 | Price: 0,00 | Reviews: positive
+   Publishers: Stoke Games | Developers: Stoke Games
+   Genres: Action|Indie|Strategy|Free To Play|Early Access
+   Tags: Action|Free to Play|Indie|Tanks|Strategy|Early Access|Vehicular Combat|Team-Based|PvP|Futuristic|Multiplayer|Tactical|Shooter|Third Person|3D|Military|Third-Person Shooter|Sci-fi|Stylized|Mechs
+
+2. 三国群英传之英雄传奇
+   App ID: 4897880 | Score: 19.8098
+   Release date: 17 Sep, 2026 | Price: 0,00 | Reviews: positive
+   Publishers: 三国群英传之英雄传奇 | Developers: 三国群英传之英雄传奇
+   Genres: Action|Indie|Massively Multiplayer|RPG|Free To Play
+   Tags: Loot|Wuxia|Combat|MMORPG|Exploration|Open World|Historical|Xianxia|Action|Martial Arts|Sandbox|Adventure|Hack and Slash|Massively Multiplayer|Atmospheric|Action RPG|CRPG|Swordplay|Relaxing|Idler
+
+3. 厕所大作战
+   App ID: 4757580 | Score: 19.5623
+   Release date: 17 Jul, 2026 | Price: 0,00 | Reviews: not_enough_reviews
+   Publishers: 冰火工作室 | Developers: 冰火工作室
+   Genres: Casual|Indie|Strategy|Free To Play
+   Tags: Casual|Strategy|MOBA|Combat Racing|3D|Cartoon|Cartoony|Cute|Stylized|Animals|Zoo|Foxes|Free to Play|Indie|Dogs|Cats|Physics|PvP|Multiplayer
+
+4. 非凡仙途
+   App ID: 4511370 | Score: 18.8966
+   Release date: 2 Apr, 2026 | Price: 0,00 | Reviews: positive
+   Publishers: Bee Studio | Developers: Bee Studio
+   Genres: Action|Adventure|Casual|Massively Multiplayer|RPG|Strategy|Free To Play
+   Tags: Strategy|Casual|Card Game|Adventure|Action|RPG|2D|Multiplayer|Asynchronous Multiplayer|2D Fighter|Action-Adventure|Free to Play|Roguelike|2D Platformer|Card Battler|Massively Multiplayer|Combat|Roguelite|Cartoon|Cute
+
+5. Blood Strike
+   App ID: 3199170 | Score: 18.7110
+   Release date: 13 Mar, 2025 | Price: 0,00 | Reviews: positive
+   Publishers: NetEase Games | Developers: NetEase Games
+   Genres: Action|Adventure|Massively Multiplayer|Racing|RPG|Strategy|Free To Play
+   Tags: Free to Play|Action|FPS|Battle Royale|Shooter|Multiplayer|Hero Shooter|Massively Multiplayer|Adventure|Strategy|Survival|PvP|Controller|First-Person|Third Person|Co-op|Early Access|Gore|Nudity|Sexual Content
+
+6. Stellar Odyssey
+   App ID: 4629900 | Score: 18.7110
+   Release date: 7 Aug, 2026 | Price: 0,00 | Reviews: mixed
+   Publishers: Stellar Games | Developers: Stellar Games
+   Genres: Casual|Indie|Massively Multiplayer|RPG|Free To Play
+   Tags: Idler|Incremental|Text-Based|Space|MMORPG|Economy|Trading|Resource Management|Crafting|Combat|Automation|Mining|Massively Multiplayer|Asynchronous Multiplayer|PvE|Minimalist|2D|Free to Play|Casual|RPG
+
+7. 三國鼎立Online Remastered
+   App ID: 4770830 | Score: 18.7110
+   Release date: 11 Aug, 2026 | Price: 0,00 | Reviews: mixed
+   Publishers: Chinesegamer | Developers: Chinesegamer
+   Genres: Massively Multiplayer|Free To Play
+   Tags: Strategy|RPG|MMORPG|Turn-Based Strategy|Board Game|Massively Multiplayer|Strategy RPG|Tactical RPG|CRPG|2D|Free to Play|War|Tactical|Turn-Based Tactics|Turn-Based Combat|Multiplayer
+
+8. 一把菜刀打天下
+   App ID: 4501680 | Score: 18.5253
+   Release date: 2 Sep, 2026 | Price: 0,00 | Reviews: positive
+   Publishers: 社會菜刀 | Developers: 社會菜刀
+   Genres: Action|Adventure|Casual|Indie|Massively Multiplayer|RPG|Free To Play
+   Tags: Wuxia|Loot|Retro|Adventure|Hack and Slash|RPG|Action|Funny|Idler|Action RPG|Massively Multiplayer|Exploration|Cute|Comedy|Fantasy|Casual|Free to Play|Relaxing|Early Access|Co-op
+
+9. EasyCraft
+   App ID: 4671960 | Score: 18.4501
+   Release date: 4 Oct, 2026 | Price: 0,00 | Reviews: 
+   Publishers: 个人 | Developers: idiot
+   Genres: Free To Play|Design & Illustration|Utilities|Early Access
+   Tags: Free to Play|Early Access|Design & Illustration|Utilities|Multiplayer|Funny|VR
+
+10. Blindfire
+   App ID: 2854480 | Score: 18.3397
+   Release date: 7 May, 2026 | Price: 0,00 | Reviews: mixed
+   Publishers: Double Eleven | Developers: Double Eleven
+   Genres: Action|Free To Play
+   Tags: FPS|PvP|Competitive|Shooter|Character Customization|3D|First-Person|Cyberpunk|Team-Based|Action|Colorful|Stylized|Dystopian |Destruction|Futuristic|Multiplayer|Online Co-Op|Fast-Paced|Co-op|Early Access
+
+============================================================
+
+Query: multiplayer 0,00 2026
+TF: log | IDF: prob_idf | Operator: AND | Top: 10
+------------------------------------------------------------
+1. MapleStory M
+   App ID: 3969080 | Score: 24.3079
+   Release date: 18 Mar, 2026 | Price: 0,00 | Reviews: mixed
+   Publishers: NEXON | Developers: NEXON
+   Genres: Adventure|Casual|Massively Multiplayer|RPG|Free To Play
+   Tags: Adventure|Casual|RPG|MMORPG|Massively Multiplayer|2D Platformer|2D|Anime|PvE|Free to Play|Co-op|Multiplayer|Singleplayer
+
+2. Feudums
+   App ID: 2241100 | Score: 24.0892
+   Release date: 2026 | Price: 0,00 | Reviews: 
+   Publishers: Kalamona Studios | Developers: Kalamona Studios
+   Genres: Massively Multiplayer|RPG|Simulation|Strategy|Free To Play
+   Tags: Asynchronous Multiplayer|4X|Grand Strategy|Simulation|Medieval|Sandbox|Political Sim|Strategy|Replay Value|PvP|Diplomacy|Massively Multiplayer|Wargame|Moddable|Hex Grid|Turn-Based Strategy|Management|Hand-drawn|Economy|Board Game
+
+3. Fishing Planet
+   App ID: 380600 | Score: 24.0892
+   Release date: 11 Aug, 2015 | Price: 0,00 | Reviews: positive
+   Publishers: Fishing Planet LLC | Developers: Fishing Planet LLC
+   Genres: Massively Multiplayer|Simulation|Sports|Free To Play
+   Tags: Fishing|Free to Play|Multiplayer|Simulation|Relaxing|Sports|Realistic|Massively Multiplayer|Co-op|First-Person|Open World|Online Co-Op|Singleplayer|VR|Adventure|Family Friendly|Casual|Action|MMORPG|Farming Sim
+
+4. 非凡仙途
+   App ID: 4511370 | Score: 24.0892
+   Release date: 2 Apr, 2026 | Price: 0,00 | Reviews: positive
+   Publishers: Bee Studio | Developers: Bee Studio
+   Genres: Action|Adventure|Casual|Massively Multiplayer|RPG|Strategy|Free To Play
+   Tags: Strategy|Casual|Card Game|Adventure|Action|RPG|2D|Multiplayer|Asynchronous Multiplayer|2D Fighter|Action-Adventure|Free to Play|Roguelike|2D Platformer|Card Battler|Massively Multiplayer|Combat|Roguelite|Cartoon|Cute
+
+5. SEGA FOOTBALL CLUB CHAMPIONS
+   App ID: 3271000 | Score: 23.9329
+   Release date: 21 Jan, 2026 | Price: 0,00 | Reviews: 
+   Publishers: SEGA | Developers: SEGA
+   Genres: Simulation|Sports|Free To Play
+   Tags: Football (Soccer)|Management|Sports|Tactical|Simulation|Free to Play|Team-Based|Singleplayer|PvP|Asynchronous Multiplayer|Realistic|Character Customization|Economy|Modern|PvE|Capitalism|Multiplayer|Time Management|Resource Management|Controller
+
+6. Aniimo
+   App ID: 4126040 | Score: 23.9329
+   Release date: 15 Sep, 2026 | Price: 0,00 | Reviews: positive
+   Publishers: Pawprint Studio | Developers: Pawprint Studio
+   Genres: Action|Adventure|Massively Multiplayer|RPG|Simulation|Strategy|Free To Play
+   Tags: Open World|Creature Collector|Multiplayer|Adventure|Exploration|RPG|Collectathon|Online Co-Op|Co-op|Cute|PvP|Artificial Intelligence|Story Rich|PvE|Building|Singleplayer|Fantasy|Combat|Free to Play|Action
+
+7. A.V.A Global
+   App ID: 1473480 | Score: 23.8231
+   Release date: 23 Aug, 2022 | Price: 0,00 | Reviews: mixed
+   Publishers: Valiant | Developers: Valiant
+   Genres: Action|Massively Multiplayer|Free To Play
+   Tags: FPS|Free to Play|PvP|Shooter|Competitive|First-Person|Multiplayer|Action|Military|Sniper|Singleplayer|Massively Multiplayer|Sexual Content|Violent|PvE|Online Co-Op|Co-op|Co-op Campaign|Strategy|Zombies
+
+8. STALZONE
+   App ID: 1818450 | Score: 23.8231
+   Release date: 9 Dec, 2022 | Price: 0,00 | Reviews: mixed
+   Publishers: EXBO | Developers: EXBO
+   Genres: Action|Massively Multiplayer|RPG|Free To Play
+   Tags: Extraction Shooter|Online Co-Op|Open World|MMORPG|Post-apocalyptic|Free to Play|FPS|Survival|PvE|PvP|Multiplayer|Shooter|Action|Looter Shooter|Massively Multiplayer|Combat|RPG|Story Rich|Tactical|Team-Based
+
+9. World of Tanks: HEAT
+   App ID: 2100280 | Score: 23.8231
+   Release date: 25 May, 2026 | Price: 0,00 | Reviews: mixed
+   Publishers: Wargaming Group Limited | Developers: Wargaming Group Limited
+   Genres: Action|Casual|Massively Multiplayer|Simulation|Free To Play
+   Tags: Free to Play|Shooter|Multiplayer|Tanks|Hero Shooter|PvP|Action|Military|Combat|Vehicular Combat|Team-Based|3D|Massively Multiplayer|Third-Person Shooter|Competitive|Alternate History|Class-Based|Sci-fi|Cold War|Tactical
+
+10. Global Strike
+   App ID: 2322660 | Score: 23.8231
+   Release date: 7 May, 2023 | Price: 0,00 | Reviews: mixed
+   Publishers: Quzhou Wooduan Network Technologies Ltd.|STARCORE NEXUS | Developers: Quzhou Wooduan Network Technologies Ltd.
+   Genres: Action|Massively Multiplayer|Free To Play
+   Tags: Free to Play|FPS|Action|Massively Multiplayer|PvP|Shooter|3D|Zombies|Multiplayer|Online Co-Op|First-Person|MOBA|3D Platformer|Realistic|Tactical|Hack and Slash|Co-op|Adventure|Wargame|War
+
+============================================================
+

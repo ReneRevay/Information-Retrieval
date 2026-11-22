@@ -1,0 +1,225 @@
+Query: co-op horror positive
+TF: max | IDF: idf | Operator: AND | Top: 10
+------------------------------------------------------------
+1. Ready or Not
+   App ID: 1144200 | Score: 2.0912
+   Release date: 13 Dec, 2023 | Price: 24,99 | Reviews: positive
+   Publishers: VOID Interactive | Developers: VOID Interactive
+   Genres: Action|Adventure|Indie
+   Tags: Tactical|Realistic|FPS|Shooter|Multiplayer|Singleplayer|Co-op|Horror|First-Person|Psychological Horror|Action|Violent|Gun Customization|Combat|Crime|Gore|Modern|Atmospheric|Co-op Campaign|VR
+
+2. DEVOUR
+   App ID: 1274570 | Score: 1.9244
+   Release date: 28 Jan, 2021 | Price: 4,87 | Reviews: positive
+   Publishers: Straight Back Games | Developers: Straight Back Games
+   Genres: Indie
+   Tags: Horror|Online Co-Op|Multiplayer|Survival Horror|Sexual Content|Co-op|Psychological Horror|Dark|Survival|First-Person|VR|Atmospheric|Indie|Gore|Puzzle|Difficult|Singleplayer|Violent|Action|Stealth
+
+3. Demonologist
+   App ID: 1929610 | Score: 1.9244
+   Release date: 25 Sep, 2023 | Price: 5,85 | Reviews: positive
+   Publishers: Clock Wizard Games | Developers: Clock Wizard Games
+   Genres: Action|Adventure|Indie
+   Tags: Horror|Multiplayer|Online Co-Op|Psychological Horror|Co-op|First-Person|Dark|Investigation|Demons|Surreal|Detective|Mystery|Thriller|Cinematic|Indie|3D|Action|Tactical|Lovecraftian|Survival Horror
+
+4. Lethal Company
+   App ID: 1966720 | Score: 1.9244
+   Release date: 23 Oct, 2023 | Price: 9,75 | Reviews: positive
+   Publishers: Zeekerss | Developers: Zeekerss
+   Genres: Action|Adventure|Indie|Early Access
+   Tags: Online Co-Op|Horror|First-Person|Co-op|Survival Horror|Funny|Exploration|Psychological Horror|Sci-fi|PvE|Atmospheric|Procedural Generation|Aliens|Time Management|Adventure|Dungeon Crawler|Action|Early Access|Action-Adventure|Perma Death
+
+5. Demonologist
+   App ID: 2302560 | Score: 1.9244
+   Release date: 25 Sep, 2023 | Price: 5,85 | Reviews: positive
+   Publishers: Clock Wizard Games | Developers: Clock Wizard Games
+   Genres: Action|Adventure|Indie
+   Tags: Horror|Multiplayer|Online Co-Op|Psychological Horror|Co-op|First-Person|Dark|Investigation|Demons|Surreal|Detective|Mystery|Thriller|Cinematic|Indie|3D|Action|Tactical|Lovecraftian|Survival Horror
+
+6. PANICORE
+   App ID: 2809040 | Score: 1.9244
+   Release date: 31 May, 2024 | Price: 6,69 | Reviews: positive
+   Publishers: ZTEK Studio | Developers: ZTEK Studio
+   Genres: Action|Adventure|Indie
+   Tags: Horror|Online Co-Op|Survival Horror|Psychological Horror|Co-op|Multiplayer|First-Person|PvE|Stealth|Atmospheric|Team-Based|Survival|Replay Value|Action Roguelike|Roguelite|Action-Adventure|Exploration|Singleplayer|Realistic|Action
+
+7. Emissary Zero Demo
+   App ID: 3176210 | Score: 1.9244
+   Release date: 21 Oct, 2024 | Price:  | Reviews: positive
+   Publishers: Rone Vine | Developers: Rone Vine
+   Genres: Adventure|Indie|Massively Multiplayer
+   Tags: Horror|Multiplayer|Online Co-Op|Psychological Horror|Co-op|Survival Horror|First-Person|Exploration|Escape Room|Adventure|Action|Singleplayer|Puzzle|Survival|Stealth|Dark|Cinematic|Dungeon Crawler|Walking Simulator|Action-Adventure
+
+8. Happy's Humble Burger Cult
+   App ID: 3453910 | Score: 1.8925
+   Release date: 16 Jul, 2026 | Price: 6,49 | Reviews: positive
+   Publishers: tinyBuild | Developers: Scythe Dev Team
+   Genres: Indie|Simulation
+   Tags: Online Co-Op|Simulation|Cooking|Horror|Comedy|Atmospheric|Dark Humor|Co-op|Physics|Management|Multiplayer|First-Person|Character Customization|Dark|Shop Keeper|Funny|3D|Action|Psychological Horror|Action Roguelike
+
+9. Content Warning
+   App ID: 2881650 | Score: 1.8815
+   Release date: 1 Apr, 2024 | Price: 4,64 | Reviews: positive
+   Publishers: Evil Landfall? | Developers: Zorro|Wilnyl|Philip|thePetHen|Skog
+   Genres: Action|Adventure|Indie
+   Tags: Online Co-Op|Horror|Procedural Generation|Exploration|Action Roguelike|Multiplayer|Comedy|Physics|Co-op|Funny|First-Person|Psychological Horror|Survival Horror|Atmospheric|Adventure|Post-apocalyptic|3D|Time Management|Investigation|Mystery
+
+10. They See Us
+   App ID: 3714310 | Score: 1.8815
+   Release date: 3 Sep, 2025 | Price: 1,99 | Reviews: positive
+   Publishers: MalumGames | Developers: MalumGames
+   Genres: Action|Adventure|Indie|Simulation
+   Tags: Psychological Horror|Multiplayer|Mystery|Online Co-Op|Horror|Choices Matter|Atmospheric|PvE|Adventure|Investigation|Thriller|Mystery Dungeon|Dark|Action-Adventure|Puzzle|Sci-fi|Exploration|3D|First-Person|Stealth
+
+============================================================
+
+Query: co-op horror positive
+TF: custom | IDF: idf | Operator: AND | Top: 10
+------------------------------------------------------------
+1. The Devourer: Hunted Souls
+   App ID: 2406000 | Score: 4.0289
+   Release date: 26 Oct, 2023 | Price: 4,99 | Reviews: positive
+   Publishers: ZTEK Studio | Developers: ZTEK Studio
+   Genres: Action|Adventure|Indie|Early Access
+   Tags: Early Access|Horror|Psychological Horror|Survival Horror|Puzzle|Online Co-Op|Co-op|Atmospheric|Investigation|First-Person|Lovecraftian|Story Rich|Supernatural|Multiplayer|Exploration|Co-op Campaign|VR|Realistic|Adventure|Singleplayer
+
+2. GONE Fishing Demo
+   App ID: 3708980 | Score: 4.0289
+   Release date: 10 May, 2025 | Price:  | Reviews: positive
+   Publishers: GONE Studio | Developers: GONE Studio
+   Genres: Action|Adventure|Indie
+   Tags: Online Co-Op|Fishing|Multiplayer|Action|Horror|First-Person|Adventure|Co-op|Open World|3D|Dark|Thriller|Realistic|PvE|Emotional|Nature|Roguelite|Psychological Horror|Survival Horror|Story Rich
+
+3. Hired 2 Die
+   App ID: 2456940 | Score: 3.8372
+   Release date: 31 Jan, 2025 | Price: 5,85 | Reviews: positive
+   Publishers: Electric Monkeys | Developers: Electric Monkeys
+   Genres: Action|Indie
+   Tags: Stealth|Atmospheric|Singleplayer|Horror|Online Co-Op|Multiplayer|Co-op|Comedy|Action|3D|First-Person|Perma Death|Time Management|Psychological Horror|Survival Horror|Simulation|PvE|Dark|Survival|Difficult
+
+4. DEVOUR
+   App ID: 1274570 | Score: 3.6023
+   Release date: 28 Jan, 2021 | Price: 4,87 | Reviews: positive
+   Publishers: Straight Back Games | Developers: Straight Back Games
+   Genres: Indie
+   Tags: Horror|Online Co-Op|Multiplayer|Survival Horror|Sexual Content|Co-op|Psychological Horror|Dark|Survival|First-Person|VR|Atmospheric|Indie|Gore|Puzzle|Difficult|Singleplayer|Violent|Action|Stealth
+
+5. Demonologist
+   App ID: 1929610 | Score: 3.6023
+   Release date: 25 Sep, 2023 | Price: 5,85 | Reviews: positive
+   Publishers: Clock Wizard Games | Developers: Clock Wizard Games
+   Genres: Action|Adventure|Indie
+   Tags: Horror|Multiplayer|Online Co-Op|Psychological Horror|Co-op|First-Person|Dark|Investigation|Demons|Surreal|Detective|Mystery|Thriller|Cinematic|Indie|3D|Action|Tactical|Lovecraftian|Survival Horror
+
+6. Escape the Backrooms
+   App ID: 1943950 | Score: 3.6023
+   Release date: 23 Oct, 2025 | Price: 7,59 | Reviews: positive
+   Publishers: Secret Mode | Developers: Fancy Games|Blackbird Interactive
+   Genres: Action|Indie
+   Tags: Horror|Multiplayer|Online Co-Op|Psychological Horror|Co-op|Survival Horror|First-Person|Escape Room|Exploration|Adventure|3D|Singleplayer|Action|Indie|Stealth|Action-Adventure|Casual|Dungeon Crawler|Early Access|Sexual Content
+
+7. Whisper Mountain Outbreak
+   App ID: 1953230 | Score: 3.6023
+   Release date: 11 Aug, 2025 | Price: 6,23 | Reviews: positive
+   Publishers: Toge Productions | Developers: Toge Productions
+   Genres: Action|Indie|Early Access
+   Tags: Early Access|Online Co-Op|Survival Horror|Isometric|2.5D|Zombies|Action Roguelike|Tactical|Horror|Pixel Graphics|Investigation|PvE|Lovecraftian|Extraction Shooter|Twin Stick Shooter|Top-Down Shooter|Exploration|Puzzle|Co-op|Multiplayer
+
+8. Lethal Company
+   App ID: 1966720 | Score: 3.6023
+   Release date: 23 Oct, 2023 | Price: 9,75 | Reviews: positive
+   Publishers: Zeekerss | Developers: Zeekerss
+   Genres: Action|Adventure|Indie|Early Access
+   Tags: Online Co-Op|Horror|First-Person|Co-op|Survival Horror|Funny|Exploration|Psychological Horror|Sci-fi|PvE|Atmospheric|Procedural Generation|Aliens|Time Management|Adventure|Dungeon Crawler|Action|Early Access|Action-Adventure|Perma Death
+
+9. Backrooms: Escape Together
+   App ID: 2141730 | Score: 3.6023
+   Release date: 18 Oct, 2022 | Price: 7,31 | Reviews: positive
+   Publishers: Triiodide Studios | Developers: Triiodide Studios
+   Genres: Action|Adventure|Casual|Indie|Early Access
+   Tags: Multiplayer|Horror|Online Co-Op|Psychological Horror|Survival Horror|Co-op|Atmospheric|First-Person|Realistic|Early Access|Exploration|Procedural Generation|Adventure|Puzzle|Casual|Action|3D|Singleplayer|Action-Adventure|Sci-fi
+
+10. Demonologist
+   App ID: 2302560 | Score: 3.6023
+   Release date: 25 Sep, 2023 | Price: 5,85 | Reviews: positive
+   Publishers: Clock Wizard Games | Developers: Clock Wizard Games
+   Genres: Action|Adventure|Indie
+   Tags: Horror|Multiplayer|Online Co-Op|Psychological Horror|Co-op|First-Person|Dark|Investigation|Demons|Surreal|Detective|Mystery|Thriller|Cinematic|Indie|3D|Action|Tactical|Lovecraftian|Survival Horror
+
+============================================================
+
+Query: co-op horror positive
+TF: custom | IDF: natural | Operator: AND | Top: 10
+------------------------------------------------------------
+1. The Devourer: Hunted Souls
+   App ID: 2406000 | Score: 6.5000
+   Release date: 26 Oct, 2023 | Price: 4,99 | Reviews: positive
+   Publishers: ZTEK Studio | Developers: ZTEK Studio
+   Genres: Action|Adventure|Indie|Early Access
+   Tags: Early Access|Horror|Psychological Horror|Survival Horror|Puzzle|Online Co-Op|Co-op|Atmospheric|Investigation|First-Person|Lovecraftian|Story Rich|Supernatural|Multiplayer|Exploration|Co-op Campaign|VR|Realistic|Adventure|Singleplayer
+
+2. GONE Fishing Demo
+   App ID: 3708980 | Score: 6.5000
+   Release date: 10 May, 2025 | Price:  | Reviews: positive
+   Publishers: GONE Studio | Developers: GONE Studio
+   Genres: Action|Adventure|Indie
+   Tags: Online Co-Op|Fishing|Multiplayer|Action|Horror|First-Person|Adventure|Co-op|Open World|3D|Dark|Thriller|Realistic|PvE|Emotional|Nature|Roguelite|Psychological Horror|Survival Horror|Story Rich
+
+3. Hired 2 Die
+   App ID: 2456940 | Score: 6.0730
+   Release date: 31 Jan, 2025 | Price: 5,85 | Reviews: positive
+   Publishers: Electric Monkeys | Developers: Electric Monkeys
+   Genres: Action|Indie
+   Tags: Stealth|Atmospheric|Singleplayer|Horror|Online Co-Op|Multiplayer|Co-op|Comedy|Action|3D|First-Person|Perma Death|Time Management|Psychological Horror|Survival Horror|Simulation|PvE|Dark|Survival|Difficult
+
+4. DEVOUR
+   App ID: 1274570 | Score: 5.7776
+   Release date: 28 Jan, 2021 | Price: 4,87 | Reviews: positive
+   Publishers: Straight Back Games | Developers: Straight Back Games
+   Genres: Indie
+   Tags: Horror|Online Co-Op|Multiplayer|Survival Horror|Sexual Content|Co-op|Psychological Horror|Dark|Survival|First-Person|VR|Atmospheric|Indie|Gore|Puzzle|Difficult|Singleplayer|Violent|Action|Stealth
+
+5. Demonologist
+   App ID: 1929610 | Score: 5.7776
+   Release date: 25 Sep, 2023 | Price: 5,85 | Reviews: positive
+   Publishers: Clock Wizard Games | Developers: Clock Wizard Games
+   Genres: Action|Adventure|Indie
+   Tags: Horror|Multiplayer|Online Co-Op|Psychological Horror|Co-op|First-Person|Dark|Investigation|Demons|Surreal|Detective|Mystery|Thriller|Cinematic|Indie|3D|Action|Tactical|Lovecraftian|Survival Horror
+
+6. Escape the Backrooms
+   App ID: 1943950 | Score: 5.7776
+   Release date: 23 Oct, 2025 | Price: 7,59 | Reviews: positive
+   Publishers: Secret Mode | Developers: Fancy Games|Blackbird Interactive
+   Genres: Action|Indie
+   Tags: Horror|Multiplayer|Online Co-Op|Psychological Horror|Co-op|Survival Horror|First-Person|Escape Room|Exploration|Adventure|3D|Singleplayer|Action|Indie|Stealth|Action-Adventure|Casual|Dungeon Crawler|Early Access|Sexual Content
+
+7. Whisper Mountain Outbreak
+   App ID: 1953230 | Score: 5.7776
+   Release date: 11 Aug, 2025 | Price: 6,23 | Reviews: positive
+   Publishers: Toge Productions | Developers: Toge Productions
+   Genres: Action|Indie|Early Access
+   Tags: Early Access|Online Co-Op|Survival Horror|Isometric|2.5D|Zombies|Action Roguelike|Tactical|Horror|Pixel Graphics|Investigation|PvE|Lovecraftian|Extraction Shooter|Twin Stick Shooter|Top-Down Shooter|Exploration|Puzzle|Co-op|Multiplayer
+
+8. Lethal Company
+   App ID: 1966720 | Score: 5.7776
+   Release date: 23 Oct, 2023 | Price: 9,75 | Reviews: positive
+   Publishers: Zeekerss | Developers: Zeekerss
+   Genres: Action|Adventure|Indie|Early Access
+   Tags: Online Co-Op|Horror|First-Person|Co-op|Survival Horror|Funny|Exploration|Psychological Horror|Sci-fi|PvE|Atmospheric|Procedural Generation|Aliens|Time Management|Adventure|Dungeon Crawler|Action|Early Access|Action-Adventure|Perma Death
+
+9. Backrooms: Escape Together
+   App ID: 2141730 | Score: 5.7776
+   Release date: 18 Oct, 2022 | Price: 7,31 | Reviews: positive
+   Publishers: Triiodide Studios | Developers: Triiodide Studios
+   Genres: Action|Adventure|Casual|Indie|Early Access
+   Tags: Multiplayer|Horror|Online Co-Op|Psychological Horror|Survival Horror|Co-op|Atmospheric|First-Person|Realistic|Early Access|Exploration|Procedural Generation|Adventure|Puzzle|Casual|Action|3D|Singleplayer|Action-Adventure|Sci-fi
+
+10. Demonologist
+   App ID: 2302560 | Score: 5.7776
+   Release date: 25 Sep, 2023 | Price: 5,85 | Reviews: positive
+   Publishers: Clock Wizard Games | Developers: Clock Wizard Games
+   Genres: Action|Adventure|Indie
+   Tags: Horror|Multiplayer|Online Co-Op|Psychological Horror|Co-op|First-Person|Dark|Investigation|Demons|Surreal|Detective|Mystery|Thriller|Cinematic|Indie|3D|Action|Tactical|Lovecraftian|Survival Horror
+
+============================================================
+

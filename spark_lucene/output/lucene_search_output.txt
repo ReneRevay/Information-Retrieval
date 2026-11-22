@@ -1,0 +1,796 @@
+Query: co-op horror positive
+Lucene query: +(+((title:co)^5.0 (title_wiki:co)^4.0 (tags:co)^2.0 (genres:co)^2.0 (genre:co)^2.0 (series:co)^2.0 (short_description:co)^1.5 (developers:co)^1.0 (publishers:co)^1.0 (reviews:co)^1.0 (release_date:co)^1.0 (price_text:co)^1.0 (minimum_requirements:co)^1.0 (director:co)^1.0 (producer:co)^1.0 (designer:co)^1.0 (programmer:co)^1.0 (artist:co)^1.0 (writer:co)^1.0 (composer:co)^1.0 (platforms:co)^1.0 (modes:co)^1.0 (engine:co)^1.0 (gameplay:co)^1.0 (categories:co)^1.0 (more_like_this:co)^0.2) +((title:op)^5.0 (title_wiki:op)^4.0 (tags:op)^2.0 (genres:op)^2.0 (genre:op)^2.0 (series:op)^2.0 (short_description:op)^1.5 (developers:op)^1.0 (publishers:op)^1.0 (reviews:op)^1.0 (release_date:op)^1.0 (price_text:op)^1.0 (minimum_requirements:op)^1.0 (director:op)^1.0 (producer:op)^1.0 (designer:op)^1.0 (programmer:op)^1.0 (artist:op)^1.0 (writer:op)^1.0 (composer:op)^1.0 (platforms:op)^1.0 (modes:op)^1.0 (engine:op)^1.0 (gameplay:op)^1.0 (categories:op)^1.0 (more_like_this:op)^0.2) +((title:horror)^5.0 (title_wiki:horror)^4.0 (tags:horror)^2.0 (genres:horror)^2.0 (genre:horror)^2.0 (series:horror)^2.0 (short_description:horror)^1.5 (developers:horror)^1.0 (publishers:horror)^1.0 (reviews:horror)^1.0 (release_date:horror)^1.0 (price_text:horror)^1.0 (minimum_requirements:horror)^1.0 (director:horror)^1.0 (producer:horror)^1.0 (designer:horror)^1.0 (programmer:horror)^1.0 (artist:horror)^1.0 (writer:horror)^1.0 (composer:horror)^1.0 (platforms:horror)^1.0 (modes:horror)^1.0 (engine:horror)^1.0 (gameplay:horror)^1.0 (categories:horror)^1.0 (more_like_this:horror)^0.2) +((title:positive)^5.0 (title_wiki:positive)^4.0 (tags:positive)^2.0 (genres:positive)^2.0 (genre:positive)^2.0 (series:positive)^2.0 (short_description:positive)^1.5 (developers:positive)^1.0 (publishers:positive)^1.0 (reviews:positive)^1.0 (release_date:positive)^1.0 (price_text:positive)^1.0 (minimum_requirements:positive)^1.0 (director:positive)^1.0 (producer:positive)^1.0 (designer:positive)^1.0 (programmer:positive)^1.0 (artist:positive)^1.0 (writer:positive)^1.0 (composer:positive)^1.0 (platforms:positive)^1.0 (modes:positive)^1.0 (engine:positive)^1.0 (gameplay:positive)^1.0 (categories:positive)^1.0 (more_like_this:positive)^0.2))
+Input: steam_wiki_joined.tsv | Operator: AND | Top: 10 | Year: - | Min metacritic: - | Max price: -
+------------------------------------------------------------
+1. Lethal Company
+   App ID: 1966720 | Score: 18.9541
+   Release date: 23 Oct, 2023 | Price: 9,75 | Reviews: positive
+   Publishers: Zeekerss | Developers: Zeekerss
+   Genres: Action|Adventure|Indie|Early Access
+   Tags: Online Co-Op|Horror|First-Person|Co-op|Survival Horror|Funny|Exploration|Psychological Horror|Sci-fi|PvE|Atmospheric|Procedural Generation|Aliens|Time Management|Adventure|Dungeon Crawler|Action|Early Access|Action-Adventure|Perma Death
+   Wikipedia: Lethal Company (page 75308559)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows
+      Genre: Survival horror
+      Modes: Single-player, multiplayer
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: ** Not Provided! **
+      Metacritic: ** Not Provided! **
+
+2. Escape the Backrooms
+   App ID: 1943950 | Score: 17.7608
+   Release date: 23 Oct, 2025 | Price: 7,59 | Reviews: positive
+   Publishers: Secret Mode | Developers: Fancy Games|Blackbird Interactive
+   Genres: Action|Indie
+   Tags: Horror|Multiplayer|Online Co-Op|Psychological Horror|Co-op|Survival Horror|First-Person|Escape Room|Exploration|Adventure|3D|Singleplayer|Action|Indie|Stealth|Action-Adventure|Casual|Dungeon Crawler|Early Access|Sexual Content
+   Wikipedia: Escape the Backrooms (page 82500642)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: PlayStation 5; Windows; Xbox Series; Nintendo Switch 2
+      Genre: Horror
+      Modes: Single-player, multiplayer
+      Engine: Unreal Engine 4
+      Series: ** Not Provided! **
+      Composer: Oliver "InsOmic" Kauzlaric
+      Release year: 2025
+      Metacritic: ** Not Provided! **
+
+3. R.E.P.O.
+   App ID: 3241660 | Score: 16.9171
+   Release date: 26 Feb, 2025 | Price: 6,16 | Reviews: positive
+   Publishers: semiwork | Developers: semiwork
+   Genres: Action|Early Access
+   Tags: Horror|Online Co-Op|Multiplayer|Comedy|Co-op|Physics|First-Person|3D|Stealth|Survival|Robots|Funny|Exploration|Action|Action Roguelike|Procedural Generation|Post-apocalyptic|Sci-fi|Perma Death|Early Access
+   Wikipedia: R.E.P.O. (page 79394672)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows
+      Genre: Survival horror
+      Modes: Singleplayer Multiplayer
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: ** Not Provided! **
+      Metacritic: ** Not Provided! **
+
+4. GONE Fishing Demo
+   App ID: 3708980 | Score: 16.7764
+   Release date: 10 May, 2025 | Price:  | Reviews: positive
+   Publishers: GONE Studio | Developers: GONE Studio
+   Genres: Action|Adventure|Indie
+   Tags: Online Co-Op|Fishing|Multiplayer|Action|Horror|First-Person|Adventure|Co-op|Open World|3D|Dark|Thriller|Realistic|PvE|Emotional|Nature|Roguelite|Psychological Horror|Survival Horror|Story Rich
+
+5. Resident Evil
+   App ID: 304240 | Score: 16.5177
+   Release date: 19 Jan, 2015 | Price: 4,99 | Reviews: positive
+   Publishers: CAPCOM Co., Ltd. | Developers: CAPCOM Co., Ltd.
+   Genres: Action|Adventure
+   Tags: Survival Horror|Zombies|Horror|Classic|Remake|Atmospheric|Singleplayer|Puzzle|Survival|Adventure|Third Person|Action|Female Protagonist|Story Rich|Difficult|Gore|Shooter|Great Soundtrack|Third-Person Shooter|Co-op
+   Wikipedia: Resident Evil (page 35415479)
+      Director: Shinji Mikami
+      Producer: Hiroyuki Kobayashi
+      Designer: Kouji Kakae; Joesuke Kaji; Shigenori Nishikawa
+      Programmer: Hideaki Motozuka
+      Artist: Naoki Katakai
+      Writer: ** Not Provided! **
+      Platforms: GameCube; Wii; PlayStation 3; PlayStation 4; Windows; Xbox 360; Xbox One; Nintendo Switch
+      Genre: Survival horror
+      Modes: Single-player
+      Engine: MT Framework (HD remaster)
+      Series: Resident Evil
+      Composer: Shusaku Uchiyama; Makoto Tomozawa; Misao Senbongi
+      Release year: 2002
+      Metacritic: 91
+
+6. Phasmophobia
+   App ID: 739630 | Score: 16.2728
+   Release date: 18 Sep, 2020 | Price: 13,29 | Reviews: positive
+   Publishers: Kinetic Games | Developers: Kinetic Games
+   Genres: Action|Indie|Early Access
+   Tags: Horror|Online Co-Op|Multiplayer|Psychological Horror|Co-op|VR|Supernatural|First-Person|Investigation|Dark|Detective|Demons|Mystery|Thriller|3D|Early Access|Indie|Action|Tactical|Singleplayer
+   Wikipedia: Phasmophobia (page 65584728)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: ** Not Provided! **
+      Genre: Survival horror, puzzle
+      Modes: Single-player, multiplayer
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: ** Not Provided! **
+      Metacritic: ** Not Provided! **
+
+7. Resident Evil
+   App ID: 304240 | Score: 15.0543
+   Release date: 19 Jan, 2015 | Price: 4,99 | Reviews: positive
+   Publishers: CAPCOM Co., Ltd. | Developers: CAPCOM Co., Ltd.
+   Genres: Action|Adventure
+   Tags: Survival Horror|Zombies|Horror|Classic|Remake|Atmospheric|Singleplayer|Puzzle|Survival|Adventure|Third Person|Action|Female Protagonist|Story Rich|Difficult|Gore|Shooter|Great Soundtrack|Third-Person Shooter|Co-op
+   Wikipedia: Resident Evil (page 1789064)
+      Director: Shinji Mikami
+      Producer: Tokuro Fujiwara; Masayuki Akahori
+      Designer: ** Not Provided! **
+      Programmer: Yasuhiro Anpo
+      Artist: ** Not Provided! **
+      Writer: Kenichi Iwao; Yasuyuki Saga
+      Platforms: PlayStation; Windows; Sega Saturn; Nintendo DS
+      Genre: Survival horror
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: Resident Evil
+      Composer: Makoto Tomozawa; Akari Kaida; Masami Ueda; Hideaki Utsumi
+      Release year: 1996
+      Metacritic: ** Not Provided! **
+
+8. DEVOUR
+   App ID: 1274570 | Score: 14.4478
+   Release date: 28 Jan, 2021 | Price: 4,87 | Reviews: positive
+   Publishers: Straight Back Games | Developers: Straight Back Games
+   Genres: Indie
+   Tags: Horror|Online Co-Op|Multiplayer|Survival Horror|Sexual Content|Co-op|Psychological Horror|Dark|Survival|First-Person|VR|Atmospheric|Indie|Gore|Puzzle|Difficult|Singleplayer|Violent|Action|Stealth
+   Wikipedia: Devour (page 70425419)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: ** Not Provided! **
+      Genre: ** Not Provided! **
+      Modes: Single-player, multiplayer
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2021
+      Metacritic: ** Not Provided! **
+
+9. Fat Chance Demo
+   App ID: 5060230 | Score: 14.4073
+   Release date: 17 Sep, 2026 | Price:  | Reviews: positive
+   Publishers: Mewliks | Developers: Mewliks
+   Genres: Action|Adventure|Indie
+   Tags: Horror|Online Co-Op|Adventure|Co-op|Survival Horror|Action|First-Person|Psychological Horror|Hidden Object|Action-Adventure|Stealth|Atmospheric|Exploration|Funny|Puzzle|Indie|Gore|Violent|Multiplayer|PvE
+
+10. Resident Evil 3
+   App ID: 952060 | Score: 14.3276
+   Release date: 2 Apr, 2020 | Price: 7,99 | Reviews: positive
+   Publishers: CAPCOM Co., Ltd. | Developers: CAPCOM Co., Ltd.
+   Genres: Action
+   Tags: Action|Zombies|Horror|Multiplayer|Female Protagonist|Survival Horror|Singleplayer|Remake|Third Person|Co-op|Gore|Third-Person Shooter|Violent|Story Rich|Atmospheric|Adventure|Sexual Content|Classic|Great Soundtrack|Difficult
+   Wikipedia: Resident Evil 3 (page 1741275)
+      Director: Kiyohiko Sakata; Yasuhiro Seto; Yasuhiro Anpo; Yukio Ando
+      Producer: Masachika Kawata; Peter Fabiano
+      Designer: Masanori Komine; Takashi Ishihara
+      Programmer: Go Azawa
+      Artist: Cho Yonghee; Yuka Chi
+      Writer: Yasuhiro Seto
+      Platforms: PlayStation 4; Windows; Xbox One; PlayStation 5; Xbox Series X/S; Amazon Luna; Nintendo Switch; iOS; iPadOS; macOS; Nintendo Switch 2
+      Genre: Survival horror
+      Modes: Single-player
+      Engine: RE Engine
+      Series: Resident Evil
+      Composer: Masami Ueda; Azusa Kato; Kota Suzuki; Takayasu Sodeoka; Kento Hasegawa
+      Release year: 2020
+      Metacritic: 77
+
+============================================================
+
+Query: multiplayer
+Lucene query: +((title:multiplayer)^5.0 (title_wiki:multiplayer)^4.0 (tags:multiplayer)^2.0 (genres:multiplayer)^2.0 (genre:multiplayer)^2.0 (series:multiplayer)^2.0 (short_description:multiplayer)^1.5 (developers:multiplayer)^1.0 (publishers:multiplayer)^1.0 (reviews:multiplayer)^1.0 (release_date:multiplayer)^1.0 (price_text:multiplayer)^1.0 (minimum_requirements:multiplayer)^1.0 (director:multiplayer)^1.0 (producer:multiplayer)^1.0 (designer:multiplayer)^1.0 (programmer:multiplayer)^1.0 (artist:multiplayer)^1.0 (writer:multiplayer)^1.0 (composer:multiplayer)^1.0 (platforms:multiplayer)^1.0 (modes:multiplayer)^1.0 (engine:multiplayer)^1.0 (gameplay:multiplayer)^1.0 (categories:multiplayer)^1.0 (more_like_this:multiplayer)^0.2) #release_year:[2026 TO 2026] #price:[0.0 TO 0.0]
+Input: steam_wiki_joined.tsv | Operator: AND | Top: 10 | Year: 2026-2026 | Min metacritic: - | Max price: 0.0
+------------------------------------------------------------
+1. GOALS
+   App ID: 2753000 | Score: 1.4908
+   Release date: 4 Jun, 2026 | Price: 0,00 | Reviews: mixed
+   Publishers: GOALS | Developers: GOALS
+   Genres: Action|Adventure|Casual|Simulation|Sports|Free To Play
+   Tags: Sports|Free to Play|Multiplayer|Football (Soccer)|eSports|Competitive|PvP|Tactical|Management|3D|Realistic|Female Protagonist|Stylized|Family Friendly|Character Customization|Team-Based|Controller|Inventory Management|Procedural Generation|Singleplayer
+   Wikipedia: Goals (page 76209194)
+      Director: Andreas Thorstensson
+      Producer: ** Not Provided! **
+      Designer: Frans Perers
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: PlayStation 5; Windows; Xbox Series X/S
+      Genre: Sports
+      Modes: Multiplayer
+      Engine: Unreal Engine 5
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2026
+      Metacritic: ** Not Provided! **
+
+2. hololive Dreams
+   App ID: 4282500 | Score: 1.2675
+   Release date: 22 Jul, 2026 | Price: 0,00 | Reviews: mixed
+   Publishers: QualiArts, Inc. | Developers: QualiArts, Inc.
+   Genres: Action|Adventure|RPG|Free To Play
+   Tags: Rhythm|RPG|Cute|Action|Minigames|3D|Adventure|Anime|Card Game|Party Game|Music|JRPG|Puzzle|2D|Free to Play|PvP|Score Attack|Female Protagonist|Character Customization|Co-op
+   Wikipedia: Hololive Dreams (page 83837661)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: iOS; Android; Windows
+      Genre: Rhythm game; role-playing game
+      Modes: Single-player; multiplayer
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2026
+      Metacritic: ** Not Provided! **
+
+============================================================
+
+Query: 8 gb ram windows racing positive
+Lucene query: +(+((title:8)^5.0 (title_wiki:8)^4.0 (tags:8)^2.0 (genres:8)^2.0 (genre:8)^2.0 (series:8)^2.0 (short_description:8)^1.5 (developers:8)^1.0 (publishers:8)^1.0 (reviews:8)^1.0 (release_date:8)^1.0 (price_text:8)^1.0 (minimum_requirements:8)^1.0 (director:8)^1.0 (producer:8)^1.0 (designer:8)^1.0 (programmer:8)^1.0 (artist:8)^1.0 (writer:8)^1.0 (composer:8)^1.0 (platforms:8)^1.0 (modes:8)^1.0 (engine:8)^1.0 (gameplay:8)^1.0 (categories:8)^1.0 (more_like_this:8)^0.2) +((title:gb)^5.0 (title_wiki:gb)^4.0 (tags:gb)^2.0 (genres:gb)^2.0 (genre:gb)^2.0 (series:gb)^2.0 (short_description:gb)^1.5 (developers:gb)^1.0 (publishers:gb)^1.0 (reviews:gb)^1.0 (release_date:gb)^1.0 (price_text:gb)^1.0 (minimum_requirements:gb)^1.0 (director:gb)^1.0 (producer:gb)^1.0 (designer:gb)^1.0 (programmer:gb)^1.0 (artist:gb)^1.0 (writer:gb)^1.0 (composer:gb)^1.0 (platforms:gb)^1.0 (modes:gb)^1.0 (engine:gb)^1.0 (gameplay:gb)^1.0 (categories:gb)^1.0 (more_like_this:gb)^0.2) +((title:ram)^5.0 (title_wiki:ram)^4.0 (tags:ram)^2.0 (genres:ram)^2.0 (genre:ram)^2.0 (series:ram)^2.0 (short_description:ram)^1.5 (developers:ram)^1.0 (publishers:ram)^1.0 (reviews:ram)^1.0 (release_date:ram)^1.0 (price_text:ram)^1.0 (minimum_requirements:ram)^1.0 (director:ram)^1.0 (producer:ram)^1.0 (designer:ram)^1.0 (programmer:ram)^1.0 (artist:ram)^1.0 (writer:ram)^1.0 (composer:ram)^1.0 (platforms:ram)^1.0 (modes:ram)^1.0 (engine:ram)^1.0 (gameplay:ram)^1.0 (categories:ram)^1.0 (more_like_this:ram)^0.2) +((title:windows)^5.0 (title_wiki:windows)^4.0 (tags:windows)^2.0 (genres:windows)^2.0 (genre:windows)^2.0 (series:windows)^2.0 (short_description:windows)^1.5 (developers:windows)^1.0 (publishers:windows)^1.0 (reviews:windows)^1.0 (release_date:windows)^1.0 (price_text:windows)^1.0 (minimum_requirements:windows)^1.0 (director:windows)^1.0 (producer:windows)^1.0 (designer:windows)^1.0 (programmer:windows)^1.0 (artist:windows)^1.0 (writer:windows)^1.0 (composer:windows)^1.0 (platforms:windows)^1.0 (modes:windows)^1.0 (engine:windows)^1.0 (gameplay:windows)^1.0 (categories:windows)^1.0 (more_like_this:windows)^0.2) +((title:racing)^5.0 (title_wiki:racing)^4.0 (tags:racing)^2.0 (genres:racing)^2.0 (genre:racing)^2.0 (series:racing)^2.0 (short_description:racing)^1.5 (developers:racing)^1.0 (publishers:racing)^1.0 (reviews:racing)^1.0 (release_date:racing)^1.0 (price_text:racing)^1.0 (minimum_requirements:racing)^1.0 (director:racing)^1.0 (producer:racing)^1.0 (designer:racing)^1.0 (programmer:racing)^1.0 (artist:racing)^1.0 (writer:racing)^1.0 (composer:racing)^1.0 (platforms:racing)^1.0 (modes:racing)^1.0 (engine:racing)^1.0 (gameplay:racing)^1.0 (categories:racing)^1.0 (more_like_this:racing)^0.2) +((title:positive)^5.0 (title_wiki:positive)^4.0 (tags:positive)^2.0 (genres:positive)^2.0 (genre:positive)^2.0 (series:positive)^2.0 (short_description:positive)^1.5 (developers:positive)^1.0 (publishers:positive)^1.0 (reviews:positive)^1.0 (release_date:positive)^1.0 (price_text:positive)^1.0 (minimum_requirements:positive)^1.0 (director:positive)^1.0 (producer:positive)^1.0 (designer:positive)^1.0 (programmer:positive)^1.0 (artist:positive)^1.0 (writer:positive)^1.0 (composer:positive)^1.0 (platforms:positive)^1.0 (modes:positive)^1.0 (engine:positive)^1.0 (gameplay:positive)^1.0 (categories:positive)^1.0 (more_like_this:positive)^0.2))
+Input: steam_wiki_joined.tsv | Operator: AND | Top: 10 | Year: - | Min metacritic: - | Max price: -
+------------------------------------------------------------
+1. GRIP: Combat Racing
+   App ID: 396900 | Score: 44.6370
+   Release date: 6 Nov, 2018 | Price: 2,99 | Reviews: positive
+   Publishers: Wired Productions | Developers: Caged Element
+   Genres: Action|Indie|Racing
+   Tags: Racing|Action|Indie|Automobile Sim|Futuristic|Combat Racing|Multiplayer|Fast-Paced|Split Screen|Local Multiplayer|Driving|Arcade|Sci-fi|Great Soundtrack|Vehicular Combat|Singleplayer|VR|Combat|Shooter|4 Player Local
+   Wikipedia: Grip: Combat Racing (page 59005174)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Nintendo Switch; PlayStation 4; Windows; Xbox One
+      Genre: Racing
+      Modes: Single-player, multiplayer
+      Engine: Unreal Engine 4
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2018
+      Metacritic: 61
+
+2. Turbo Golf Racing
+   App ID: 1324350 | Score: 38.5305
+   Release date: 4 Apr, 2024 | Price: 1,75 | Reviews: positive
+   Publishers: Hugecalf Studios | Developers: Hugecalf Studios
+   Genres: Action|Racing|Sports
+   Tags: Racing|Golf|Sports|Multiplayer|Driving|Arcade|Combat Racing|eSports|Party Game|Action|Mini Golf|Controller|Physics|3D|Singleplayer|Flight|Party|Character Customization|PvP|Vehicular Combat
+   Wikipedia: Turbo Golf Racing (page 71491187)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows; Xbox One; Xbox Series X/S; PlayStation 5
+      Genre: Sports
+      Modes: Single-player, multiplayer
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2024
+      Metacritic: ** Not Provided! **
+
+3. Sonic &amp; SEGA All-Stars Racing
+   App ID: 34190 | Score: 36.9325
+   Release date: 3 Mar, 2010 | Price: 9,99 | Reviews: positive
+   Publishers: SEGA | Developers: Sumo Digital
+   Genres: Racing
+   Tags: Racing|Local Multiplayer|Arcade|Multiplayer|Split Screen|Great Soundtrack|Family Friendly|Action|Controller|3D|Singleplayer|Fast-Paced|4 Player Local|Combat Racing|Colorful|Driving|Casual|Co-op|Funny|Anime
+   Wikipedia: Sonic &amp; Sega All-Stars Racing (page 22992896)
+      Director: Craig Duncan
+      Producer: Gwilym Hughe; Sakae Osumi
+      Designer: Travis Ryan
+      Programmer: ** Not Provided! **
+      Artist: Dominic Hood
+      Writer: ** Not Provided! **
+      Platforms: Wii; PlayStation 3; Xbox 360; Nintendo DS; Windows; Mac OS X; Arcade; iOS; Android; BlackBerry; Java ME
+      Genre: Kart racing game
+      Modes: Single-player, multiplayer
+      Engine: ** Not Provided! **
+      Series: Sega All-Stars
+      Composer: ** Not Provided! **
+      Release year: 2010
+      Metacritic: ** Not Provided! **
+
+4. Sonic Racing: CrossWorlds Demo
+   App ID: 3601140 | Score: 24.5545
+   Release date: 16 Sep, 2025 | Price:  | Reviews: positive
+   Publishers: SEGA | Developers: Sonic Team
+   Genres: Action|Adventure|Racing
+   Tags: Racing|Family Friendly|Combat Racing|Action-Adventure|Singleplayer|Multiplayer|Co-op|PvP|Local Co-Op|Online Co-Op|Local Multiplayer|4 Player Local|Action|Adventure|3D|Co-op Campaign|Split Screen|Cartoon|Arcade|1990's
+
+5. Mini Motor Racing X
+   App ID: 1318080 | Score: 23.7102
+   Release date: 23 Jun, 2020 | Price: 1,24 | Reviews: positive
+   Publishers: Nextgen Reality Pty Ltd. | Developers: The Binary Mill
+   Genres: Indie|Racing
+   Tags: Racing|Indie|Top-Down|VR|Local Co-Op|Combat Racing|Arcade|First-Person|Online Co-Op|Split Screen|Family Friendly|Replay Value|Action|Great Soundtrack|Casual|Party Game
+
+6. WRC 8 FIA World Rally Championship
+   App ID: 1004750 | Score: 21.8545
+   Release date: 8 Sep, 2020 | Price: 2,99 | Reviews: positive
+   Publishers: Nacon | Developers: KT Racing
+   Genres: Racing|Simulation|Sports
+   Tags: Singleplayer|Racing|Score Attack|Driving|Sports|Automobile Sim|Physics|PvP|Time Management|Management|Competitive|eSports|3D|First-Person|Open World|Colorful|Third Person|Simulation|Realistic|Offroad
+
+7. Liftoff®: FPV Drone Racing
+   App ID: 410340 | Score: 20.2728
+   Release date: 13 Sep, 2018 | Price: 17,99 | Reviews: positive
+   Publishers: LuGus Studios | Developers: LuGus Studios
+   Genres: Indie|Racing|Simulation|Sports
+   Tags: Simulation|Flight|Racing|Realistic|First-Person|Sports|Multiplayer|Indie|Immersive Sim|Early Access|Crafting|Level Editor|Singleplayer|Atmospheric|Exploration|Education|3D|Modern|Parkour|Science
+
+8. Gravel
+   App ID: 558260 | Score: 18.6505
+   Release date: 27 Feb, 2018 | Price: 1,99 | Reviews: positive
+   Publishers: Milestone S.r.l. | Developers: Milestone S.r.l.
+   Genres: Racing|Sports
+   Tags: Racing|Sports|Offroad|Automobile Sim|Driving|Multiplayer|Arcade|Open World|Action|Singleplayer
+   Wikipedia: Gravel (page 56703021)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Irvin Zonca
+      Programmer: ** Not Provided! **
+      Artist: Manuel Capitani
+      Writer: ** Not Provided! **
+      Platforms: Microsoft Windows, PlayStation 4, Xbox One, MacOS, Linux
+      Genre: Racing
+      Modes: ** Not Provided! **
+      Engine: Unreal Engine 4
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2018
+      Metacritic: 62
+
+9. Gravel
+   App ID: 802620 | Score: 18.6505
+   Release date: 27 Feb, 2018 | Price: 1,99 | Reviews: positive
+   Publishers: Milestone S.r.l. | Developers: Milestone S.r.l.
+   Genres: Racing|Sports
+   Tags: Racing|Sports|Offroad|Automobile Sim|Driving|Multiplayer|Arcade|Open World|Action|Singleplayer
+   Wikipedia: Gravel (page 56703021)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Irvin Zonca
+      Programmer: ** Not Provided! **
+      Artist: Manuel Capitani
+      Writer: ** Not Provided! **
+      Platforms: Microsoft Windows, PlayStation 4, Xbox One, MacOS, Linux
+      Genre: Racing
+      Modes: ** Not Provided! **
+      Engine: Unreal Engine 4
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2018
+      Metacritic: 62
+
+10. Monster Jam™ Showdown
+   App ID: 2350280 | Score: 18.0391
+   Release date: 29 Aug, 2024 | Price: 7,49 | Reviews: positive
+   Publishers: Milestone S.r.l. | Developers: Milestone S.r.l.
+   Genres: Racing|Sports
+   Tags: Racing|Driving|Arcade|Family Friendly|Sports|Offroad|Funny|Colorful|Destruction|Split Screen|Controller|Multiplayer|Singleplayer|Local Multiplayer|PvP|PvE|Third Person
+   Wikipedia: Monster Jam Showdown (page 77923361)
+      Director: ** Not Provided! **
+      Producer: Federico Carlo Riccardo Spada
+      Designer: Alex Stefano Basilio
+      Programmer: Giacomo Guidi
+      Artist: Carmine Napolitano
+      Writer: ** Not Provided! **
+      Platforms: ** Not Provided! **
+      Genre: Racing
+      Modes: Single-player, multiplayer
+      Engine: Unreal Engine 5
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2024
+      Metacritic: 70
+
+============================================================
+
+Query: warhammer 40,000
+Lucene query: +(+((title:warhammer)^5.0 (title_wiki:warhammer)^4.0 (tags:warhammer)^2.0 (genres:warhammer)^2.0 (genre:warhammer)^2.0 (series:warhammer)^2.0 (short_description:warhammer)^1.5 (developers:warhammer)^1.0 (publishers:warhammer)^1.0 (reviews:warhammer)^1.0 (release_date:warhammer)^1.0 (price_text:warhammer)^1.0 (minimum_requirements:warhammer)^1.0 (director:warhammer)^1.0 (producer:warhammer)^1.0 (designer:warhammer)^1.0 (programmer:warhammer)^1.0 (artist:warhammer)^1.0 (writer:warhammer)^1.0 (composer:warhammer)^1.0 (platforms:warhammer)^1.0 (modes:warhammer)^1.0 (engine:warhammer)^1.0 (gameplay:warhammer)^1.0 (categories:warhammer)^1.0 (more_like_this:warhammer)^0.2) +((title:40,000)^5.0 (title_wiki:40,000)^4.0 (tags:40,000)^2.0 (genres:40,000)^2.0 (genre:40,000)^2.0 (series:40,000)^2.0 (short_description:40,000)^1.5 (developers:40,000)^1.0 (publishers:40,000)^1.0 (reviews:40,000)^1.0 (release_date:40,000)^1.0 (price_text:40,000)^1.0 (minimum_requirements:40,000)^1.0 (director:40,000)^1.0 (producer:40,000)^1.0 (designer:40,000)^1.0 (programmer:40,000)^1.0 (artist:40,000)^1.0 (writer:40,000)^1.0 (composer:40,000)^1.0 (platforms:40,000)^1.0 (modes:40,000)^1.0 (engine:40,000)^1.0 (gameplay:40,000)^1.0 (categories:40,000)^1.0 (more_like_this:40,000)^0.2)) #price:[0.0 TO 10.0]
+Input: steam_wiki_joined.tsv | Operator: AND | Top: 10 | Year: - | Min metacritic: - | Max price: 10.0
+------------------------------------------------------------
+1. Warhammer 40,000: Boltgun
+   App ID: 2005010 | Score: 68.4423
+   Release date: 23 May, 2023 | Price: 6,59 | Reviews: positive
+   Publishers: Focus Entertainment | Developers: Auroch Digital
+   Genres: Action|Indie
+   Tags: Boomer Shooter|FPS|Retro|Pixel Graphics|Shooter|Action|Old School|First-Person|Gore|Arcade|1990's|Singleplayer|Violent|Sci-fi|Demons|Fantasy|Indie|Arena Shooter|Fast-Paced|Adventure
+   Wikipedia: Warhammer 40,000: Boltgun (page 73525102)
+      Director: Tomas Rawlings; Aaron Ashbrooke
+      Producer: Toby Draper
+      Designer: Grant Stewart
+      Programmer: Stefan Richings
+      Artist: Chris Raadjes; Aaron Ashbrooke
+      Writer: Grant Stewart; Jake Thornton; Peter Willington
+      Platforms: Windows; Nintendo Switch; PlayStation 4; PlayStation 5; Xbox One; Xbox Series X/S; iOS; Android
+      Genre: First-person shooter
+      Modes: Single-player
+      Engine: Unreal Engine 4
+      Series: Warhammer 40,000
+      Composer: Matthew Walker
+      Release year: 2023
+      Metacritic: 75
+
+2. Warhammer 40,000: Darktide
+   App ID: 1361210 | Score: 64.2763
+   Release date: 30 Nov, 2022 | Price: 9,99 | Reviews: mixed
+   Publishers: Fatshark | Developers: Fatshark
+   Genres: Action|Adventure|RPG
+   Tags: Co-op|PvE|FPS|Class-Based|Combat|Gore|Violent|Action RPG|Atmospheric|Horror|Realistic|Character Customization|Co-op Campaign|First-Person|Crafting|Zombies|Dark|Shooter|Action|RPG
+   Wikipedia: Warhammer 40,000: Darktide (page 64639873)
+      Director: Anders De Geer; Robin Hagblom
+      Producer: ** Not Provided! **
+      Designer: Mats Andersson
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: Dan Abnett; Matt Ward
+      Platforms: Microsoft Windows; Xbox Series X/S; PlayStation 5
+      Genre: Action, first-person shooter
+      Modes: Multiplayer
+      Engine: Autodesk Stingray
+      Series: Warhammer 40,000
+      Composer: Jesper Kyd
+      Release year: 2022
+      Metacritic: 74
+
+3. Warhammer 40,000: Mechanicus
+   App ID: 673880 | Score: 61.7085
+   Release date: 15 Nov, 2018 | Price: 1,44 | Reviews: positive
+   Publishers: Kasedo Games | Developers: Bulwark Studios
+   Genres: Strategy
+   Tags: Strategy|Turn-Based Tactics|Turn-Based Combat|Sci-fi|Turn-Based|Great Soundtrack|Atmospheric|Tactical|Singleplayer|Turn-Based Strategy|Robots|Indie|RPG|Dungeon Crawler|Difficult|Character Customization|Story Rich|Board Game|Co-op|Tabletop
+   Wikipedia: Warhammer 40,000: Mechanicus (page 63691178)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows, Linux, macOS, PlayStation 4, Nintendo Switch, Xbox One
+      Genre: Turn-based tactics
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: Warhammer 40,000
+      Composer: ** Not Provided! **
+      Release year: 2018
+      Metacritic: 78
+
+4. Warhammer 40,000: Gladius - Relics of War
+   App ID: 489630 | Score: 59.2521
+   Release date: 12 Jul, 2018 | Price: 4,08 | Reviews: positive
+   Publishers: Slitherine Ltd. | Developers: Proxy Studios
+   Genres: Strategy
+   Tags: Strategy|Turn-Based Strategy|4X|Multiplayer|Turn-Based|Hex Grid|Sci-fi|Turn-Based Tactics|Wargame|Co-op|War|Singleplayer|Turn-Based Combat|Grand Strategy|Tactical|Replay Value|Great Soundtrack|Military|Artificial Intelligence|RTS
+   Wikipedia: Warhammer 40,000: Gladius – Relics of War (page 73166720)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows, Linux
+      Genre: Turn-based strategy, 4X
+      Modes: Single-player, multiplayer
+      Engine: ** Not Provided! **
+      Series: Warhammer 40,000
+      Composer: ** Not Provided! **
+      Release year: 2018
+      Metacritic: 71
+
+5. Warhammer 40,000: Shootas, Blood &amp; Teef
+   App ID: 1324530 | Score: 49.8958
+   Release date: 20 Oct, 2022 | Price: 9,99 | Reviews: positive
+   Publishers: Rogueside | Developers: Rogueside
+   Genres: Action|Adventure
+   Tags: PvP|Adventure|Side Scroller|2D Platformer|Shoot 'Em Up|Bullet Hell|Twin Stick Shooter|Shooter|Beat 'em up|Platformer|Arcade|2D|Action-Adventure|Funny|Co-op|Cartoony|Action|Hand-drawn|Local Co-Op|Local Multiplayer
+   Wikipedia: Warhammer 40,000: Shootas, Blood &amp; Teef (page 72606827)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: ** Not Provided! **
+      Genre: Run and gun, platform
+      Modes: Single-player, multiplayer
+      Engine: Unity
+      Series: Warhammer 40,000
+      Composer: ** Not Provided! **
+      Release year: 2022
+      Metacritic: 77
+
+6. Warhammer 40,000: Inquisitor - Martyr
+   App ID: 527430 | Score: 42.9953
+   Release date: 5 Jun, 2018 | Price: 4,99 | Reviews: positive
+   Publishers: NeocoreGames | Developers: NeocoreGames
+   Genres: Action|Adventure|Indie|RPG
+   Tags: Action RPG|Hack and Slash|RPG|Action|Loot|Dark|Co-op|Adventure|Space|Indie|Isometric|Online Co-Op|Violent|Sci-fi|Singleplayer|Multiplayer|War|Inventory Management|Gore|Open World
+   Wikipedia: Warhammer 40,000: Inquisitor – Martyr (page 56783999)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Microsoft Windows; PlayStation 4; Xbox One; PlayStation 5; Xbox Series X/S
+      Genre: Action role-playing
+      Modes: Single-player, multiplayer
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2018
+      Metacritic: 67
+
+7. Warhammer 40,000: Dawn of War III
+   App ID: 285190 | Score: 42.0279
+   Release date: 27 Apr, 2017 | Price: 7,99 | Reviews: mixed
+   Publishers: Relic Entertainment|Feral Interactive (Mac)|Feral Interactive (Linux) | Developers: Relic Entertainment|Feral Interactive (Mac)|Feral Interactive (Linux)
+   Genres: Action|Simulation|Strategy
+   Tags: Strategy|RTS|Sci-fi|Multiplayer|Action|MOBA|Base Building|Singleplayer|Gore|War|Tactical|Atmospheric|Co-op|Great Soundtrack|Story Rich|Violent|Classic|Casual|Simulation|Dating Sim
+   Wikipedia: Warhammer 40,000: Dawn of War III (page 50410255)
+      Director: Philippe Boulle
+      Producer: Lee McKinnon Pederson
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: Kyle Berndt; Adam Bullied
+      Platforms: Windows, macOS, Linux
+      Genre: Real-time strategy
+      Modes: Single-player, multiplayer
+      Engine: Essence Engine 4.0
+      Series: Warhammer 40,000
+      Composer: Paul Leonard-Morgan
+      Release year: 2017
+      Metacritic: ** Not Provided! **
+
+8. Total War: WARHAMMER III
+   App ID: 1142710 | Score: 31.1113
+   Release date: 16 Feb, 2022 | Price: 8,99 | Reviews: positive
+   Publishers: SEGA|Feral Interactive | Developers: CREATIVE ASSEMBLY|Feral Interactive
+   Genres: Action|Strategy
+   Tags: Strategy|Turn-Based Strategy|Grand Strategy|RTS|Fantasy|Real Time Tactics|War|Dark Fantasy|Dwarves|Action|Tactical|Multiplayer|Atmospheric|Co-op|Colorful|PvP|Singleplayer|Online Co-Op|Story Rich|Tower Defense
+   Wikipedia: Total War: Warhammer III (page 66615148)
+      Director: Ian Roxburgh
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: Andy Hall
+      Platforms: Linux; macOS; Windows
+      Genre: Turn-based strategy, real-time tactics
+      Modes: Single-player, multiplayer
+      Engine: ** Not Provided! **
+      Series: Total War; Warhammer Fantasy
+      Composer: ** Not Provided! **
+      Release year: 2022
+      Metacritic: 86
+
+9. Warhammer 40,000: Speed Freeks
+   App ID: 2078450 | Score: 30.3771
+   Release date: 22 May, 2025 | Price: 8,39 | Reviews: positive
+   Publishers: Wired Productions | Developers: Caged Element
+   Genres: Racing
+   Tags: Vehicular Combat|Combat Racing|Driving|PvP|Racing|Multiplayer|Shooter|Third-Person Shooter|Arcade|Class-Based|Team-Based|Character Customization|Combat|Third Person|Destruction|Futuristic|3D|Dark Fantasy|Sci-fi|Online Co-Op
+
+10. Warhammer 40,000: Fire Warrior (Classic)
+   App ID: 4280930 | Score: 28.6268
+   Release date: 13 Apr, 2026 | Price: 7,49 | Reviews: mixed
+   Publishers: SNEG | Developers: Kuju Entertainment
+   Genres: Action
+   Tags: Action|FPS|Boomer Shooter|PvP|Shooter|3D|First-Person|Space|Sci-fi|Atmospheric|Gore|Violent|Old School|War|Singleplayer|Local Multiplayer
+
+============================================================
+
+Query: dark rogue like
+Lucene query: +(+((title:dark)^5.0 (title_wiki:dark)^4.0 (tags:dark)^2.0 (genres:dark)^2.0 (genre:dark)^2.0 (series:dark)^2.0 (short_description:dark)^1.5 (developers:dark)^1.0 (publishers:dark)^1.0 (reviews:dark)^1.0 (release_date:dark)^1.0 (price_text:dark)^1.0 (minimum_requirements:dark)^1.0 (director:dark)^1.0 (producer:dark)^1.0 (designer:dark)^1.0 (programmer:dark)^1.0 (artist:dark)^1.0 (writer:dark)^1.0 (composer:dark)^1.0 (platforms:dark)^1.0 (modes:dark)^1.0 (engine:dark)^1.0 (gameplay:dark)^1.0 (categories:dark)^1.0 (more_like_this:dark)^0.2) +((title:rogue)^5.0 (title_wiki:rogue)^4.0 (tags:rogue)^2.0 (genres:rogue)^2.0 (genre:rogue)^2.0 (series:rogue)^2.0 (short_description:rogue)^1.5 (developers:rogue)^1.0 (publishers:rogue)^1.0 (reviews:rogue)^1.0 (release_date:rogue)^1.0 (price_text:rogue)^1.0 (minimum_requirements:rogue)^1.0 (director:rogue)^1.0 (producer:rogue)^1.0 (designer:rogue)^1.0 (programmer:rogue)^1.0 (artist:rogue)^1.0 (writer:rogue)^1.0 (composer:rogue)^1.0 (platforms:rogue)^1.0 (modes:rogue)^1.0 (engine:rogue)^1.0 (gameplay:rogue)^1.0 (categories:rogue)^1.0 (more_like_this:rogue)^0.2) +((title:like)^5.0 (title_wiki:like)^4.0 (tags:like)^2.0 (genres:like)^2.0 (genre:like)^2.0 (series:like)^2.0 (short_description:like)^1.5 (developers:like)^1.0 (publishers:like)^1.0 (reviews:like)^1.0 (release_date:like)^1.0 (price_text:like)^1.0 (minimum_requirements:like)^1.0 (director:like)^1.0 (producer:like)^1.0 (designer:like)^1.0 (programmer:like)^1.0 (artist:like)^1.0 (writer:like)^1.0 (composer:like)^1.0 (platforms:like)^1.0 (modes:like)^1.0 (engine:like)^1.0 (gameplay:like)^1.0 (categories:like)^1.0 (more_like_this:like)^0.2)) #release_year:[2020 TO 2025] #metacritic:[65 TO 100] #price:[0.0 TO 25.0]
+Input: steam_wiki_joined.tsv | Operator: AND | Top: 10 | Year: 2020-2025 | Min metacritic: 65 | Max price: 25.0
+------------------------------------------------------------
+1. Hades II
+   App ID: 1145350 | Score: 12.2304
+   Release date: 25 Sep, 2025 | Price: 20,29 | Reviews: positive
+   Publishers: Supergiant Games | Developers: Supergiant Games
+   Genres: Action|Indie|RPG
+   Tags: Action|Roguelike|Roguelite|Hack and Slash|Mythology|Action Roguelike|Female Protagonist|RPG|Dungeon Crawler|Action RPG|Story Rich|Isometric|Singleplayer|Indie|Hand-drawn|Atmospheric|Difficult|Souls-like|LGBTQ+|Perma Death
+   Wikipedia: Hades II (page 72448598)
+      Director: Greg Kasavin
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: Jen Zee
+      Writer: ** Not Provided! **
+      Platforms: macOS; Nintendo Switch; Nintendo Switch 2; Windows; PlayStation 5; Xbox Series X/S
+      Genre: Roguelike, action role-playing, hack and slash
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: Darren Korb; Austin Wintory
+      Release year: 2025
+      Metacritic: 94
+
+2. Darkest Dungeon® II
+   App ID: 1940340 | Score: 4.0653
+   Release date: 8 May, 2023 | Price: 11,31 | Reviews: mixed
+   Publishers: Red Hook Studios | Developers: Red Hook Studios
+   Genres: Indie|RPG|Strategy
+   Tags: Turn-Based Tactics|Roguelite|Dark Fantasy|Dungeon Crawler|Lovecraftian|Singleplayer|Roguelike|Perma Death|Turn-Based|Turn-Based Combat|Party-Based RPG|Story Rich|Gothic|2D|CRPG|RPG|Hand-drawn|Turn-Based Strategy|Procedural Generation|Stylized
+   Wikipedia: Darkest Dungeon II (page 66038486)
+      Director: Chris Bourassa
+      Producer: ** Not Provided! **
+      Designer: Tyler Sigman
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows; MacOS; PlayStation 4; PlayStation 5; Nintendo Switch; Xbox One; Xbox Series X/S
+      Genre: Role-playing, roguelike
+      Modes: Single-player
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: Stuart Chatwood
+      Release year: 2023
+      Metacritic: 82
+
+3. Noita
+   App ID: 881100 | Score: 3.2719
+   Release date: 15 Oct, 2020 | Price: 7,59 | Reviews: positive
+   Publishers: Nolla Games | Developers: Nolla Games
+   Genres: Action|Adventure|Indie|RPG|Simulation
+   Tags: Physics|Roguelike|Difficult|Pixel Graphics|Dungeon Crawler|Indie|Sandbox|Open World|2D|Perma Death|Action Roguelike|Action|Gun Customization|Roguelite|2D Platformer|RPG|Dark Humor|Mythology|Crafting|Action-Adventure
+   Wikipedia: Noita (page 62458711)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: Petri Purho, Olli Harjola, Arvi Teikari, Antti Tiihonen
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Microsoft Windows
+      Genre: Platform, roguelike
+      Modes: Single-player
+      Engine: Falling Everything
+      Series: ** Not Provided! **
+      Composer: From Grotto and Niilo Takalainen
+      Release year: 2020
+      Metacritic: 76
+
+4. Total War: WARHAMMER III
+   App ID: 1142710 | Score: 2.3695
+   Release date: 16 Feb, 2022 | Price: 8,99 | Reviews: positive
+   Publishers: SEGA|Feral Interactive | Developers: CREATIVE ASSEMBLY|Feral Interactive
+   Genres: Action|Strategy
+   Tags: Strategy|Turn-Based Strategy|Grand Strategy|RTS|Fantasy|Real Time Tactics|War|Dark Fantasy|Dwarves|Action|Tactical|Multiplayer|Atmospheric|Co-op|Colorful|PvP|Singleplayer|Online Co-Op|Story Rich|Tower Defense
+   Wikipedia: Total War: Warhammer III (page 66615148)
+      Director: Ian Roxburgh
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: Andy Hall
+      Platforms: Linux; macOS; Windows
+      Genre: Turn-based strategy, real-time tactics
+      Modes: Single-player, multiplayer
+      Engine: ** Not Provided! **
+      Series: Total War; Warhammer Fantasy
+      Composer: ** Not Provided! **
+      Release year: 2022
+      Metacritic: 86
+
+============================================================
+
+Query: open world souls like positive
+Lucene query: +(+((title:open)^5.0 (title_wiki:open)^4.0 (tags:open)^2.0 (genres:open)^2.0 (genre:open)^2.0 (series:open)^2.0 (short_description:open)^1.5 (developers:open)^1.0 (publishers:open)^1.0 (reviews:open)^1.0 (release_date:open)^1.0 (price_text:open)^1.0 (minimum_requirements:open)^1.0 (director:open)^1.0 (producer:open)^1.0 (designer:open)^1.0 (programmer:open)^1.0 (artist:open)^1.0 (writer:open)^1.0 (composer:open)^1.0 (platforms:open)^1.0 (modes:open)^1.0 (engine:open)^1.0 (gameplay:open)^1.0 (categories:open)^1.0 (more_like_this:open)^0.2) +((title:world)^5.0 (title_wiki:world)^4.0 (tags:world)^2.0 (genres:world)^2.0 (genre:world)^2.0 (series:world)^2.0 (short_description:world)^1.5 (developers:world)^1.0 (publishers:world)^1.0 (reviews:world)^1.0 (release_date:world)^1.0 (price_text:world)^1.0 (minimum_requirements:world)^1.0 (director:world)^1.0 (producer:world)^1.0 (designer:world)^1.0 (programmer:world)^1.0 (artist:world)^1.0 (writer:world)^1.0 (composer:world)^1.0 (platforms:world)^1.0 (modes:world)^1.0 (engine:world)^1.0 (gameplay:world)^1.0 (categories:world)^1.0 (more_like_this:world)^0.2) +((title:souls)^5.0 (title_wiki:souls)^4.0 (tags:souls)^2.0 (genres:souls)^2.0 (genre:souls)^2.0 (series:souls)^2.0 (short_description:souls)^1.5 (developers:souls)^1.0 (publishers:souls)^1.0 (reviews:souls)^1.0 (release_date:souls)^1.0 (price_text:souls)^1.0 (minimum_requirements:souls)^1.0 (director:souls)^1.0 (producer:souls)^1.0 (designer:souls)^1.0 (programmer:souls)^1.0 (artist:souls)^1.0 (writer:souls)^1.0 (composer:souls)^1.0 (platforms:souls)^1.0 (modes:souls)^1.0 (engine:souls)^1.0 (gameplay:souls)^1.0 (categories:souls)^1.0 (more_like_this:souls)^0.2) +((title:like)^5.0 (title_wiki:like)^4.0 (tags:like)^2.0 (genres:like)^2.0 (genre:like)^2.0 (series:like)^2.0 (short_description:like)^1.5 (developers:like)^1.0 (publishers:like)^1.0 (reviews:like)^1.0 (release_date:like)^1.0 (price_text:like)^1.0 (minimum_requirements:like)^1.0 (director:like)^1.0 (producer:like)^1.0 (designer:like)^1.0 (programmer:like)^1.0 (artist:like)^1.0 (writer:like)^1.0 (composer:like)^1.0 (platforms:like)^1.0 (modes:like)^1.0 (engine:like)^1.0 (gameplay:like)^1.0 (categories:like)^1.0 (more_like_this:like)^0.2) +((title:positive)^5.0 (title_wiki:positive)^4.0 (tags:positive)^2.0 (genres:positive)^2.0 (genre:positive)^2.0 (series:positive)^2.0 (short_description:positive)^1.5 (developers:positive)^1.0 (publishers:positive)^1.0 (reviews:positive)^1.0 (release_date:positive)^1.0 (price_text:positive)^1.0 (minimum_requirements:positive)^1.0 (director:positive)^1.0 (producer:positive)^1.0 (designer:positive)^1.0 (programmer:positive)^1.0 (artist:positive)^1.0 (writer:positive)^1.0 (composer:positive)^1.0 (platforms:positive)^1.0 (modes:positive)^1.0 (engine:positive)^1.0 (gameplay:positive)^1.0 (categories:positive)^1.0 (more_like_this:positive)^0.2)) #price:[0.0 TO 0.0]
+Input: steam_wiki_joined.tsv | Operator: AND | Top: 10 | Year: - | Min metacritic: - | Max price: 0.0
+------------------------------------------------------------
+1. Wuthering Waves
+   App ID: 3513350 | Score: 16.9345
+   Release date: 28 Apr, 2025 | Price: 0,00 | Reviews: positive
+   Publishers: KURO GAMES | Developers: KURO GAMES
+   Genres: Action|Adventure|RPG|Free To Play
+   Tags: Open World|Anime|Free to Play|Action|Story Rich|RPG|Adventure|Combat|Exploration|3D|Third Person|Singleplayer|Souls-like|Post-apocalyptic|Co-op|Multiplayer|Great Soundtrack|Gambling|Hack and Slash|Hentai
+   Wikipedia: Wuthering Waves (page 70942790)
+      Director: Solon Lee
+      Producer: Solon Lee
+      Designer: ** Not Provided! **
+      Programmer: Farmer
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows; Android; iOS; PlayStation 5; macOS; Xbox Series X/S
+      Genre: Action role-playing, gacha, hack and slash
+      Modes: Single-player, multiplayer
+      Engine: Unreal Engine 4
+      Series: ** Not Provided! **
+      Composer: jixwang; Minase; jkinss; YUE.STEVEN
+      Release year: 2024
+      Metacritic: 73
+
+2. Where Winds Meet
+   App ID: 3564740 | Score: 15.8561
+   Release date: 14 Nov, 2025 | Price: 0,00 | Reviews: positive
+   Publishers: NetEase Games | Developers: Everstone Studio
+   Genres: Action|Adventure|Casual|Indie|Massively Multiplayer|Racing|RPG|Simulation|Strategy|Free To Play
+   Tags: Open World|Free to Play|Multiplayer|Singleplayer|Action RPG|Souls-like|Character Customization|Action-Adventure|Adventure|Martial Arts|Fantasy|Atmospheric|Story Rich|MMORPG|Wuxia|Online Co-Op|Co-op|Action|Third Person|Spectacle fighter
+   Wikipedia: Where Winds Meet (page 77132113)
+      Director: ** Not Provided! **
+      Producer: Beralt Lyu
+      Designer: Chris Lyu
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: ** Not Provided! **
+      Genre: Action-adventure role-playing
+      Modes: Single-player, multiplayer
+      Engine: Messiah Engine
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2025
+      Metacritic: 72
+
+3. Guild Wars 2®
+   App ID: 1284210 | Score: 4.8173
+   Release date: 23 Aug, 2022 | Price: 0,00 | Reviews: positive
+   Publishers: ArenaNet®|NCSOFT | Developers: ArenaNet®
+   Genres: Adventure|Massively Multiplayer|RPG|Free To Play
+   Tags: MMORPG|Adventure|Free to Play|RPG|Character Customization|Fantasy|Massively Multiplayer|Third Person|PvP|3D|Multiplayer|Atmospheric|Class-Based|Combat|Strategy|Crafting|Online Co-Op|Exploration|Singleplayer|Story Rich
+   Wikipedia: Guild Wars 2 (page 10111390)
+      Director: Colin Johanson (2012–2016, 2021); Mike O'Brien (2016–2019); Mike Zadorojny (2019); John Taylor (2019–2021); Joshua Davis (2021–present)
+      Producer: Amy Liu (2022–present)
+      Designer: Colin Johanson; Eric Flannum
+      Programmer: ** Not Provided! **
+      Artist: Daniel Dociu; Kekai Kotaki
+      Writer: Ree Soesbee; Jeff Grubb; Bobby Stein; Tom Abernathy
+      Platforms: Windows
+      Genre: MMORPG
+      Modes: Multiplayer
+      Engine: ** Not Provided! **
+      Series: Guild Wars
+      Composer: Jeremy Soule; Maclaine Diemer; Lena Raine; Stan LePard
+      Release year: 2012
+      Metacritic: 90
+
+4. STAR WARS™: The Old Republic™
+   App ID: 1286830 | Score: 4.4037
+   Release date: 20 Dec, 2011 | Price: 0,00 | Reviews: positive
+   Publishers: Electronic Arts | Developers: Broadsword
+   Genres: Massively Multiplayer|RPG|Free To Play
+   Tags: Free to Play|MMORPG|Multiplayer|Character Customization|Open World|RPG|Story Rich|Choices Matter|Massively Multiplayer|Sci-fi|Space|Adventure|Action|Third Person|PvP|Atmospheric|Action RPG|Controller|Party-Based RPG|Great Soundtrack
+   Wikipedia: Star Wars: The Old Republic (page 19879390)
+      Director: James Ohlen
+      Producer: Dallas Dickinson
+      Designer: Damien Schubert; Georg Zoeller
+      Programmer: Thomas Boyd; Ken Shuck
+      Artist: Jeff Dobson
+      Writer: Drew Karpyshyn; Daniel Erickson
+      Platforms: Microsoft Windows; macOS
+      Genre: Massively multiplayer online role-playing game
+      Modes: Multiplayer
+      Engine: HeroEngine
+      Series: Star Wars: Knights of the Old Republic
+      Composer: Mark Griskey; Gordy Haab
+      Release year: 2011
+      Metacritic: 85
+
+============================================================
+

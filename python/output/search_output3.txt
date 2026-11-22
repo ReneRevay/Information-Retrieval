@@ -1,0 +1,225 @@
+Query: 8 gb ram windows racing positive
+TF: custom | IDF: custom | Operator: AND | Top: 10
+------------------------------------------------------------
+1. GRIP: Combat Racing
+   App ID: 396900 | Score: 59.8080
+   Release date: 6 Nov, 2018 | Price: 2,99 | Reviews: positive
+   Publishers: Wired Productions | Developers: Caged Element
+   Genres: Action|Indie|Racing
+   Tags: Racing|Action|Indie|Automobile Sim|Futuristic|Combat Racing|Multiplayer|Fast-Paced|Split Screen|Local Multiplayer|Driving|Arcade|Sci-fi|Great Soundtrack|Vehicular Combat|Singleplayer|VR|Combat|Shooter|4 Player Local
+
+2. Mini Motor Racing X
+   App ID: 1318080 | Score: 59.8067
+   Release date: 23 Jun, 2020 | Price: 1,24 | Reviews: positive
+   Publishers: Nextgen Reality Pty Ltd. | Developers: The Binary Mill
+   Genres: Indie|Racing
+   Tags: Racing|Indie|Top-Down|VR|Local Co-Op|Combat Racing|Arcade|First-Person|Online Co-Op|Split Screen|Family Friendly|Replay Value|Action|Great Soundtrack|Casual|Party Game
+
+3. Redout 2
+   App ID: 1799930 | Score: 55.9297
+   Release date: 16 Jun, 2022 | Price: 5,99 | Reviews: positive
+   Publishers: 34BigThings srl | Developers: 34BigThings srl
+   Genres: Action|Racing|Sports
+   Tags: Racing|Flight|PvP|Combat Racing|Driving|Sports|Soundtrack|Space|Physics|Competitive|Artificial Intelligence|Arcade|Automobile Sim|Space Sim|eSports|Character Customization|3D|Simulation|Controller|Colorful
+
+4. Exo Rally Championship
+   App ID: 2262020 | Score: 51.7165
+   Release date: 7 Jun, 2026 | Price: 14,70 | Reviews: positive
+   Publishers: Future Friends Games | Developers: Exbleative
+   Genres: Action|Racing|Simulation
+   Tags: Racing|Simulation|Procedural Generation|Driving|Sports|Offroad|Space|Singleplayer|Perma Death|Physics|Competitive|Automobile Sim|Space Sim|3D|First-Person|Third Person|Sci-fi|Realistic|Asynchronous Multiplayer|Management
+
+5. Turbo Sloths
+   App ID: 1760730 | Score: 51.7154
+   Release date: 8 Dec, 2022 | Price: 4,87 | Reviews: positive
+   Publishers: RainStyle games | Developers: RainStyle games
+   Genres: Action|Adventure|Indie|Racing|Simulation|Sports
+   Tags: Singleplayer|PvE|Combat Racing|Racing|Combat|Arcade|3D|Driving|Atmospheric|First-Person|Old School|Third Person|Split Screen|Controller|Local Multiplayer|Action|Futuristic|Linear|Automobile Sim|Adventure
+
+6. Turbo Golf Racing
+   App ID: 1324350 | Score: 51.5414
+   Release date: 4 Apr, 2024 | Price: 1,75 | Reviews: positive
+   Publishers: Hugecalf Studios | Developers: Hugecalf Studios
+   Genres: Action|Racing|Sports
+   Tags: Racing|Golf|Sports|Multiplayer|Driving|Arcade|Combat Racing|eSports|Party Game|Action|Mini Golf|Controller|Physics|3D|Singleplayer|Flight|Party|Character Customization|PvP|Vehicular Combat
+
+7. Touge Shakai
+   App ID: 2113900 | Score: 51.5414
+   Release date: 7 Jan, 2023 | Price: 11,83 | Reviews: positive
+   Publishers: Raiyon Studios Pte Ltd | Developers: Raiyon Studios Pte Ltd
+   Genres: Indie|Racing|Simulation|Sports|Early Access
+   Tags: Early Access|Racing|1990's|Driving|Immersive Sim|Automobile Sim|Physics|Simulation|Combat Racing|VR|Controller|PvP|Arcade|Character Customization|First-Person|3D|Third Person|Vehicular Combat|Realistic|Stylized
+
+8. WRC 5 FIA World Rally Championship
+   App ID: 354160 | Score: 51.5414
+   Release date: 8 Oct, 2015 | Price: 0,99 | Reviews: positive
+   Publishers: Nacon | Developers: KT Racing
+   Genres: Racing
+   Tags: Racing|Automobile Sim|Multiplayer|Simulation|Offroad|Driving|Arcade|Realistic|Singleplayer
+
+9. TRYP FPV: Drone Racer Simulator
+   App ID: 1881200 | Score: 46.6642
+   Release date: 30 Jun, 2022 | Price: 13,19 | Reviews: positive
+   Publishers: UNDEAD BATTERY | Developers: UNDEAD BATTERY
+   Genres: Indie|Racing|Simulation|Sports|Early Access
+   Tags: Early Access|Flight|Immersive Sim|eSports|Open World|Racing|Exploration|Education|Sports|Science|Physics|First-Person|Controller|Simulation|3D|Realistic|6DOF|Singleplayer|Indie|Asynchronous Multiplayer
+
+10. Slopecrashers
+   App ID: 1619580 | Score: 46.6640
+   Release date: 4 Dec, 2024 | Price: 10,49 | Reviews: positive
+   Publishers: byteparrot | Developers: byteparrot
+   Genres: Action|Casual|Indie|Racing|Sports
+   Tags: Combat Racing|Exploration|Split Screen|Racing|Animals|Sports|Skiing|Snowboarding|Capybaras|PvP|Arcade|Character Customization|3D|Snow|Family Friendly|Controller|Cartoony|Action|Casual|Colorful
+
+============================================================
+
+Query: 8 gb ram windows racing positive
+TF: custom | IDF: natural | Operator: AND | Top: 10
+------------------------------------------------------------
+1. Aerofly FS 4 Flight Simulator
+   App ID: 1995890 | Score: 9.9507
+   Release date: 4 Jul, 2022 | Price: 39,59 | Reviews: positive
+   Publishers: IPACS | Developers: IPACS
+   Genres: Action|Indie|Racing|Simulation
+   Tags: Flight|Simulation|Racing|Exploration|Sports|Realistic|VR|Immersive Sim|Open World|Action|Physics|3D|First-Person|Third Person|Indie|Singleplayer|Military|Combat|Difficult|Shooter
+
+2. Cranked Demo
+   App ID: 5268450 | Score: 9.1845
+   Release date: 2 Oct, 2026 | Price:  | Reviews: positive
+   Publishers: Session Syndicate | Developers: Session Syndicate
+   Genres: Action|Indie|Racing|Simulation|Sports
+   Tags: Action|Racing|Simulation|Sports|Exploration|3D|First-Person|Realistic|Stylized|Third Person|Bikes|BMX|Cycling|Indie|PvP|Moddable|Open World|Physics|Multiplayer|Singleplayer
+
+3. Liftoff®: FPV Drone Racing
+   App ID: 410340 | Score: 8.8233
+   Release date: 13 Sep, 2018 | Price: 17,99 | Reviews: positive
+   Publishers: LuGus Studios | Developers: LuGus Studios
+   Genres: Indie|Racing|Simulation|Sports
+   Tags: Simulation|Flight|Racing|Realistic|First-Person|Sports|Multiplayer|Indie|Immersive Sim|Early Access|Crafting|Level Editor|Singleplayer|Atmospheric|Exploration|Education|3D|Modern|Parkour|Science
+
+4. art of rally
+   App ID: 550320 | Score: 8.8233
+   Release date: 23 Sep, 2020 | Price: 12,49 | Reviews: positive
+   Publishers: Funselektor Labs Inc. | Developers: Funselektor Labs Inc.
+   Genres: Action|Indie|Racing|Simulation|Sports
+   Tags: Racing|Driving|Physics|Top-Down|Sports|Difficult|Automobile Sim|Relaxing|Arcade|Stylized|Atmospheric|Simulation|Offroad|Action|Singleplayer|Great Soundtrack|Controller|Soundtrack|Indie|Fast-Paced
+
+5. Gravel
+   App ID: 558260 | Score: 8.4044
+   Release date: 27 Feb, 2018 | Price: 1,99 | Reviews: positive
+   Publishers: Milestone S.r.l. | Developers: Milestone S.r.l.
+   Genres: Racing|Sports
+   Tags: Racing|Sports|Offroad|Automobile Sim|Driving|Multiplayer|Arcade|Open World|Action|Singleplayer
+
+6. Gravel
+   App ID: 802620 | Score: 8.4044
+   Release date: 27 Feb, 2018 | Price: 1,99 | Reviews: positive
+   Publishers: Milestone S.r.l. | Developers: Milestone S.r.l.
+   Genres: Racing|Sports
+   Tags: Racing|Sports|Offroad|Automobile Sim|Driving|Multiplayer|Arcade|Open World|Action|Singleplayer
+
+7. Turbo Sliders Unlimited
+   App ID: 1478340 | Score: 8.1058
+   Release date: 12 Sep, 2024 | Price: 9,74 | Reviews: positive
+   Publishers: Antti Mannisto | Developers: Antti Mannisto
+   Genres: Casual|Indie|Racing|Simulation|Sports
+   Tags: Sandbox|Racing|Combat Racing|Sports|PvP|Driving|Competitive|Moddable|Football (Soccer)|Automobile Sim|Level Editor|Arcade|eSports|3D|Top-Down|Split Screen|Parkour|Physics|3D Platformer|Third Person
+
+8. MXGP3 - The Official Motocross Videogame
+   App ID: 561600 | Score: 8.0612
+   Release date: 29 May, 2017 | Price: 1,99 | Reviews: positive
+   Publishers: Milestone S.r.l. | Developers: Milestone S.r.l.
+   Genres: Racing|Simulation|Sports
+   Tags: Racing|Simulation|Sports|Motocross|Motorbike|Multiplayer|Offroad|Bikes|Singleplayer
+
+9. Road Redemption
+   App ID: 300380 | Score: 7.8104
+   Release date: 7 Oct, 2019 | Price: 2,51 | Reviews: positive
+   Publishers: Tripwire Presents | Developers: Redemption Road|Pixel Dash Studios
+   Genres: Action|Adventure|Indie|Racing|Simulation
+   Tags: Vehicular Combat|Racing|Beat 'em up|Action|Motorbike|Violent|Multiplayer|Controller|Local Co-Op|Indie|Gore|PvP|Arcade|4 Player Local|Combat Racing|Co-op|Singleplayer|Local Multiplayer|Third Person|Funny
+
+10. X-Plane 12
+   App ID: 2014780 | Score: 7.7328
+   Release date: 17 Dec, 2022 | Price: 35,39 | Reviews: positive
+   Publishers: Laminar Research | Developers: Laminar Research
+   Genres: Simulation
+   Tags: Simulation|Flight|Realistic|VR|3D|Immersive Sim|Action-Adventure|First-Person|Atmospheric|Military|Controller|Relaxing|Choices Matter|Open World|Moddable|Physics|Tutorial|Co-op|Multiplayer|Singleplayer
+
+============================================================
+
+Query: 8 gb ram windows racing positive
+TF: max | IDF: custom | Operator: AND | Top: 10
+------------------------------------------------------------
+1. Zeepkist Demo
+   App ID: 3320860 | Score: 20.4332
+   Release date: 20 Nov, 2024 | Price:  | Reviews: positive
+   Publishers: Steelpan Interactive | Developers: Steelpan Interactive
+   Genres: Action|Indie|Racing|Sports
+   Tags: Racing|Action|Arcade|4 Player Local|Local Multiplayer|Funny|Physics|3D|Family Friendly|Cartoony|Colorful|Cute|Split Screen|Stylized|Third Person|Character Customization|Controller|Singleplayer|Indie|Sports
+
+2. LookPilot
+   App ID: 3326890 | Score: 20.4331
+   Release date: 11 Aug, 2025 | Price: 9,29 | Reviews: positive
+   Publishers: LookPilot | Developers: LookPilot
+   Genres: Racing|Simulation|Utilities
+   Tags: Simulation|Utilities|Racing|Software|TrackIR|Flight|Gaming|Relaxing|Immersive|Realistic|Open World|Immersive Sim|Transportation
+
+3. LookPilot
+   App ID: 3517680 | Score: 20.4331
+   Release date: 11 Aug, 2025 | Price: 9,29 | Reviews: positive
+   Publishers: LookPilot | Developers: LookPilot
+   Genres: Racing|Simulation|Utilities
+   Tags: Simulation|Utilities|Racing|Software|TrackIR|Flight|Gaming|Relaxing|Immersive|Realistic|Open World|Immersive Sim|Transportation
+
+4. Wreckfest
+   App ID: 228380 | Score: 20.4097
+   Release date: 14 Jun, 2018 | Price: 7,49 | Reviews: positive
+   Publishers: THQ Nordic | Developers: Bugbear
+   Genres: Action|Indie|Racing|Simulation|Sports
+   Tags: Racing|Destruction|Automobile Sim|Simulation|Multiplayer|Driving|Physics|Action|Indie|Sports|Singleplayer|Realistic|Funny|Arcade|Early Access|Sandbox|Co-op|Third Person|Open World|Atmospheric
+
+5. Slopecrashers
+   App ID: 1619580 | Score: 20.3958
+   Release date: 4 Dec, 2024 | Price: 10,49 | Reviews: positive
+   Publishers: byteparrot | Developers: byteparrot
+   Genres: Action|Casual|Indie|Racing|Sports
+   Tags: Combat Racing|Exploration|Split Screen|Racing|Animals|Sports|Skiing|Snowboarding|Capybaras|PvP|Arcade|Character Customization|3D|Snow|Family Friendly|Controller|Cartoony|Action|Casual|Colorful
+
+6. WRC 8 FIA World Rally Championship
+   App ID: 1004750 | Score: 20.3955
+   Release date: 8 Sep, 2020 | Price: 2,99 | Reviews: positive
+   Publishers: Nacon | Developers: KT Racing
+   Genres: Racing|Simulation|Sports
+   Tags: Singleplayer|Racing|Score Attack|Driving|Sports|Automobile Sim|Physics|PvP|Time Management|Management|Competitive|eSports|3D|First-Person|Open World|Colorful|Third Person|Simulation|Realistic|Offroad
+
+7. Formula Legends
+   App ID: 3194360 | Score: 20.3900
+   Release date: 18 Sep, 2025 | Price: 9,99 | Reviews: positive
+   Publishers: 3DClouds | Developers: 3DClouds
+   Genres: Action|Casual|Indie|Racing|Sports
+   Tags: Racing|Sports|Arcade|3D|Colorful|Stylized|Action|Top-Down|Driving|1980s|1990's|Indie|Casual|Retro|Moddable|Singleplayer|Tutorial
+
+8. Formula Legends
+   App ID: 3711720 | Score: 20.3900
+   Release date: 18 Sep, 2025 | Price: 9,99 | Reviews: positive
+   Publishers: 3DClouds | Developers: 3DClouds
+   Genres: Action|Casual|Indie|Racing|Sports
+   Tags: Racing|Sports|Arcade|3D|Colorful|Stylized|Action|Top-Down|Driving|1980s|1990's|Indie|Casual|Retro|Moddable|Singleplayer|Tutorial
+
+9. Pulse Drive Demo
+   App ID: 4902850 | Score: 20.3900
+   Release date: 29 Sep, 2026 | Price:  | Reviews: positive
+   Publishers: Nemi's Brainworms | Developers: Nemi
+   Genres: Indie|Racing
+   Tags: Racing|Rhythm|Arcade|Physics|Colorful|Singleplayer|3D|Minimalist|Psychedelic|Stylized|Indie|Third Person|Controller|Tutorial|3D Platformer
+
+10. Turbo Sloths
+   App ID: 1760730 | Score: 20.3861
+   Release date: 8 Dec, 2022 | Price: 4,87 | Reviews: positive
+   Publishers: RainStyle games | Developers: RainStyle games
+   Genres: Action|Adventure|Indie|Racing|Simulation|Sports
+   Tags: Singleplayer|PvE|Combat Racing|Racing|Combat|Arcade|3D|Driving|Atmospheric|First-Person|Old School|Third Person|Split Screen|Controller|Local Multiplayer|Action|Futuristic|Linear|Automobile Sim|Adventure
+
+============================================================
+
