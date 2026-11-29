@@ -792,5 +792,1865 @@ Input: steam_wiki_joined.tsv | Operator: AND | Top: 10 | Year: - | Min metacriti
       Release year: 2011
       Metacritic: 85
 
+Query: metroidvania "hand-drawn"
+Lucene query: +(+((title:metroidvania)^5.0 (title_wiki:metroidvania)^4.0 (tags:metroidvania)^2.0 (genres:metroidvania)^2.0 (genre:metroidvania)^2.0 (series:metroidvania)^2.0 (short_description:metroidvania)^1.5 (developers:metroidvania)^1.0 (publishers:metroidvania)^1.0 (reviews:metroidvania)^1.0 (release_date:metroidvania)^1.0 (price_text:metroidvania)^1.0 (minimum_requirements:metroidvania)^1.0 (director:metroidvania)^1.0 (producer:metroidvania)^1.0 (designer:metroidvania)^1.0 (programmer:metroidvania)^1.0 (artist:metroidvania)^1.0 (writer:metroidvania)^1.0 (composer:metroidvania)^1.0 (platforms:metroidvania)^1.0 (modes:metroidvania)^1.0 (engine:metroidvania)^1.0 (gameplay:metroidvania)^1.0 (categories:metroidvania)^1.0 (more_like_this:metroidvania)^0.5) +((title:"hand drawn")^5.0 (title_wiki:"hand drawn")^4.0 (tags:"hand drawn")^2.0 (genres:"hand drawn")^2.0 (genre:"hand drawn")^2.0 (series:"hand drawn")^2.0 (short_description:"hand drawn")^1.5 (developers:"hand drawn")^1.0 (publishers:"hand drawn")^1.0 (reviews:"hand drawn")^1.0 (release_date:"hand drawn")^1.0 (price_text:"hand drawn")^1.0 (minimum_requirements:"hand drawn")^1.0 (director:"hand drawn")^1.0 (producer:"hand drawn")^1.0 (designer:"hand drawn")^1.0 (programmer:"hand drawn")^1.0 (artist:"hand drawn")^1.0 (writer:"hand drawn")^1.0 (composer:"hand drawn")^1.0 (platforms:"hand drawn")^1.0 (modes:"hand drawn")^1.0 (engine:"hand drawn")^1.0 (gameplay:"hand drawn")^1.0 (categories:"hand drawn")^1.0 (more_like_this:"hand drawn")^0.5))
+Input: steam_wiki_joined.tsv | Operator: AND | Top: 10 | Year: - | Min metacritic: - | Max price: -
+------------------------------------------------------------
+1. Well Dweller
+   App ID: 3699590 | Score: 25.0502
+   Release date: 22 Sep, 2026 | Price: 12,11 | Reviews: positive
+   Publishers: Kyle Thompson|Top Hat Studios, Inc.|Doyoyo Games | Developers: Kyle Thompson
+   Genres: Action|Adventure|Indie|RPG
+   Tags: Metroidvania|Dark Fantasy|Action-Adventure|Horror|Action|Cute|Adventure|Hand-drawn|Platformer|2D Platformer|Exploration|Side Scroller|2D|Dark|Gothic|Lore-Rich|Medieval|Open World|Singleplayer|Story Rich
+   Wikipedia: Well Dweller (page 84337692)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Kyle Thompson
+      Programmer: Kyle Thompson
+      Artist: Kyle Thompson
+      Writer: ** Not Provided! **
+      Platforms: Windows, Nintendo Switch, Nintendo Switch 2, PlayStation 5, Xbox Series X/S
+      Genre: Metroidvania
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: Eric Thompson
+      Release year: 2026
+      Metacritic: 91
+
+2. Well Dweller
+   App ID: 4540890 | Score: 25.0502
+   Release date: 22 Sep, 2026 | Price: 12,11 | Reviews: positive
+   Publishers: Kyle Thompson|Top Hat Studios, Inc.|Doyoyo Games | Developers: Kyle Thompson
+   Genres: Action|Adventure|Indie|RPG
+   Tags: Metroidvania|Dark Fantasy|Action-Adventure|Horror|Action|Cute|Adventure|Hand-drawn|Platformer|2D Platformer|Exploration|Side Scroller|2D|Dark|Gothic|Lore-Rich|Medieval|Open World|Singleplayer|Story Rich
+   Wikipedia: Well Dweller (page 84337692)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Kyle Thompson
+      Programmer: Kyle Thompson
+      Artist: Kyle Thompson
+      Writer: ** Not Provided! **
+      Platforms: Windows, Nintendo Switch, Nintendo Switch 2, PlayStation 5, Xbox Series X/S
+      Genre: Metroidvania
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: Eric Thompson
+      Release year: 2026
+      Metacritic: 91
+
+3. Hollow Knight
+   App ID: 367520 | Score: 22.7607
+   Release date: 24 Feb, 2017 | Price: 14,79 | Reviews: positive
+   Publishers: Team Cherry | Developers: Team Cherry
+   Genres: Action|Adventure|Indie
+   Tags: Metroidvania|Platformer|Souls-like|Difficult|Great Soundtrack|2D|Indie|Singleplayer|Exploration|Atmospheric|Adventure|Story Rich|Hand-drawn|Multiple Endings|Action|Dark Fantasy|Open World|Cute|Controller|Side Scroller
+   Wikipedia: Hollow Knight (page 53391134)
+      Director: Ari Gibson; William Pellen
+      Producer: ** Not Provided! **
+      Designer: Ari Gibson; William Pellen
+      Programmer: William Pellen; David Kazi; Jasmine Vine
+      Artist: Ari Gibson
+      Writer: Ari Gibson; William Pellen
+      Platforms: Windows; Linux; macOS; Nintendo Switch; PlayStation 4; Xbox One; Nintendo Switch 2; PlayStation 5; Xbox Series X/S
+      Genre: Metroidvania
+      Modes: Single-player
+      Engine: Unity
+      Series: Hollow Knight
+      Composer: Christopher Larkin
+      Release year: 2017
+      Metacritic: 87
+
+4. Constance
+   App ID: 2313700 | Score: 21.2230
+   Release date: 24 Nov, 2025 | Price: 14,62 | Reviews: positive
+   Publishers: Blue Backpack|ByteRockers' Games|PARCO GAMES | Developers: Blue Backpack
+   Genres: Action|Adventure|Indie
+   Tags: Metroidvania|2D|Platformer|Action|Action-Adventure|Indie|Singleplayer|Hand-drawn|Adventure|Emotional|Exploration|Atmospheric|Nonlinear|Female Protagonist|Story Rich|Psychological|Cute|Open World|Controller|Side Scroller
+   Wikipedia: Constance (page 82293799)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows; Nintendo Switch; PlayStation 5; Xbox Series X/S; Nintendo Switch 2
+      Genre: Metroidvania, action
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: Tiago Rodrigues
+      Release year: 2025
+      Metacritic: 81
+
+5. Crypt Custodian
+   App ID: 2394650 | Score: 20.3840
+   Release date: 27 Aug, 2024 | Price: 11,70 | Reviews: positive
+   Publishers: Kyle Thompson|Top Hat Studios, Inc.|H2 Interactive Co., Ltd. | Developers: Kyle Thompson
+   Genres: Adventure
+   Tags: Metroidvania|Adventure|Action|Exploration|Atmospheric|Cute|Indie|Cats|Action RPG|Action-Adventure|Story Rich|Platformer|Hand-drawn|Funny|Nonlinear|Colorful|Dungeon Crawler|Puzzle|Singleplayer|RPG
+   Wikipedia: Crypt Custodian (page 82190823)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Kyle Thompson
+      Programmer: Kyle Thompson
+      Artist: Kyle Thompson
+      Writer: ** Not Provided! **
+      Platforms: Nintendo Switch; PlayStation 4; PlayStation 5; Xbox One; Xbox Series X/S
+      Genre: Metroidvania
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: Eric Thompson
+      Release year: 2024
+      Metacritic: 82
+
+6. MIO: Memories in Orbit
+   App ID: 1672810 | Score: 20.3284
+   Release date: 20 Jan, 2026 | Price: 13,99 | Reviews: positive
+   Publishers: Focus Entertainment | Developers: Douze Dixièmes
+   Genres: Action|Adventure|Indie
+   Tags: Metroidvania|Exploration|Platformer|Atmospheric|Singleplayer|Indie|Action-Adventure|Difficult|2D|Robots|Colorful|Souls-like|Hand-drawn|2D Platformer|Precision Platformer|Combat|Futuristic|Sci-fi|Action|Mystery
+   Wikipedia: MIO: Memories in Orbit (page 77179762)
+      Director: Oscar Blumberg
+      Producer: Sarah Hourcade; George Herrmann
+      Designer: ** Not Provided! **
+      Programmer: Quentin Ferragu; Sevan Kazandjian
+      Artist: Etienne Thibault Buisson
+      Writer: Tom Ariaudo
+      Platforms: Nintendo Switch; Nintendo Switch 2; PlayStation 5; Windows; Xbox Series X/S
+      Genre: Metroidvania
+      Modes: Single-player
+      Engine: Joran Bigalet
+      Series: ** Not Provided! **
+      Composer: Nicolas Gueguen
+      Release year: 2026
+      Metacritic: 81
+
+7. Never Grave: The Witch and The Curse
+   App ID: 2395770 | Score: 20.1359
+   Release date: 4 Mar, 2026 | Price: 12,36 | Reviews: positive
+   Publishers: Pocketpair Publishing | Developers: Frontside 180
+   Genres: Action|Adventure|Indie
+   Tags: Metroidvania|Action Roguelike|Platformer|Roguelike|Hack and Slash|2D|Dark Fantasy|Anime|Female Protagonist|Action|Action-Adventure|PvE|Cooking|Controller|Hand-drawn|Fantasy|Agriculture|Magic|Crafting|Adventure
+   Wikipedia: Never Grave: The Witch and The Curse (page 81820440)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Nintendo Switch; PlayStation 4; PlayStation 5; Windows; Xbox Series X/S
+      Genre: Roguelike, metroidvania
+      Modes: Single-player, multiplayer
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2026
+      Metacritic: 72
+
+8. Silver Pines
+   App ID: 2333000 | Score: 19.1773
+   Release date: 8 Oct, 2026 | Price: 22,49 | Reviews: 
+   Publishers: Team17 | Developers: Wych Elm
+   Genres: Action|Adventure|Indie|RPG
+   Tags: Exploration|Horror|Metroidvania|2.5D|Survival Horror|Side Scroller|Action-Adventure|Inventory Management|1990's|Noir|Dynamic Narration|Psychological Horror|Open World|Action|Story Rich|Hand-drawn|Atmospheric|Mystery|Adventure|Combat
+   Wikipedia: Silver Pines (page 83538310)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Nintendo Switch; Nintendo Switch 2; PlayStation 5; Windows; Xbox Series X and Series S
+      Genre: Survival horror, Metroidvania
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2026
+      Metacritic: 85
+
+9. SHINOBI: Art of Vengeance
+   App ID: 2361770 | Score: 17.6311
+   Release date: 28 Aug, 2025 | Price: 14,99 | Reviews: positive
+   Publishers: SEGA | Developers: SEGA|Lizardcube
+   Genres: Action
+   Tags: Action|2D Platformer|Platformer|Metroidvania|Singleplayer|Ninja|2D|Hack and Slash|Hand-drawn|Martial Arts|Side Scroller|Cartoon|Arcade|Animation & Modeling|Retro|Stylized
+   Wikipedia: Shinobi: Art of Vengeance (page 79215968)
+      Director: Ben Fiquet
+      Producer: Sacha Szymoniak
+      Designer: Frédéric Vincent
+      Programmer: Vincent Lesueur
+      Artist: Ben Fiquet
+      Writer: ** Not Provided! **
+      Platforms: Nintendo Switch; PlayStation 4; PlayStation 5; Windows; Xbox One; Xbox Series X/S; Nintendo Switch 2
+      Genre: Platformer
+      Modes: Single-player
+      Engine: Unity
+      Series: Shinobi
+      Composer: Tee Lopes
+      Release year: 2025
+      Metacritic: 85
+
+10. Solateria
+   App ID: 3962990 | Score: 17.4986
+   Release date: 12 Mar, 2026 | Price: 13,65 | Reviews: positive
+   Publishers: SHINSEGAE INFORMATION and COMMUNICATION Inc. | Developers: Studio Doodal
+   Genres: Action|Adventure|Indie
+   Tags: Metroidvania|Souls-like|Difficult|Hand-drawn|2D|Exploration|Story Rich|Platformer|Dark Fantasy|Action|Adventure|2D Platformer|Indie|Combat|Multiple Endings|Controller|Atmospheric|Singleplayer|Dark|Lore-Rich
+
+============================================================
+
+Query: "tower defense" (co-op OR cooperative)
+Lucene query: +(+((title:"tower defense")^5.0 (title_wiki:"tower defense")^4.0 (tags:"tower defense")^2.0 (genres:"tower defense")^2.0 (genre:"tower defense")^2.0 (series:"tower defense")^2.0 (short_description:"tower defense")^1.5 (developers:"tower defense")^1.0 (publishers:"tower defense")^1.0 (reviews:"tower defense")^1.0 (release_date:"tower defense")^1.0 (price_text:"tower defense")^1.0 (minimum_requirements:"tower defense")^1.0 (director:"tower defense")^1.0 (producer:"tower defense")^1.0 (designer:"tower defense")^1.0 (programmer:"tower defense")^1.0 (artist:"tower defense")^1.0 (writer:"tower defense")^1.0 (composer:"tower defense")^1.0 (platforms:"tower defense")^1.0 (modes:"tower defense")^1.0 (engine:"tower defense")^1.0 (gameplay:"tower defense")^1.0 (categories:"tower defense")^1.0 (more_like_this:"tower defense")^0.5) +((((title:co)^5.0 (title_wiki:co)^4.0 (tags:co)^2.0 (genres:co)^2.0 (genre:co)^2.0 (series:co)^2.0 (short_description:co)^1.5 (developers:co)^1.0 (publishers:co)^1.0 (reviews:co)^1.0 (release_date:co)^1.0 (price_text:co)^1.0 (minimum_requirements:co)^1.0 (director:co)^1.0 (producer:co)^1.0 (designer:co)^1.0 (programmer:co)^1.0 (artist:co)^1.0 (writer:co)^1.0 (composer:co)^1.0 (platforms:co)^1.0 (modes:co)^1.0 (engine:co)^1.0 (gameplay:co)^1.0 (categories:co)^1.0 (more_like_this:co)^0.5) ((title:op)^5.0 (title_wiki:op)^4.0 (tags:op)^2.0 (genres:op)^2.0 (genre:op)^2.0 (series:op)^2.0 (short_description:op)^1.5 (developers:op)^1.0 (publishers:op)^1.0 (reviews:op)^1.0 (release_date:op)^1.0 (price_text:op)^1.0 (minimum_requirements:op)^1.0 (director:op)^1.0 (producer:op)^1.0 (designer:op)^1.0 (programmer:op)^1.0 (artist:op)^1.0 (writer:op)^1.0 (composer:op)^1.0 (platforms:op)^1.0 (modes:op)^1.0 (engine:op)^1.0 (gameplay:op)^1.0 (categories:op)^1.0 (more_like_this:op)^0.5)) ((title:cooperative)^5.0 (title_wiki:cooperative)^4.0 (tags:cooperative)^2.0 (genres:cooperative)^2.0 (genre:cooperative)^2.0 (series:cooperative)^2.0 (short_description:cooperative)^1.5 (developers:cooperative)^1.0 (publishers:cooperative)^1.0 (reviews:cooperative)^1.0 (release_date:cooperative)^1.0 (price_text:cooperative)^1.0 (minimum_requirements:cooperative)^1.0 (director:cooperative)^1.0 (producer:cooperative)^1.0 (designer:cooperative)^1.0 (programmer:cooperative)^1.0 (artist:cooperative)^1.0 (writer:cooperative)^1.0 (composer:cooperative)^1.0 (platforms:cooperative)^1.0 (modes:cooperative)^1.0 (engine:cooperative)^1.0 (gameplay:cooperative)^1.0 (categories:cooperative)^1.0 (more_like_this:cooperative)^0.5)))
+Input: steam_wiki_joined.tsv | Operator: AND | Top: 10 | Year: - | Min metacritic: - | Max price: -
+------------------------------------------------------------
+1. Bloons TD 6
+   App ID: 960090 | Score: 38.6101
+   Release date: 17 Dec, 2018 | Price: 4,82 | Reviews: positive
+   Publishers: Ninja Kiwi | Developers: Ninja Kiwi
+   Genres: Strategy
+   Tags: Tower Defense|Strategy|Multiplayer|Singleplayer|Online Co-Op|Co-op|Family Friendly|Casual|3D|Cartoony|Sandbox|Great Soundtrack|2D|Difficult|Touch-Friendly|Cute|Funny|Addictive|Survival|Action
+   Wikipedia: Bloons TD 6 (page 67268169)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: ** Not Provided! **
+      Genre: Tower defense
+      Modes: Single-player, multiplayer
+      Engine: Unity
+      Series: Bloons TD
+      Composer: ** Not Provided! **
+      Release year: 2018
+      Metacritic: ** Not Provided! **
+
+2. Legion TD 2 - Multiplayer Tower Defense
+   App ID: 469600 | Score: 38.1361
+   Release date: 1 Oct, 2021 | Price: 6,89 | Reviews: positive
+   Publishers: AutoAttack Games | Developers: AutoAttack Games
+   Genres: Casual|Indie|Strategy
+   Tags: Tower Defense|Multiplayer|Auto Battler|Strategy|PvP|Replay Value|Competitive|Online Co-Op|Co-op|PvE|Base Building|Resource Management|Fantasy|Sci-fi|Magic|3D|Mechs|Survival|2D|Medieval
+
+3. Mindustry
+   App ID: 1127400 | Score: 32.3625
+   Release date: 26 Sep, 2019 | Price: 3,99 | Reviews: positive
+   Publishers: AnukenDev | Developers: AnukenDev
+   Genres: Strategy
+   Tags: Automation|Base Building|Tower Defense|Resource Management|RTS|Strategy|Building|Sandbox|Multiplayer|Co-op|2D|Online Co-Op|Singleplayer|PvE|PvP|Sci-fi|Moddable|Action|Indie|Level Editor
+   Wikipedia: Mindustry (page 74004749)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: Anuken
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows, macOS, Linux, Android, iOS
+      Genre: tower defense, 4X, real-time strategy, factory management
+      Modes: Single-player, multiplayer
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: Anuken
+      Release year: 2017
+      Metacritic: ** Not Provided! **
+
+4. Element TD 2 - Tower Defense
+   App ID: 1018830 | Score: 31.1726
+   Release date: 2 Apr, 2021 | Price: 5,91 | Reviews: positive
+   Publishers: Element Studios | Developers: Element Studios
+   Genres: Indie|Strategy
+   Tags: Tower Defense|Real Time Tactics|Multiplayer|Fantasy|Strategy|PvE|PvP|Team-Based|Competitive|Character Customization|RTS|3D|Tactical|Score Attack|Building|Co-op|Online Co-Op|Singleplayer|Replay Value|Indie
+
+5. Galaxy Critter Co.
+   App ID: 4299880 | Score: 30.4889
+   Release date: 27 Sep, 2026 | Price: 5,22 | Reviews: mixed
+   Publishers: Rat2 Studio | Developers: Rat2 Studio
+   Genres: Action|Indie|RPG|Strategy
+   Tags: Action Roguelike|Tower Defense|Cute|Singleplayer|Top-Down Shooter|Roguelike|Base Building|Colorful|Strategy|Building|Sci-fi|2D|Dark Humor|Survival|Stylized|Funny|RPG|Roguelite|Cartoon|Top-Down
+
+6. Plants vs. Zombies™: Replanted
+   App ID: 3654560 | Score: 30.1967
+   Release date: 23 Oct, 2025 | Price: 11,99 | Reviews: positive
+   Publishers: Electronic Arts | Developers: PopCap Games|The Lost Pixels
+   Genres: Strategy
+   Tags: Tower Defense|Local Multiplayer|Zombies|Local Co-Op|Retro|Casual|Remake|Singleplayer|Comedy|Cartoony|Strategy|Minigames|Artificial Intelligence|Cartoon|Funny|Cute|Old School|Co-op|Multiplayer|PvP
+   Wikipedia: Plants vs. Zombies: Replanted (page 80586658)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: ** Not Provided! **
+      Genre: Tower defense, strategy
+      Modes: Single-player, multiplayer
+      Engine: Unity
+      Series: Plants vs. Zombies
+      Composer: Laura Shigihara; The String Revolution
+      Release year: 2025
+      Metacritic: 75
+
+7. Orcs Must Die! 3
+   App ID: 1522820 | Score: 29.9688
+   Release date: 23 Jul, 2021 | Price: 6,24 | Reviews: positive
+   Publishers: Robot Entertainment | Developers: Robot Entertainment
+   Genres: Action|Adventure|Indie|Strategy
+   Tags: Tower Defense|Co-op|Strategy|Third-Person Shooter|PvE|Action|Multiplayer|Third Person|Online Co-Op|3D|Funny|Fantasy|Co-op Campaign|Adventure|Combat|Physics|Singleplayer|Stylized|Comedy|Cartoony
+   Wikipedia: Orcs Must Die! 3 (page 65978732)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Stadia; Microsoft Windows; PlayStation 4; PlayStation 5; Xbox One; Xbox Series X/S
+      Genre: Tower defense, action
+      Modes: Single-player, multiplayer
+      Engine: Unreal Engine 4
+      Series: Orcs Must Die!
+      Composer: ** Not Provided! **
+      Release year: 2020
+      Metacritic: 73
+
+8. Dungeon Defenders
+   App ID: 65800 | Score: 27.9316
+   Release date: 18 Oct, 2011 | Price: 2,95 | Reviews: positive
+   Publishers: Chromatic Games | Developers: Chromatic Games
+   Genres: Action|Indie|RPG|Strategy
+   Tags: Multiplayer|Online Co-Op|Tower Defense|Singleplayer|Strategy|Survival|Action RPG|Character Customization|Tactical|Family Friendly|Funny|Building|Fantasy|PvE|Strategy RPG|Moddable|RPG|Third Person|3D|Team-Based
+   Wikipedia: Dungeon Defenders (page 30040518)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: iOS; Android; PlayStation 3 (PSN); Xbox 360 (XBLA); Windows; Mac OS X; Linux
+      Genre: Tower defense, action role-playing
+      Modes: Single-player, multiplayer
+      Engine: Unreal Engine 3
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2010
+      Metacritic: 66
+
+9. Kingdom Two Crowns
+   App ID: 701160 | Score: 23.1362
+   Release date: 11 Dec, 2018 | Price: 1,99 | Reviews: positive
+   Publishers: Raw Fury | Developers: Fury Studios|Coatsink
+   Genres: Adventure|Indie|Simulation|Strategy
+   Tags: Tower Defense|Minimalist|City Builder|Building|Singleplayer|Base Building|Medieval|Strategy|Fantasy|Atmospheric|Colony Sim|Survival|Co-op|Controller|Adventure|Simulation|Local Multiplayer|Pixel Graphics|Multiplayer|Online Co-Op
+   Wikipedia: Kingdom Two Crowns (page 72195478)
+      Director: Gordon Van Dyke
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows; macOS; PlayStation 4; Nintendo Switch; Xbox One; iOS; Android
+      Genre: Strategy, management
+      Modes: Single-player, multiplayer
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2018
+      Metacritic: 85
+
+10. Starfall Defense
+   App ID: 5323250 | Score: 20.8623
+   Release date: Coming soon | Price: 0,00 | Reviews: 
+   Publishers: Astrix Game Studio | Developers: Astrix Game Studio
+   Genres: Casual|Strategy|Free To Play|Early Access
+   Tags: Free to Play|Strategy|Tower Defense|Online Co-Op|PvP|Card Battler|Auto Battler|Card Game|2D|Sci-fi|Early Access|Casual|Space|Mythology|Co-op|Multiplayer
+
+============================================================
+
+Query: ("real-time strategy" OR RTS) medieval
+Lucene query: +(+(((title:"real time strategy")^5.0 (title_wiki:"real time strategy")^4.0 (tags:"real time strategy")^2.0 (genres:"real time strategy")^2.0 (genre:"real time strategy")^2.0 (series:"real time strategy")^2.0 (short_description:"real time strategy")^1.5 (developers:"real time strategy")^1.0 (publishers:"real time strategy")^1.0 (reviews:"real time strategy")^1.0 (release_date:"real time strategy")^1.0 (price_text:"real time strategy")^1.0 (minimum_requirements:"real time strategy")^1.0 (director:"real time strategy")^1.0 (producer:"real time strategy")^1.0 (designer:"real time strategy")^1.0 (programmer:"real time strategy")^1.0 (artist:"real time strategy")^1.0 (writer:"real time strategy")^1.0 (composer:"real time strategy")^1.0 (platforms:"real time strategy")^1.0 (modes:"real time strategy")^1.0 (engine:"real time strategy")^1.0 (gameplay:"real time strategy")^1.0 (categories:"real time strategy")^1.0 (more_like_this:"real time strategy")^0.5) ((title:rts)^5.0 (title_wiki:rts)^4.0 (tags:rts)^2.0 (genres:rts)^2.0 (genre:rts)^2.0 (series:rts)^2.0 (short_description:rts)^1.5 (developers:rts)^1.0 (publishers:rts)^1.0 (reviews:rts)^1.0 (release_date:rts)^1.0 (price_text:rts)^1.0 (minimum_requirements:rts)^1.0 (director:rts)^1.0 (producer:rts)^1.0 (designer:rts)^1.0 (programmer:rts)^1.0 (artist:rts)^1.0 (writer:rts)^1.0 (composer:rts)^1.0 (platforms:rts)^1.0 (modes:rts)^1.0 (engine:rts)^1.0 (gameplay:rts)^1.0 (categories:rts)^1.0 (more_like_this:rts)^0.5)) +((title:medieval)^5.0 (title_wiki:medieval)^4.0 (tags:medieval)^2.0 (genres:medieval)^2.0 (genre:medieval)^2.0 (series:medieval)^2.0 (short_description:medieval)^1.5 (developers:medieval)^1.0 (publishers:medieval)^1.0 (reviews:medieval)^1.0 (release_date:medieval)^1.0 (price_text:medieval)^1.0 (minimum_requirements:medieval)^1.0 (director:medieval)^1.0 (producer:medieval)^1.0 (designer:medieval)^1.0 (programmer:medieval)^1.0 (artist:medieval)^1.0 (writer:medieval)^1.0 (composer:medieval)^1.0 (platforms:medieval)^1.0 (modes:medieval)^1.0 (engine:medieval)^1.0 (gameplay:medieval)^1.0 (categories:medieval)^1.0 (more_like_this:medieval)^0.5))
+Input: steam_wiki_joined.tsv | Operator: AND | Top: 10 | Year: - | Min metacritic: - | Max price: -
+------------------------------------------------------------
+1. Going Medieval
+   App ID: 1029780 | Score: 37.7054
+   Release date: 17 Mar, 2026 | Price: 22,49 | Reviews: positive
+   Publishers: Mythwright | Developers: Foxy Voxel
+   Genres: Indie|RPG|Simulation|Strategy
+   Tags: Colony Sim|Base Building|Strategy|Voxel|Survival|Management|City Builder|Singleplayer|Sandbox|Nature|RTS|Economy|Moddable|Historical|Real Time Tactics|Simulation|RPG|Procedural Generation|PvE|Crafting
+   Wikipedia: Going Medieval (page 82972669)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows
+      Genre: City-building, Colony management
+      Modes: Single-player
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2026
+      Metacritic: 76
+
+2. Going Medieval
+   App ID: 1435830 | Score: 37.7054
+   Release date: 17 Mar, 2026 | Price: 22,49 | Reviews: positive
+   Publishers: Mythwright | Developers: Foxy Voxel
+   Genres: Indie|RPG|Simulation|Strategy
+   Tags: Colony Sim|Base Building|Strategy|Voxel|Survival|Management|City Builder|Singleplayer|Sandbox|Nature|RTS|Economy|Moddable|Historical|Real Time Tactics|Simulation|RPG|Procedural Generation|PvE|Crafting
+   Wikipedia: Going Medieval (page 82972669)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows
+      Genre: City-building, Colony management
+      Modes: Single-player
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2026
+      Metacritic: 76
+
+3. Little Kingdom RTS
+   App ID: 3758270 | Score: 34.6729
+   Release date: 18 Jun, 2025 | Price: 1,24 | Reviews: positive
+   Publishers: Andgo Games | Developers: MyDreamForever
+   Genres: Action|Indie|Simulation|Strategy
+   Tags: Strategy|Tower Defense|Base Building|RTS|Pixel Graphics|Simulation|Medieval|Resource Management|Real Time Tactics|War|Action RTS|Top-Down|Colorful|Management|Building|Action|PvE|2D|Combat|Fantasy
+
+4. Medieval: Total War™ - Collection
+   App ID: 345260 | Score: 22.4239
+   Release date: 20 Aug, 2002 | Price: 1,99 | Reviews: positive
+   Publishers: SEGA | Developers: CREATIVE ASSEMBLY
+   Genres: Action|Strategy
+   Tags: Strategy|Action|Medieval|Historical|Turn-Based Strategy|Classic|RTS|Grand Strategy|Singleplayer|Turn-Based|Atmospheric|Great Soundtrack|Tactical
+
+5. ICBM
+   App ID: 1178220 | Score: 21.1579
+   Release date: 17 Nov, 2020 | Price: 7,80 | Reviews: positive
+   Publishers: Slitherine Ltd. | Developers: SoftWarWare|K-Project
+   Genres: Strategy
+   Tags: RTS|Cold War|Military|Destruction|Strategy|Real Time Tactics|War|Outbreak Sim|PvP|Tactical|Submarine|Artificial Intelligence|Moddable|Time Manipulation|Base Building|Naval Combat|Minimalist|Flight|Naval|Multiplayer
+   Wikipedia: ICBM (page 80913732)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows
+      Genre: Real-time strategy
+      Modes: Single-player, multiplayer
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2020
+      Metacritic: ** Not Provided! **
+
+6. Stronghold 4
+   App ID: 4635640 | Score: 20.6864
+   Release date: 2026 | Price:  | Reviews: 
+   Publishers: Firefly Studios | Developers: Firefly Studios
+   Genres: Simulation|Strategy|Early Access
+   Tags: Early Access|Simulation|Strategy|City Builder|Colony Sim|RTS|Sandbox|Tower Defense|Real Time Tactics|Wargame|3D|Isometric|Top-Down|Atmospheric|Building|Economy|Historical|Medieval|War|Base Building
+   Wikipedia: Stronghold 4 (page 83391991)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows
+      Genre: Real-time strategy, city-building game
+      Modes: Single-player, multiplayer
+      Engine: Unreal Engine 5
+      Series: Stronghold
+      Composer: Robert L. Euvino
+      Release year: ** Not Provided! **
+      Metacritic: ** Not Provided! **
+
+7. Starship Troopers: Terran Command
+   App ID: 1202130 | Score: 17.8827
+   Release date: 16 Jun, 2022 | Price: 15,94 | Reviews: positive
+   Publishers: Slitherine Ltd. | Developers: The Artistocrats
+   Genres: Strategy
+   Tags: Strategy|RTS|Singleplayer|Military|Tactical|War|Sci-fi|Resource Management|Real-Time|Wargame|Aliens|Tower Defense|Replay Value|Great Soundtrack|Artificial Intelligence|Gore|Real Time Tactics|Action|Simulation|Isometric
+   Wikipedia: Starship Troopers: Terran Command (page 74044735)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Microsoft Windows
+      Genre: Real-time strategy
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2021
+      Metacritic: ** Not Provided! **
+
+8. Age of Empires II: Definitive Edition
+   App ID: 813780 | Score: 17.5324
+   Release date: 14 Nov, 2019 | Price: 22,10 | Reviews: positive
+   Publishers: Xbox Game Studios | Developers: World's Edge|Forgotten Empires|CaptureAge|Tantalus Media|Wicked Witch|Feral Interactive
+   Genres: Strategy
+   Tags: Strategy|RTS|City Builder|Multiplayer|Base Building|Historical|Singleplayer|Medieval|Resource Management|Classic|Tactical|Real-Time|Co-op|Remake|Isometric|2D|Replay Value|Action|Great Soundtrack|Adventure
+   Wikipedia: Age of Empires II: Definitive Edition (page 54978326)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows; macOS; Xbox One; Xbox Series X/S; PlayStation 5
+      Genre: Real-time strategy
+      Modes: Single-player, multiplayer
+      Engine: ** Not Provided! **
+      Series: Age of Empires
+      Composer: ** Not Provided! **
+      Release year: 2019
+      Metacritic: 84
+
+9. The King is Watching
+   App ID: 2753900 | Score: 17.2325
+   Release date: 21 Jul, 2025 | Price: 8,99 | Reviews: positive
+   Publishers: tinyBuild | Developers: Hypnohead
+   Genres: Indie|Strategy
+   Tags: Roguelike|Base Building|Tower Defense|RTS|Dark Fantasy|Fantasy|Strategy|Resource Management|City Builder|Roguelite|Pixel Graphics|Medieval|Tactical|Real Time Tactics|Time Management|Auto Battler|Replay Value|Deckbuilding|Combat|Automation
+   Wikipedia: The King Is Watching (page 82681276)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: ** Not Provided! **
+      Genre: Real-time strategy, city builder, roguelike
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: Innata Vita
+      Release year: 2025
+      Metacritic: 80
+
+10. The King is Watching
+   App ID: 2981670 | Score: 17.2325
+   Release date: 21 Jul, 2025 | Price: 8,99 | Reviews: positive
+   Publishers: tinyBuild | Developers: Hypnohead
+   Genres: Indie|Strategy
+   Tags: Roguelike|Base Building|Tower Defense|RTS|Dark Fantasy|Fantasy|Strategy|Resource Management|City Builder|Roguelite|Pixel Graphics|Medieval|Tactical|Real Time Tactics|Time Management|Auto Battler|Replay Value|Deckbuilding|Combat|Automation
+   Wikipedia: The King Is Watching (page 82681276)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: ** Not Provided! **
+      Genre: Real-time strategy, city builder, roguelike
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: Innata Vita
+      Release year: 2025
+      Metacritic: 80
+
+============================================================
+
+Query: "first person" psychological horror -multiplayer
+Lucene query: +(+((title:"first person")^5.0 (title_wiki:"first person")^4.0 (tags:"first person")^2.0 (genres:"first person")^2.0 (genre:"first person")^2.0 (series:"first person")^2.0 (short_description:"first person")^1.5 (developers:"first person")^1.0 (publishers:"first person")^1.0 (reviews:"first person")^1.0 (release_date:"first person")^1.0 (price_text:"first person")^1.0 (minimum_requirements:"first person")^1.0 (director:"first person")^1.0 (producer:"first person")^1.0 (designer:"first person")^1.0 (programmer:"first person")^1.0 (artist:"first person")^1.0 (writer:"first person")^1.0 (composer:"first person")^1.0 (platforms:"first person")^1.0 (modes:"first person")^1.0 (engine:"first person")^1.0 (gameplay:"first person")^1.0 (categories:"first person")^1.0 (more_like_this:"first person")^0.5) +((title:psychological)^5.0 (title_wiki:psychological)^4.0 (tags:psychological)^2.0 (genres:psychological)^2.0 (genre:psychological)^2.0 (series:psychological)^2.0 (short_description:psychological)^1.5 (developers:psychological)^1.0 (publishers:psychological)^1.0 (reviews:psychological)^1.0 (release_date:psychological)^1.0 (price_text:psychological)^1.0 (minimum_requirements:psychological)^1.0 (director:psychological)^1.0 (producer:psychological)^1.0 (designer:psychological)^1.0 (programmer:psychological)^1.0 (artist:psychological)^1.0 (writer:psychological)^1.0 (composer:psychological)^1.0 (platforms:psychological)^1.0 (modes:psychological)^1.0 (engine:psychological)^1.0 (gameplay:psychological)^1.0 (categories:psychological)^1.0 (more_like_this:psychological)^0.5) +((title:horror)^5.0 (title_wiki:horror)^4.0 (tags:horror)^2.0 (genres:horror)^2.0 (genre:horror)^2.0 (series:horror)^2.0 (short_description:horror)^1.5 (developers:horror)^1.0 (publishers:horror)^1.0 (reviews:horror)^1.0 (release_date:horror)^1.0 (price_text:horror)^1.0 (minimum_requirements:horror)^1.0 (director:horror)^1.0 (producer:horror)^1.0 (designer:horror)^1.0 (programmer:horror)^1.0 (artist:horror)^1.0 (writer:horror)^1.0 (composer:horror)^1.0 (platforms:horror)^1.0 (modes:horror)^1.0 (engine:horror)^1.0 (gameplay:horror)^1.0 (categories:horror)^1.0 (more_like_this:horror)^0.5) -((title:multiplayer)^5.0 (title_wiki:multiplayer)^4.0 (tags:multiplayer)^2.0 (genres:multiplayer)^2.0 (genre:multiplayer)^2.0 (series:multiplayer)^2.0 (short_description:multiplayer)^1.5 (developers:multiplayer)^1.0 (publishers:multiplayer)^1.0 (reviews:multiplayer)^1.0 (release_date:multiplayer)^1.0 (price_text:multiplayer)^1.0 (minimum_requirements:multiplayer)^1.0 (director:multiplayer)^1.0 (producer:multiplayer)^1.0 (designer:multiplayer)^1.0 (programmer:multiplayer)^1.0 (artist:multiplayer)^1.0 (writer:multiplayer)^1.0 (composer:multiplayer)^1.0 (platforms:multiplayer)^1.0 (modes:multiplayer)^1.0 (engine:multiplayer)^1.0 (gameplay:multiplayer)^1.0 (categories:multiplayer)^1.0 (more_like_this:multiplayer)^0.5))
+Input: steam_wiki_joined.tsv | Operator: AND | Top: 10 | Year: - | Min metacritic: - | Max price: -
+------------------------------------------------------------
+1. Unsorted Horror
+   App ID: 2433730 | Score: 34.6455
+   Release date: 1 Aug, 2023 | Price: 0,00 | Reviews: positive
+   Publishers: Mike Klubnika | Developers: Mike Klubnika
+   Genres: Simulation
+   Tags: Psychological Horror|Atmospheric|Simulation|First-Person|Action|Puzzle|Dystopian |Dark|Survival|Sci-fi|Interactive Fiction|3D|Exploration|Emotional|Futuristic|Old School|Psychological|Retro|Thriller|Horror
+
+2. Dead Take
+   App ID: 3352690 | Score: 29.7088
+   Release date: 31 Jul, 2025 | Price: 9,09 | Reviews: positive
+   Publishers: Pocketpair Publishing | Developers: Surgent Studios
+   Genres: Adventure|Indie
+   Tags: Horror|Atmospheric|Story Rich|Psychological Horror|Puzzle|FMV|Walking Simulator|Singleplayer|Survival Horror|Indie|Adventure|Psychological|Dark|Surreal|First-Person|Thriller|Mystery|Narrative|Exploration|Dark Humor
+   Wikipedia: Dead Take (page 81166884)
+      Director: Abubakar Salim
+      Producer: Zoe Brown
+      Designer: ** Not Provided! **
+      Programmer: Geraldo Nascimento
+      Artist: Ackeem Durrant
+      Writer: Dana Thompson; Dominic Hodge
+      Platforms: ** Not Provided! **
+      Genre: Adventure
+      Modes: Single-player
+      Engine: Unreal Engine 5
+      Series: ** Not Provided! **
+      Composer: Ross Tregenza
+      Release year: 2025
+      Metacritic: 76
+
+3. MOLE
+   App ID: 4064510 | Score: 28.2424
+   Release date: 15 Jun, 2026 | Price: 9,36 | Reviews: positive
+   Publishers: Oro Interactive | Developers: Off Black Creations
+   Genres: Adventure|Indie|Simulation
+   Tags: Simulation|Horror|Adventure|Psychological Horror|Puzzle|Retro|Atmospheric|First-Person|Exploration|1980s|Psychedelic|Action-Adventure|Dystopian |Stylized|Emotional|Dark|Driving|Philosophical|Surreal|3D
+   Wikipedia: Mole (page 83668917)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Steam
+      Genre: Psychological horror
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2026
+      Metacritic: ** Not Provided! **
+
+4. SOMA
+   App ID: 282140 | Score: 22.7687
+   Release date: 21 Sep, 2015 | Price: 5,79 | Reviews: positive
+   Publishers: Frictional Games | Developers: Frictional Games
+   Genres: Action|Adventure|Indie
+   Tags: Horror|Psychological Horror|Atmospheric|Story Rich|Sci-fi|Dark|Survival Horror|Exploration|Gore|First-Person|Singleplayer|Lovecraftian|Puzzle|Adventure|Walking Simulator|Indie|Action|Philosophical|Mystery|Underwater
+   Wikipedia: Soma (page 5649586)
+      Director: Thomas Grip
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: Mikael Hedberg
+      Platforms: Linux; macOS; PlayStation 4; Windows; Xbox One; Nintendo Switch
+      Genre: Survival horror
+      Modes: Single-player
+      Engine: HPL Engine 3
+      Series: ** Not Provided! **
+      Composer: Mikko Tarmia
+      Release year: 2015
+      Metacritic: 84
+
+5. Corbaci: A Cozy Cinematic Horror
+   App ID: 3731260 | Score: 22.6884
+   Release date: Q4 2026 | Price:  | Reviews: 
+   Publishers: TPA Gameworks | Developers: TPA Gameworks
+   Genres: Casual|Indie|RPG
+   Tags: Choose Your Own Adventure|FPS|3D|First-Person|Horror|Retro|Psychological|Psychological Horror|Relaxing|Surreal|Dark Humor|Linear|Multiple Endings|Action|Stylized|Management|Atmospheric|Mystery|Comedy|Physics
+
+6. Amnesia: A Machine for Pigs
+   App ID: 239200 | Score: 22.0172
+   Release date: 10 Sep, 2013 | Price: 3,90 | Reviews: mixed
+   Publishers: Frictional Games | Developers: The Chinese Room
+   Genres: Action|Adventure|Indie
+   Tags: Horror|Walking Simulator|Story Rich|Atmospheric|First-Person|Psychological Horror|Exploration|Mystery|Interactive Fiction|Singleplayer|Adventure|Indie|Survival Horror|Dark|Short|Lovecraftian|Action|Puzzle|Linear|Visual Novel
+   Wikipedia: Amnesia: A Machine for Pigs (page 34847793)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Dan Pinchbeck; Peter Howell; Andrew Crawshaw; Patrik Dekhla; Thomas Grip; Jens Nilsson
+      Programmer: Maarten Demeyer; Thomas Grip; Luis Rodero Morales; Peter Wester
+      Artist: Sindre Grønvoll; Brady Jones; Wesley Tack; Aaron Clifford; Marcus Johansson; Marc Nicander
+      Writer: Dan Pinchbeck
+      Platforms: Windows, OS X, Linux, PlayStation 4, Xbox One, Nintendo Switch
+      Genre: Survival horror
+      Modes: Single-player
+      Engine: HPL Engine 2
+      Series: Amnesia
+      Composer: Jessica Curry
+      Release year: 2013
+      Metacritic: 72
+
+7. ROUTINE
+   App ID: 606160 | Score: 21.9723
+   Release date: 4 Dec, 2025 | Price: 16,24 | Reviews: positive
+   Publishers: Raw Fury | Developers: Lunar Software
+   Genres: Action|Adventure|Indie
+   Tags: Sci-fi|Singleplayer|Psychological Horror|Atmospheric|Cinematic|Dark|Adventure|Horror|Puzzle|First-Person|Walking Simulator|Exploration|Survival Horror|Space|Stealth|Story Rich|Thriller|3D|Action|Aliens
+   Wikipedia: Routine (page 77176033)
+      Director: ** Not Provided! **
+      Producer: Jemma Hughes
+      Designer: Aaron Foster
+      Programmer: Pete Dissler
+      Artist: Aaron Foster
+      Writer: Shirley Cheung-Beal; Aaron Foster
+      Platforms: Windows; Xbox One; Xbox Series X/S
+      Genre: Survival horror
+      Modes: Single-player
+      Engine: Unreal Engine 5
+      Series: ** Not Provided! **
+      Composer: Nathaniel-Jorden Apostol
+      Release year: 2025
+      Metacritic: 79
+
+8. Clive Barker's Hellraiser: Revival
+   App ID: 1551980 | Score: 21.9015
+   Release date: 8 Oct, 2026 | Price: 39,99 | Reviews: 
+   Publishers: Saber Interactive | Developers: Saber Interactive
+   Genres: Action
+   Tags: Gore|Action|Horror|Sexual Content|Nudity|Atmospheric|Adventure|First-Person|Dark|Demons|Violent|Psychological Horror|Singleplayer|Survival Horror|Puzzle|Story Rich|Surreal|Survival|Walking Simulator|FPS
+   Wikipedia: Clive Barker's Hellraiser: Revival (page 81872856)
+      Director: Emil Esov
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: Petra Nikolić
+      Writer: Antony De Fault
+      Platforms: Nintendo Switch 2; PlayStation 5; Windows; Xbox Series X/S
+      Genre: Action, survival horror
+      Modes: Single-player
+      Engine: Unreal Engine 5
+      Series: Hellraiser
+      Composer: ** Not Provided! **
+      Release year: ** Not Provided! **
+      Metacritic: ** Not Provided! **
+
+9. Still Wakes the Deep
+   App ID: 1622910 | Score: 20.5985
+   Release date: 18 Jun, 2024 | Price: 8,74 | Reviews: positive
+   Publishers: Secret Mode | Developers: The Chinese Room
+   Genres: Action|Adventure|Indie
+   Tags: Horror|Psychological Horror|Gore|Lovecraftian|First-Person|Walking Simulator|Story Rich|Dark|Atmospheric|Adventure|Singleplayer|Exploration|Sci-fi|Underwater|Cinematic|Action|Narrative|Supernatural|Stealth|Thriller
+   Wikipedia: Still Wakes the Deep (page 74010905)
+      Director: Dan Pinchbeck; John McCormack
+      Producer: Bruno Julien
+      Designer: Rob McLachlan
+      Programmer: Louis Larsson-De Wet
+      Artist: Laura Dodds; John McCormack
+      Writer: Dan Pinchbeck
+      Platforms: Windows; PlayStation 5; Xbox Series X/S
+      Genre: Stealth, puzzle
+      Modes: Single-player
+      Engine: Unreal Engine 5
+      Series: ** Not Provided! **
+      Composer: Jason Graves
+      Release year: 2024
+      Metacritic: 77
+
+10. CloverPit
+   App ID: 3314790 | Score: 18.5376
+   Release date: 26 Sep, 2025 | Price: 5,99 | Reviews: positive
+   Publishers: Future Friends Games | Developers: Panik Arcade
+   Genres: Action|Adventure|Indie|Simulation|Sports|Strategy
+   Tags: Gambling|Roguelike|Roguelite|Psychological Horror|Strategy|First-Person|Horror|3D|Dark Humor|Singleplayer|Psychological|Dark|Indie|Resource Management|Multiple Endings|Surreal|Simulation|Retro|Adventure|Action
+   Wikipedia: CloverPit (page 81226012)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: ** Not Provided! **
+      Genre: Rogue-lite
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2025
+      Metacritic: 77
+
+============================================================
+
+Query: (roguelike OR roguelite) (deckbuilder OR deckbuilding) -multiplayer
+Lucene query: +(+(((title:roguelike)^5.0 (title_wiki:roguelike)^4.0 (tags:roguelike)^2.0 (genres:roguelike)^2.0 (genre:roguelike)^2.0 (series:roguelike)^2.0 (short_description:roguelike)^1.5 (developers:roguelike)^1.0 (publishers:roguelike)^1.0 (reviews:roguelike)^1.0 (release_date:roguelike)^1.0 (price_text:roguelike)^1.0 (minimum_requirements:roguelike)^1.0 (director:roguelike)^1.0 (producer:roguelike)^1.0 (designer:roguelike)^1.0 (programmer:roguelike)^1.0 (artist:roguelike)^1.0 (writer:roguelike)^1.0 (composer:roguelike)^1.0 (platforms:roguelike)^1.0 (modes:roguelike)^1.0 (engine:roguelike)^1.0 (gameplay:roguelike)^1.0 (categories:roguelike)^1.0 (more_like_this:roguelike)^0.5) ((title:roguelite)^5.0 (title_wiki:roguelite)^4.0 (tags:roguelite)^2.0 (genres:roguelite)^2.0 (genre:roguelite)^2.0 (series:roguelite)^2.0 (short_description:roguelite)^1.5 (developers:roguelite)^1.0 (publishers:roguelite)^1.0 (reviews:roguelite)^1.0 (release_date:roguelite)^1.0 (price_text:roguelite)^1.0 (minimum_requirements:roguelite)^1.0 (director:roguelite)^1.0 (producer:roguelite)^1.0 (designer:roguelite)^1.0 (programmer:roguelite)^1.0 (artist:roguelite)^1.0 (writer:roguelite)^1.0 (composer:roguelite)^1.0 (platforms:roguelite)^1.0 (modes:roguelite)^1.0 (engine:roguelite)^1.0 (gameplay:roguelite)^1.0 (categories:roguelite)^1.0 (more_like_this:roguelite)^0.5)) +(((title:deckbuilder)^5.0 (title_wiki:deckbuilder)^4.0 (tags:deckbuilder)^2.0 (genres:deckbuilder)^2.0 (genre:deckbuilder)^2.0 (series:deckbuilder)^2.0 (short_description:deckbuilder)^1.5 (developers:deckbuilder)^1.0 (publishers:deckbuilder)^1.0 (reviews:deckbuilder)^1.0 (release_date:deckbuilder)^1.0 (price_text:deckbuilder)^1.0 (minimum_requirements:deckbuilder)^1.0 (director:deckbuilder)^1.0 (producer:deckbuilder)^1.0 (designer:deckbuilder)^1.0 (programmer:deckbuilder)^1.0 (artist:deckbuilder)^1.0 (writer:deckbuilder)^1.0 (composer:deckbuilder)^1.0 (platforms:deckbuilder)^1.0 (modes:deckbuilder)^1.0 (engine:deckbuilder)^1.0 (gameplay:deckbuilder)^1.0 (categories:deckbuilder)^1.0 (more_like_this:deckbuilder)^0.5) ((title:deckbuilding)^5.0 (title_wiki:deckbuilding)^4.0 (tags:deckbuilding)^2.0 (genres:deckbuilding)^2.0 (genre:deckbuilding)^2.0 (series:deckbuilding)^2.0 (short_description:deckbuilding)^1.5 (developers:deckbuilding)^1.0 (publishers:deckbuilding)^1.0 (reviews:deckbuilding)^1.0 (release_date:deckbuilding)^1.0 (price_text:deckbuilding)^1.0 (minimum_requirements:deckbuilding)^1.0 (director:deckbuilding)^1.0 (producer:deckbuilding)^1.0 (designer:deckbuilding)^1.0 (programmer:deckbuilding)^1.0 (artist:deckbuilding)^1.0 (writer:deckbuilding)^1.0 (composer:deckbuilding)^1.0 (platforms:deckbuilding)^1.0 (modes:deckbuilding)^1.0 (engine:deckbuilding)^1.0 (gameplay:deckbuilding)^1.0 (categories:deckbuilding)^1.0 (more_like_this:deckbuilding)^0.5)) -((title:multiplayer)^5.0 (title_wiki:multiplayer)^4.0 (tags:multiplayer)^2.0 (genres:multiplayer)^2.0 (genre:multiplayer)^2.0 (series:multiplayer)^2.0 (short_description:multiplayer)^1.5 (developers:multiplayer)^1.0 (publishers:multiplayer)^1.0 (reviews:multiplayer)^1.0 (release_date:multiplayer)^1.0 (price_text:multiplayer)^1.0 (minimum_requirements:multiplayer)^1.0 (director:multiplayer)^1.0 (producer:multiplayer)^1.0 (designer:multiplayer)^1.0 (programmer:multiplayer)^1.0 (artist:multiplayer)^1.0 (writer:multiplayer)^1.0 (composer:multiplayer)^1.0 (platforms:multiplayer)^1.0 (modes:multiplayer)^1.0 (engine:multiplayer)^1.0 (gameplay:multiplayer)^1.0 (categories:multiplayer)^1.0 (more_like_this:multiplayer)^0.5))
+Input: steam_wiki_joined.tsv | Operator: AND | Top: 10 | Year: - | Min metacritic: - | Max price: -
+------------------------------------------------------------
+1. RACCOIN: Coin Pusher Roguelike
+   App ID: 3784030 | Score: 48.9717
+   Release date: 31 Mar, 2026 | Price: 9,59 | Reviews: positive
+   Publishers: Playstack | Developers: Doraccoon
+   Genres: Casual|Indie|Simulation|Strategy
+   Tags: Strategy|Roguelike|Deckbuilding|Roguelike Deckbuilder|Singleplayer|Casual|Turn-Based Strategy|Roguelite|Colorful|2D|Procedural Generation|Cute|Physics|Card Game|Relaxing|Arcade|Choices Matter|Gambling|Pixel Graphics|Funny
+   Wikipedia: Raccoin: Coin Pusher Roguelike (page 83632444)
+      Director: ** Not Provided! **
+      Producer: (ManKemono)
+      Designer: (JoshuaRabbit)
+      Programmer: ** Not Provided! **
+      Artist: (Wolong)
+      Writer: ** Not Provided! **
+      Platforms: Windows
+      Genre: Roguelike
+      Modes: Single-player
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2026
+      Metacritic: 82
+
+2. StarVaders
+   App ID: 2097570 | Score: 32.5194
+   Release date: 30 Apr, 2025 | Price: 14,00 | Reviews: positive
+   Publishers: Joystick Ventures|Beep Japan | Developers: Pengonauts
+   Genres: Adventure|Indie|Strategy
+   Tags: Roguelike Deckbuilder|Deckbuilding|Turn-Based Tactics|Roguelite|Difficult|Visual Novel|Card Game|Turn-Based Strategy|Roguelike|Board Game|Female Protagonist|Card Battler|Strategy|2D|Mechs|Retro|Cute|Turn-Based Combat|Anime|Colorful
+   Wikipedia: StarVaders (page 82578177)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Eddie Cai
+      Programmer: Hansen Liu
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows, macOS
+      Genre: Roguelike deckbuilder
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2025
+      Metacritic: 85
+
+3. StarVaders
+   App ID: 2417280 | Score: 32.5194
+   Release date: 30 Apr, 2025 | Price: 14,00 | Reviews: positive
+   Publishers: Joystick Ventures|Beep Japan | Developers: Pengonauts
+   Genres: Adventure|Indie|Strategy
+   Tags: Roguelike Deckbuilder|Deckbuilding|Turn-Based Tactics|Roguelite|Difficult|Visual Novel|Card Game|Turn-Based Strategy|Roguelike|Board Game|Female Protagonist|Card Battler|Strategy|2D|Mechs|Retro|Cute|Turn-Based Combat|Anime|Colorful
+   Wikipedia: StarVaders (page 82578177)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Eddie Cai
+      Programmer: Hansen Liu
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows, macOS
+      Genre: Roguelike deckbuilder
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2025
+      Metacritic: 85
+
+4. Combolands: Roguelike Citybuilder
+   App ID: 4075620 | Score: 29.4496
+   Release date: 24 Aug, 2026 | Price: 8,20 | Reviews: positive
+   Publishers: Crux Games | Developers: Crux Games
+   Genres: Indie|Strategy
+   Tags: Strategy|Roguelike|City Builder|Roguelite|Roguelike Deckbuilder|Pixel Graphics|Deckbuilding|2D|Singleplayer|Card Game|Turn-Based|Card Battler|Turn-Based Strategy|Replay Value|Casual|Difficult|Procedural Generation|Management|Fantasy|Indie
+
+5. Sigilfarer: A Dice-Rolling Roguelite
+   App ID: 2436870 | Score: 26.7944
+   Release date: 14 Sep, 2026 | Price: 9,99 | Reviews: positive
+   Publishers: Anshar Publishing | Developers: Viabo Games
+   Genres: Adventure|Indie|RPG
+   Tags: Dice|Roguelike Deckbuilder|Roguelite|Singleplayer|Party-Based RPG|Turn-Based Combat|Hex Grid|Procedural Generation|Deckbuilding|Fantasy|Adventure|Turn-Based Tactics|Inventory Management|RPG|Roguelike|Exploration|Turn-Based Strategy|Action Roguelike|Character Customization|Magic
+
+6. Shroom and Gloom
+   App ID: 3271280 | Score: 25.7762
+   Release date: 10 Sep, 2026 | Price: 14,99 | Reviews: positive
+   Publishers: Devolver Digital | Developers: Team Lazerbeam
+   Genres: Adventure|Indie|Early Access
+   Tags: Deckbuilding|Card Game|Hand-drawn|Turn-Based Combat|Roguelike|Atmospheric|Stylized|Dungeon Crawler|Surreal|Psychedelic|Dark Fantasy|Fantasy|Underground|Roguelite|Turn-Based Tactics|Tactical|RPG|Indie|Adventure|Early Access
+   Wikipedia: Shroom and Gloom (page 80055497)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: macOS; Windows
+      Genre: First-person shooter, roguelike, Double-deckbuilder
+      Modes: Single-player
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: ** Not Provided! **
+      Metacritic: ** Not Provided! **
+
+7. Shroom and Gloom
+   App ID: 3602770 | Score: 25.7762
+   Release date: 10 Sep, 2026 | Price: 14,99 | Reviews: positive
+   Publishers: Devolver Digital | Developers: Team Lazerbeam
+   Genres: Adventure|Indie|Early Access
+   Tags: Deckbuilding|Card Game|Hand-drawn|Turn-Based Combat|Roguelike|Atmospheric|Stylized|Dungeon Crawler|Surreal|Psychedelic|Dark Fantasy|Fantasy|Underground|Roguelite|Turn-Based Tactics|Tactical|RPG|Indie|Adventure|Early Access
+   Wikipedia: Shroom and Gloom (page 80055497)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: macOS; Windows
+      Genre: First-person shooter, roguelike, Double-deckbuilder
+      Modes: Single-player
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: ** Not Provided! **
+      Metacritic: ** Not Provided! **
+
+8. Dice Tavern: Farkle Roguelike Demo
+   App ID: 4616220 | Score: 25.5077
+   Release date: 24 Apr, 2026 | Price:  | Reviews: positive
+   Publishers: HARRISONWORLD CO.,LTD | Developers: Cavi Studio
+   Genres: Strategy
+   Tags: Roguelike|Strategy|Roguelite|Gambling|Psychological|Deckbuilding|First-Person|Medieval|Turn-Based Tactics|Indie|Adventure|Turn-Based Strategy|Logic|Singleplayer|Minimalist|Simulation|RTS|3D Platformer|Retro|Dice
+
+9. Passant: A Chess Roguelike
+   App ID: 3353100 | Score: 24.6486
+   Release date: 11 Aug, 2025 | Price: 6,48 | Reviews: positive
+   Publishers: Marc Makes Games | Developers: Marc Makes Games
+   Genres: Casual|Indie|Strategy
+   Tags: Strategy|Chess|Casual|Roguelike|Turn-Based Strategy|Singleplayer|Roguelite|Board Game|Turn-Based Tactics|Logic|Indie|3D|Deckbuilding|Choices Matter|PvE|Tabletop
+
+10. Luck be a Landlord
+   App ID: 1404850 | Score: 24.5748
+   Release date: 6 Jan, 2023 | Price: 4,99 | Reviews: positive
+   Publishers: TrampolineTales | Developers: TrampolineTales
+   Genres: Indie|Simulation|Strategy
+   Tags: Roguelike Deckbuilder|Deckbuilding|Roguelite|Strategy|Procedural Generation|Pixel Graphics|Simulation|Roguelike|Capitalism|Resource Management|Casual|Auto Battler|Management|Singleplayer|Indie|2D|Retro|Villain Protagonist|Mouse Only|Early Access
+   Wikipedia: Luck Be a Landlord (page 74503388)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Dan DiIorio
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: ** Not Provided! **
+      Genre: Roguelike deck-building
+      Modes: Single-player
+      Engine: Godot
+      Series: ** Not Provided! **
+      Composer: Vincent Colavita
+      Release year: 2022
+      Metacritic: ** Not Provided! **
+
+============================================================
+
+############################################################
+# Searches below: current index (full outer join, one row per title)
+############################################################
+
+Query: metroidvania "hand-drawn"
+Lucene query: +(+((title:metroidvania)^5.0 (title_wiki:metroidvania)^4.0 (tags:metroidvania)^2.0 (genres:metroidvania)^2.0 (genre:metroidvania)^2.0 (series:metroidvania)^2.0 (short_description:metroidvania)^1.5 (developers:metroidvania)^1.0 (publishers:metroidvania)^1.0 (reviews:metroidvania)^1.0 (release_date:metroidvania)^1.0 (price_text:metroidvania)^1.0 (minimum_requirements:metroidvania)^1.0 (director:metroidvania)^1.0 (producer:metroidvania)^1.0 (designer:metroidvania)^1.0 (programmer:metroidvania)^1.0 (artist:metroidvania)^1.0 (writer:metroidvania)^1.0 (composer:metroidvania)^1.0 (platforms:metroidvania)^1.0 (modes:metroidvania)^1.0 (engine:metroidvania)^1.0 (gameplay:metroidvania)^1.0 (categories:metroidvania)^1.0 (more_like_this:metroidvania)^0.5) +((title:"hand drawn")^5.0 (title_wiki:"hand drawn")^4.0 (tags:"hand drawn")^2.0 (genres:"hand drawn")^2.0 (genre:"hand drawn")^2.0 (series:"hand drawn")^2.0 (short_description:"hand drawn")^1.5 (developers:"hand drawn")^1.0 (publishers:"hand drawn")^1.0 (reviews:"hand drawn")^1.0 (release_date:"hand drawn")^1.0 (price_text:"hand drawn")^1.0 (minimum_requirements:"hand drawn")^1.0 (director:"hand drawn")^1.0 (producer:"hand drawn")^1.0 (designer:"hand drawn")^1.0 (programmer:"hand drawn")^1.0 (artist:"hand drawn")^1.0 (writer:"hand drawn")^1.0 (composer:"hand drawn")^1.0 (platforms:"hand drawn")^1.0 (modes:"hand drawn")^1.0 (engine:"hand drawn")^1.0 (gameplay:"hand drawn")^1.0 (categories:"hand drawn")^1.0 (more_like_this:"hand drawn")^0.5))
+Input: steam_wiki_joined.tsv | Operator: AND | Top: 10 | Year: - | Min metacritic: - | Max price: -
+------------------------------------------------------------
+1. Well Dweller
+   App ID: 3699590 | Score: 27.2302
+   Release date: 22 Sep, 2026 | Price: 12,11 | Reviews: positive
+   Publishers: Kyle Thompson|Top Hat Studios, Inc.|Doyoyo Games | Developers: Kyle Thompson
+   Genres: Action|Adventure|Indie|RPG
+   Tags: Metroidvania|Dark Fantasy|Action-Adventure|Horror|Action|Cute|Adventure|Hand-drawn|Platformer|2D Platformer|Exploration|Side Scroller|2D|Dark|Gothic|Lore-Rich|Medieval|Open World|Singleplayer|Story Rich
+   Wikipedia: Well Dweller (page 84337692)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Kyle Thompson
+      Programmer: Kyle Thompson
+      Artist: Kyle Thompson
+      Writer: ** Not Provided! **
+      Platforms: Windows, Nintendo Switch, Nintendo Switch 2, PlayStation 5, Xbox Series X/S
+      Genre: Metroidvania
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: Eric Thompson
+      Release year: 2026
+      Metacritic: 91
+
+2. Hollow Knight
+   App ID: 367520 | Score: 24.4604
+   Release date: 24 Feb, 2017 | Price: 14,79 | Reviews: positive
+   Publishers: Team Cherry | Developers: Team Cherry
+   Genres: Action|Adventure|Indie
+   Tags: Metroidvania|Platformer|Souls-like|Difficult|Great Soundtrack|2D|Indie|Singleplayer|Exploration|Atmospheric|Adventure|Story Rich|Hand-drawn|Multiple Endings|Action|Dark Fantasy|Open World|Cute|Controller|Side Scroller
+   Wikipedia: Hollow Knight (page 53391134)
+      Director: Ari Gibson; William Pellen
+      Producer: ** Not Provided! **
+      Designer: Ari Gibson; William Pellen
+      Programmer: William Pellen; David Kazi; Jasmine Vine
+      Artist: Ari Gibson
+      Writer: Ari Gibson; William Pellen
+      Platforms: Windows; Linux; macOS; Nintendo Switch; PlayStation 4; Xbox One; Nintendo Switch 2; PlayStation 5; Xbox Series X/S
+      Genre: Metroidvania
+      Modes: Single-player
+      Engine: Unity
+      Series: Hollow Knight
+      Composer: Christopher Larkin
+      Release year: 2017
+      Metacritic: 87
+
+3. Constance
+   App ID: 2313700 | Score: 22.3290
+   Release date: 24 Nov, 2025 | Price: 14,62 | Reviews: positive
+   Publishers: Blue Backpack|ByteRockers' Games|PARCO GAMES | Developers: Blue Backpack
+   Genres: Action|Adventure|Indie
+   Tags: Metroidvania|2D|Platformer|Action|Action-Adventure|Indie|Singleplayer|Hand-drawn|Adventure|Emotional|Exploration|Atmospheric|Nonlinear|Female Protagonist|Story Rich|Psychological|Cute|Open World|Controller|Side Scroller
+   Wikipedia: Constance (page 82293799)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows; Nintendo Switch; PlayStation 5; Xbox Series X/S; Nintendo Switch 2
+      Genre: Metroidvania, action
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: Tiago Rodrigues
+      Release year: 2025
+      Metacritic: 81
+
+4. Never Grave: The Witch and The Curse
+   App ID: 2395770 | Score: 22.0534
+   Release date: 4 Mar, 2026 | Price: 12,36 | Reviews: positive
+   Publishers: Pocketpair Publishing | Developers: Frontside 180
+   Genres: Action|Adventure|Indie
+   Tags: Metroidvania|Action Roguelike|Platformer|Roguelike|Hack and Slash|2D|Dark Fantasy|Anime|Female Protagonist|Action|Action-Adventure|PvE|Cooking|Controller|Hand-drawn|Fantasy|Agriculture|Magic|Crafting|Adventure
+   Wikipedia: Never Grave: The Witch and The Curse (page 81820440)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Nintendo Switch; PlayStation 4; PlayStation 5; Windows; Xbox Series X/S
+      Genre: Roguelike, metroidvania
+      Modes: Single-player, multiplayer
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2026
+      Metacritic: 72
+
+5. Crypt Custodian
+   App ID: 2394650 | Score: 22.0399
+   Release date: 27 Aug, 2024 | Price: 11,70 | Reviews: positive
+   Publishers: Kyle Thompson|Top Hat Studios, Inc.|H2 Interactive Co., Ltd. | Developers: Kyle Thompson
+   Genres: Adventure
+   Tags: Metroidvania|Adventure|Action|Exploration|Atmospheric|Cute|Indie|Cats|Action RPG|Action-Adventure|Story Rich|Platformer|Hand-drawn|Funny|Nonlinear|Colorful|Dungeon Crawler|Puzzle|Singleplayer|RPG
+   Wikipedia: Crypt Custodian (page 82190823)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Kyle Thompson
+      Programmer: Kyle Thompson
+      Artist: Kyle Thompson
+      Writer: ** Not Provided! **
+      Platforms: Nintendo Switch; PlayStation 4; PlayStation 5; Xbox One; Xbox Series X/S
+      Genre: Metroidvania
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: Eric Thompson
+      Release year: 2024
+      Metacritic: 82
+
+6. MIO: Memories in Orbit
+   App ID: 1672810 | Score: 21.9621
+   Release date: 20 Jan, 2026 | Price: 13,99 | Reviews: positive
+   Publishers: Focus Entertainment | Developers: Douze Dixièmes
+   Genres: Action|Adventure|Indie
+   Tags: Metroidvania|Exploration|Platformer|Atmospheric|Singleplayer|Indie|Action-Adventure|Difficult|2D|Robots|Colorful|Souls-like|Hand-drawn|2D Platformer|Precision Platformer|Combat|Futuristic|Sci-fi|Action|Mystery
+   Wikipedia: MIO: Memories in Orbit (page 77179762)
+      Director: Oscar Blumberg
+      Producer: Sarah Hourcade; George Herrmann
+      Designer: ** Not Provided! **
+      Programmer: Quentin Ferragu; Sevan Kazandjian
+      Artist: Etienne Thibault Buisson
+      Writer: Tom Ariaudo
+      Platforms: Nintendo Switch; Nintendo Switch 2; PlayStation 5; Windows; Xbox Series X/S
+      Genre: Metroidvania
+      Modes: Single-player
+      Engine: Joran Bigalet
+      Series: ** Not Provided! **
+      Composer: Nicolas Gueguen
+      Release year: 2026
+      Metacritic: 81
+
+7. Curse of the Sea Rats
+   App ID: not in Steam data | Score: 21.9207
+   Genres: Metroidvania
+   Wikipedia: Curse of the Sea Rats (page 73527172)
+      Director: Dani del Amor
+      Producer: Alba Sayós
+      Designer: Alex Calvo
+      Programmer: Alex Cortés; Alberto Guillén
+      Artist: Àngel Durà; Marina D. Senosiain
+      Writer: ** Not Provided! **
+      Platforms: ** Not Provided! **
+      Genre: Metroidvania
+      Modes: Single-player, multiplayer
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: Max Ballet
+      Release year: 2023
+      Metacritic: ** Not Provided! **
+
+8. Silver Pines
+   App ID: 2333000 | Score: 20.6321
+   Release date: 8 Oct, 2026 | Price: 22,49 | Reviews: 
+   Publishers: Team17 | Developers: Wych Elm
+   Genres: Action|Adventure|Indie|RPG
+   Tags: Exploration|Horror|Metroidvania|2.5D|Survival Horror|Side Scroller|Action-Adventure|Inventory Management|1990's|Noir|Dynamic Narration|Psychological Horror|Open World|Action|Story Rich|Hand-drawn|Atmospheric|Mystery|Adventure|Combat
+   Wikipedia: Silver Pines (page 83538310)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Nintendo Switch; Nintendo Switch 2; PlayStation 5; Windows; Xbox Series X and Series S
+      Genre: Survival horror, Metroidvania
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2026
+      Metacritic: 85
+
+9. SHINOBI: Art of Vengeance
+   App ID: 2361770 | Score: 18.1183
+   Release date: 28 Aug, 2025 | Price: 14,99 | Reviews: positive
+   Publishers: SEGA | Developers: SEGA|Lizardcube
+   Genres: Action
+   Tags: Action|2D Platformer|Platformer|Metroidvania|Singleplayer|Ninja|2D|Hack and Slash|Hand-drawn|Martial Arts|Side Scroller|Cartoon|Arcade|Animation & Modeling|Retro|Stylized
+   Wikipedia: Shinobi: Art of Vengeance (page 79215968)
+      Director: Ben Fiquet
+      Producer: Sacha Szymoniak
+      Designer: Frédéric Vincent
+      Programmer: Vincent Lesueur
+      Artist: Ben Fiquet
+      Writer: ** Not Provided! **
+      Platforms: Nintendo Switch; PlayStation 4; PlayStation 5; Windows; Xbox One; Xbox Series X/S; Nintendo Switch 2
+      Genre: Platformer
+      Modes: Single-player
+      Engine: Unity
+      Series: Shinobi
+      Composer: Tee Lopes
+      Release year: 2025
+      Metacritic: 85
+
+10. Nine Sols
+   App ID: 1809540 | Score: 17.5514
+   Release date: 28 May, 2024 | Price: 14,49 | Reviews: positive
+   Publishers: RedCandleGames | Developers: RedCandleGames
+   Genres: Action|Adventure|Indie
+   Tags: Metroidvania|Souls-like|Difficult|2D|Platformer|Action|Hand-drawn|Story Rich|Indie|Atmospheric|Cats|Adventure|Gore|Dark Fantasy|Sci-fi|Singleplayer|Mythology|Martial Arts|Action-Adventure|Comic Book
+   Wikipedia: Nine Sols (page 72643907)
+      Director: Shih-Wei Yang
+      Producer: Shih-Wei Yang
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: Hans Chen; Pege Ho
+      Writer: ** Not Provided! **
+      Platforms: Microsoft Windows; macOS; Nintendo Switch; PlayStation 4; PlayStation 5; Xbox One; Xbox Series X/S
+      Genre: Action, platform, Metroidvania
+      Modes: Single-player
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: FFXX; Im Baek Hun; Troy Lin; Shih-Wei Yang
+      Release year: 2024
+      Metacritic: 84
+
+============================================================
+
+Query: "tower defense" (co-op OR cooperative)
+Lucene query: +(+((title:"tower defense")^5.0 (title_wiki:"tower defense")^4.0 (tags:"tower defense")^2.0 (genres:"tower defense")^2.0 (genre:"tower defense")^2.0 (series:"tower defense")^2.0 (short_description:"tower defense")^1.5 (developers:"tower defense")^1.0 (publishers:"tower defense")^1.0 (reviews:"tower defense")^1.0 (release_date:"tower defense")^1.0 (price_text:"tower defense")^1.0 (minimum_requirements:"tower defense")^1.0 (director:"tower defense")^1.0 (producer:"tower defense")^1.0 (designer:"tower defense")^1.0 (programmer:"tower defense")^1.0 (artist:"tower defense")^1.0 (writer:"tower defense")^1.0 (composer:"tower defense")^1.0 (platforms:"tower defense")^1.0 (modes:"tower defense")^1.0 (engine:"tower defense")^1.0 (gameplay:"tower defense")^1.0 (categories:"tower defense")^1.0 (more_like_this:"tower defense")^0.5) +((((title:co)^5.0 (title_wiki:co)^4.0 (tags:co)^2.0 (genres:co)^2.0 (genre:co)^2.0 (series:co)^2.0 (short_description:co)^1.5 (developers:co)^1.0 (publishers:co)^1.0 (reviews:co)^1.0 (release_date:co)^1.0 (price_text:co)^1.0 (minimum_requirements:co)^1.0 (director:co)^1.0 (producer:co)^1.0 (designer:co)^1.0 (programmer:co)^1.0 (artist:co)^1.0 (writer:co)^1.0 (composer:co)^1.0 (platforms:co)^1.0 (modes:co)^1.0 (engine:co)^1.0 (gameplay:co)^1.0 (categories:co)^1.0 (more_like_this:co)^0.5) ((title:op)^5.0 (title_wiki:op)^4.0 (tags:op)^2.0 (genres:op)^2.0 (genre:op)^2.0 (series:op)^2.0 (short_description:op)^1.5 (developers:op)^1.0 (publishers:op)^1.0 (reviews:op)^1.0 (release_date:op)^1.0 (price_text:op)^1.0 (minimum_requirements:op)^1.0 (director:op)^1.0 (producer:op)^1.0 (designer:op)^1.0 (programmer:op)^1.0 (artist:op)^1.0 (writer:op)^1.0 (composer:op)^1.0 (platforms:op)^1.0 (modes:op)^1.0 (engine:op)^1.0 (gameplay:op)^1.0 (categories:op)^1.0 (more_like_this:op)^0.5)) ((title:cooperative)^5.0 (title_wiki:cooperative)^4.0 (tags:cooperative)^2.0 (genres:cooperative)^2.0 (genre:cooperative)^2.0 (series:cooperative)^2.0 (short_description:cooperative)^1.5 (developers:cooperative)^1.0 (publishers:cooperative)^1.0 (reviews:cooperative)^1.0 (release_date:cooperative)^1.0 (price_text:cooperative)^1.0 (minimum_requirements:cooperative)^1.0 (director:cooperative)^1.0 (producer:cooperative)^1.0 (designer:cooperative)^1.0 (programmer:cooperative)^1.0 (artist:cooperative)^1.0 (writer:cooperative)^1.0 (composer:cooperative)^1.0 (platforms:cooperative)^1.0 (modes:cooperative)^1.0 (engine:cooperative)^1.0 (gameplay:cooperative)^1.0 (categories:cooperative)^1.0 (more_like_this:cooperative)^0.5)))
+Input: steam_wiki_joined.tsv | Operator: AND | Top: 10 | Year: - | Min metacritic: - | Max price: -
+------------------------------------------------------------
+1. Legion TD 2 - Multiplayer Tower Defense
+   App ID: 469600 | Score: 40.3176
+   Release date: 1 Oct, 2021 | Price: 6,89 | Reviews: positive
+   Publishers: AutoAttack Games | Developers: AutoAttack Games
+   Genres: Casual|Indie|Strategy
+   Tags: Tower Defense|Multiplayer|Auto Battler|Strategy|PvP|Replay Value|Competitive|Online Co-Op|Co-op|PvE|Base Building|Resource Management|Fantasy|Sci-fi|Magic|3D|Mechs|Survival|2D|Medieval
+
+2. Bloons TD 6
+   App ID: 960090 | Score: 38.8514
+   Release date: 17 Dec, 2018 | Price: 4,82 | Reviews: positive
+   Publishers: Ninja Kiwi | Developers: Ninja Kiwi
+   Genres: Strategy
+   Tags: Tower Defense|Strategy|Multiplayer|Singleplayer|Online Co-Op|Co-op|Family Friendly|Casual|3D|Cartoony|Sandbox|Great Soundtrack|2D|Difficult|Touch-Friendly|Cute|Funny|Addictive|Survival|Action
+   Wikipedia: Bloons TD 6 (page 67268169)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: ** Not Provided! **
+      Genre: Tower defense
+      Modes: Single-player, multiplayer
+      Engine: Unity
+      Series: Bloons TD
+      Composer: ** Not Provided! **
+      Release year: 2018
+      Metacritic: ** Not Provided! **
+
+3. Element TD 2 - Tower Defense
+   App ID: 1018830 | Score: 33.6677
+   Release date: 2 Apr, 2021 | Price: 5,91 | Reviews: positive
+   Publishers: Element Studios | Developers: Element Studios
+   Genres: Indie|Strategy
+   Tags: Tower Defense|Real Time Tactics|Multiplayer|Fantasy|Strategy|PvE|PvP|Team-Based|Competitive|Character Customization|RTS|3D|Tactical|Score Attack|Building|Co-op|Online Co-Op|Singleplayer|Replay Value|Indie
+
+4. Galaxy Critter Co.
+   App ID: 4299880 | Score: 33.2682
+   Release date: 27 Sep, 2026 | Price: 5,22 | Reviews: mixed
+   Publishers: Rat2 Studio | Developers: Rat2 Studio
+   Genres: Action|Indie|RPG|Strategy
+   Tags: Action Roguelike|Tower Defense|Cute|Singleplayer|Top-Down Shooter|Roguelike|Base Building|Colorful|Strategy|Building|Sci-fi|2D|Dark Humor|Survival|Stylized|Funny|RPG|Roguelite|Cartoon|Top-Down
+
+5. Ratchet &amp; Clank: Full Frontal Assault
+   App ID: not in Steam data | Score: 32.7512
+   Genres: Platform, tower defense
+   Wikipedia: Ratchet &amp; Clank: Full Frontal Assault (page 36608930)
+      Director: Shaun McCabe; Chad Dezern
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: PlayStation 3, PlayStation Vita
+      Genre: Platform, tower defense
+      Modes: Single-player, multiplayer
+      Engine: ** Not Provided! **
+      Series: Ratchet & Clank
+      Composer: Michael Bross
+      Release year: 2012
+      Metacritic: 64
+
+6. Mindustry
+   App ID: 1127400 | Score: 32.4293
+   Release date: 26 Sep, 2019 | Price: 3,99 | Reviews: positive
+   Publishers: AnukenDev | Developers: AnukenDev
+   Genres: Strategy
+   Tags: Automation|Base Building|Tower Defense|Resource Management|RTS|Strategy|Building|Sandbox|Multiplayer|Co-op|2D|Online Co-Op|Singleplayer|PvE|PvP|Sci-fi|Moddable|Action|Indie|Level Editor
+   Wikipedia: Mindustry (page 74004749)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: Anuken
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows, macOS, Linux, Android, iOS
+      Genre: tower defense, 4X, real-time strategy, factory management
+      Modes: Single-player, multiplayer
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: Anuken
+      Release year: 2017
+      Metacritic: ** Not Provided! **
+
+7. Orcs Must Die! 3
+   App ID: 1522820 | Score: 30.5475
+   Release date: 23 Jul, 2021 | Price: 6,24 | Reviews: positive
+   Publishers: Robot Entertainment | Developers: Robot Entertainment
+   Genres: Action|Adventure|Indie|Strategy
+   Tags: Tower Defense|Co-op|Strategy|Third-Person Shooter|PvE|Action|Multiplayer|Third Person|Online Co-Op|3D|Funny|Fantasy|Co-op Campaign|Adventure|Combat|Physics|Singleplayer|Stylized|Comedy|Cartoony
+   Wikipedia: Orcs Must Die! 3 (page 65978732)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Stadia; Microsoft Windows; PlayStation 4; PlayStation 5; Xbox One; Xbox Series X/S
+      Genre: Tower defense, action
+      Modes: Single-player, multiplayer
+      Engine: Unreal Engine 4
+      Series: Orcs Must Die!
+      Composer: ** Not Provided! **
+      Release year: 2020
+      Metacritic: 73
+
+8. Plants vs. Zombies™: Replanted
+   App ID: 3654560 | Score: 30.2966
+   Release date: 23 Oct, 2025 | Price: 11,99 | Reviews: positive
+   Publishers: Electronic Arts | Developers: PopCap Games|The Lost Pixels
+   Genres: Strategy
+   Tags: Tower Defense|Local Multiplayer|Zombies|Local Co-Op|Retro|Casual|Remake|Singleplayer|Comedy|Cartoony|Strategy|Minigames|Artificial Intelligence|Cartoon|Funny|Cute|Old School|Co-op|Multiplayer|PvP
+   Wikipedia: Plants vs. Zombies: Replanted (page 80586658)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: ** Not Provided! **
+      Genre: Tower defense, strategy
+      Modes: Single-player, multiplayer
+      Engine: Unity
+      Series: Plants vs. Zombies
+      Composer: Laura Shigihara; The String Revolution
+      Release year: 2025
+      Metacritic: 75
+
+9. Warcraft Rumble
+   App ID: not in Steam data | Score: 28.1996
+   Genres: Tower defense, real-time strategy
+   Wikipedia: Warcraft Rumble (page 75201026)
+      Director: Tom Chilton, Vik Saraf
+      Producer: Jackie Bacal Head
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: Jeremy Collins
+      Writer: ** Not Provided! **
+      Platforms: Android; iOS; Windows
+      Genre: Tower defense, real-time strategy
+      Modes: Single-player, multiplayer
+      Engine: Unity
+      Series: Warcraft
+      Composer: Jake Lefkowitz
+      Release year: 2023
+      Metacritic: ** Not Provided! **
+
+10. Orcs Must Die! 2
+   App ID: not in Steam data | Score: 27.8883
+   Genres: Tower defense, action
+   Wikipedia: Orcs Must Die! 2 (page 36589752)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Microsoft Windows
+      Genre: Tower defense, action
+      Modes: Single-player, multiplayer
+      Engine: Vision
+      Series: Orcs Must Die!
+      Composer: ** Not Provided! **
+      Release year: 2012
+      Metacritic: 83
+
+============================================================
+
+Query: ("real-time strategy" OR RTS) medieval
+Lucene query: +(+(((title:"real time strategy")^5.0 (title_wiki:"real time strategy")^4.0 (tags:"real time strategy")^2.0 (genres:"real time strategy")^2.0 (genre:"real time strategy")^2.0 (series:"real time strategy")^2.0 (short_description:"real time strategy")^1.5 (developers:"real time strategy")^1.0 (publishers:"real time strategy")^1.0 (reviews:"real time strategy")^1.0 (release_date:"real time strategy")^1.0 (price_text:"real time strategy")^1.0 (minimum_requirements:"real time strategy")^1.0 (director:"real time strategy")^1.0 (producer:"real time strategy")^1.0 (designer:"real time strategy")^1.0 (programmer:"real time strategy")^1.0 (artist:"real time strategy")^1.0 (writer:"real time strategy")^1.0 (composer:"real time strategy")^1.0 (platforms:"real time strategy")^1.0 (modes:"real time strategy")^1.0 (engine:"real time strategy")^1.0 (gameplay:"real time strategy")^1.0 (categories:"real time strategy")^1.0 (more_like_this:"real time strategy")^0.5) ((title:rts)^5.0 (title_wiki:rts)^4.0 (tags:rts)^2.0 (genres:rts)^2.0 (genre:rts)^2.0 (series:rts)^2.0 (short_description:rts)^1.5 (developers:rts)^1.0 (publishers:rts)^1.0 (reviews:rts)^1.0 (release_date:rts)^1.0 (price_text:rts)^1.0 (minimum_requirements:rts)^1.0 (director:rts)^1.0 (producer:rts)^1.0 (designer:rts)^1.0 (programmer:rts)^1.0 (artist:rts)^1.0 (writer:rts)^1.0 (composer:rts)^1.0 (platforms:rts)^1.0 (modes:rts)^1.0 (engine:rts)^1.0 (gameplay:rts)^1.0 (categories:rts)^1.0 (more_like_this:rts)^0.5)) +((title:medieval)^5.0 (title_wiki:medieval)^4.0 (tags:medieval)^2.0 (genres:medieval)^2.0 (genre:medieval)^2.0 (series:medieval)^2.0 (short_description:medieval)^1.5 (developers:medieval)^1.0 (publishers:medieval)^1.0 (reviews:medieval)^1.0 (release_date:medieval)^1.0 (price_text:medieval)^1.0 (minimum_requirements:medieval)^1.0 (director:medieval)^1.0 (producer:medieval)^1.0 (designer:medieval)^1.0 (programmer:medieval)^1.0 (artist:medieval)^1.0 (writer:medieval)^1.0 (composer:medieval)^1.0 (platforms:medieval)^1.0 (modes:medieval)^1.0 (engine:medieval)^1.0 (gameplay:medieval)^1.0 (categories:medieval)^1.0 (more_like_this:medieval)^0.5))
+Input: steam_wiki_joined.tsv | Operator: AND | Top: 10 | Year: - | Min metacritic: - | Max price: -
+------------------------------------------------------------
+1. Medieval Conquest
+   App ID: not in Steam data | Score: 54.5120
+   Genres: Real-time strategy
+   Wikipedia: Medieval Conquest (page 10698205)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows
+      Genre: Real-time strategy
+      Modes: Single player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2004
+      Metacritic: ** Not Provided! **
+
+2. Going Medieval
+   App ID: 1029780 | Score: 41.8417
+   Release date: 17 Mar, 2026 | Price: 22,49 | Reviews: positive
+   Publishers: Mythwright | Developers: Foxy Voxel
+   Genres: Indie|RPG|Simulation|Strategy
+   Tags: Colony Sim|Base Building|Strategy|Voxel|Survival|Management|City Builder|Singleplayer|Sandbox|Nature|RTS|Economy|Moddable|Historical|Real Time Tactics|Simulation|RPG|Procedural Generation|PvE|Crafting
+   Wikipedia: Going Medieval (page 82972669)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows
+      Genre: City-building, Colony management
+      Modes: Single-player
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2026
+      Metacritic: 76
+
+3. Little Kingdom RTS
+   App ID: 3758270 | Score: 37.4725
+   Release date: 18 Jun, 2025 | Price: 1,24 | Reviews: positive
+   Publishers: Andgo Games | Developers: MyDreamForever
+   Genres: Action|Indie|Simulation|Strategy
+   Tags: Strategy|Tower Defense|Base Building|RTS|Pixel Graphics|Simulation|Medieval|Resource Management|Real Time Tactics|War|Action RTS|Top-Down|Colorful|Management|Building|Action|PvE|2D|Combat|Fantasy
+
+4. Empires: Dawn of the Modern World
+   App ID: not in Steam data | Score: 28.8979
+   Genres: Real-time strategy
+   Wikipedia: Empires: Dawn of the Modern World (page 1569045)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Rick Goodman; Jon Alenson; Richard Bishop
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows
+      Genre: Real-time strategy
+      Modes: Single-player, multiplayer
+      Engine: Titan
+      Series: Empire Earth
+      Composer: Scott Morgan; Guy Whitmore
+      Release year: 2003
+      Metacritic: 81
+
+5. Dominus
+   App ID: not in Steam data | Score: 27.3447
+   Genres: Real-time strategy
+   Wikipedia: Dominus (page 18495956)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: MS-DOS
+      Genre: Real-time strategy
+      Modes: ** Not Provided! **
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 1994
+      Metacritic: ** Not Provided! **
+
+6. Stronghold
+   App ID: not in Steam data | Score: 26.9090
+   Genres: Real-time strategy
+   Wikipedia: Stronghold (page 1801805)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Simon Bradbury
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: Casimir C. Windsor
+      Platforms: Windows, Mac OS X
+      Genre: Real-time strategy
+      Modes: Single-player, multiplayer
+      Engine: ** Not Provided! **
+      Series: Stronghold
+      Composer: Robert L. Euvino
+      Release year: 2001
+      Metacritic: 81
+
+7. Empire Earth III
+   App ID: not in Steam data | Score: 26.8918
+   Genres: Real-time strategy
+   Wikipedia: Empire Earth III (page 9591072)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Matthew Nordhaus
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Microsoft Windows
+      Genre: Real-time strategy
+      Modes: Single-player, multiplayer
+      Engine: Gamebryo
+      Series: Empire Earth
+      Composer: Michael Gordon Shapiro
+      Release year: 2007
+      Metacritic: ** Not Provided! **
+
+8. Tzar: The Burden of the Crown
+   App ID: not in Steam data | Score: 24.3688
+   Genres: Real-time strategy
+   Wikipedia: Tzar: The Burden of the Crown (page 6719779)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Vesselin Handjiev
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows
+      Genre: Real-time strategy
+      Modes: Single-player multiplayer
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2000
+      Metacritic: ** Not Provided! **
+
+9. Warcraft: Orcs &amp; Humans
+   App ID: not in Steam data | Score: 24.3070
+   Genres: Real-time strategy
+   Wikipedia: Warcraft: Orcs &amp; Humans (page 67461)
+      Director: Patrick Wyatt
+      Producer: Bill Roper; Patrick Wyatt
+      Designer: ** Not Provided! **
+      Programmer: Bob Fitch; Jesse McReynolds; Michael Morhaime; Patrick Wyatt
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: MS-DOS, Classic Mac OS
+      Genre: Real-time strategy
+      Modes: Single-player, multiplayer
+      Engine: ** Not Provided! **
+      Series: Warcraft
+      Composer: Gregory Alper
+      Release year: 1994
+      Metacritic: ** Not Provided! **
+
+10. Warrior Kings: Battles
+   App ID: not in Steam data | Score: 23.9340
+   Genres: Real-time strategy
+   Wikipedia: Warrior Kings: Battles (page 18475652)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Microsoft Windows
+      Genre: Real-time strategy
+      Modes: Single-player, multiplayer
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2003
+      Metacritic: ** Not Provided! **
+
+============================================================
+
+Query: "first person" psychological horror -multiplayer
+Lucene query: +(+((title:"first person")^5.0 (title_wiki:"first person")^4.0 (tags:"first person")^2.0 (genres:"first person")^2.0 (genre:"first person")^2.0 (series:"first person")^2.0 (short_description:"first person")^1.5 (developers:"first person")^1.0 (publishers:"first person")^1.0 (reviews:"first person")^1.0 (release_date:"first person")^1.0 (price_text:"first person")^1.0 (minimum_requirements:"first person")^1.0 (director:"first person")^1.0 (producer:"first person")^1.0 (designer:"first person")^1.0 (programmer:"first person")^1.0 (artist:"first person")^1.0 (writer:"first person")^1.0 (composer:"first person")^1.0 (platforms:"first person")^1.0 (modes:"first person")^1.0 (engine:"first person")^1.0 (gameplay:"first person")^1.0 (categories:"first person")^1.0 (more_like_this:"first person")^0.5) +((title:psychological)^5.0 (title_wiki:psychological)^4.0 (tags:psychological)^2.0 (genres:psychological)^2.0 (genre:psychological)^2.0 (series:psychological)^2.0 (short_description:psychological)^1.5 (developers:psychological)^1.0 (publishers:psychological)^1.0 (reviews:psychological)^1.0 (release_date:psychological)^1.0 (price_text:psychological)^1.0 (minimum_requirements:psychological)^1.0 (director:psychological)^1.0 (producer:psychological)^1.0 (designer:psychological)^1.0 (programmer:psychological)^1.0 (artist:psychological)^1.0 (writer:psychological)^1.0 (composer:psychological)^1.0 (platforms:psychological)^1.0 (modes:psychological)^1.0 (engine:psychological)^1.0 (gameplay:psychological)^1.0 (categories:psychological)^1.0 (more_like_this:psychological)^0.5) +((title:horror)^5.0 (title_wiki:horror)^4.0 (tags:horror)^2.0 (genres:horror)^2.0 (genre:horror)^2.0 (series:horror)^2.0 (short_description:horror)^1.5 (developers:horror)^1.0 (publishers:horror)^1.0 (reviews:horror)^1.0 (release_date:horror)^1.0 (price_text:horror)^1.0 (minimum_requirements:horror)^1.0 (director:horror)^1.0 (producer:horror)^1.0 (designer:horror)^1.0 (programmer:horror)^1.0 (artist:horror)^1.0 (writer:horror)^1.0 (composer:horror)^1.0 (platforms:horror)^1.0 (modes:horror)^1.0 (engine:horror)^1.0 (gameplay:horror)^1.0 (categories:horror)^1.0 (more_like_this:horror)^0.5) -((title:multiplayer)^5.0 (title_wiki:multiplayer)^4.0 (tags:multiplayer)^2.0 (genres:multiplayer)^2.0 (genre:multiplayer)^2.0 (series:multiplayer)^2.0 (short_description:multiplayer)^1.5 (developers:multiplayer)^1.0 (publishers:multiplayer)^1.0 (reviews:multiplayer)^1.0 (release_date:multiplayer)^1.0 (price_text:multiplayer)^1.0 (minimum_requirements:multiplayer)^1.0 (director:multiplayer)^1.0 (producer:multiplayer)^1.0 (designer:multiplayer)^1.0 (programmer:multiplayer)^1.0 (artist:multiplayer)^1.0 (writer:multiplayer)^1.0 (composer:multiplayer)^1.0 (platforms:multiplayer)^1.0 (modes:multiplayer)^1.0 (engine:multiplayer)^1.0 (gameplay:multiplayer)^1.0 (categories:multiplayer)^1.0 (more_like_this:multiplayer)^0.5))
+Input: steam_wiki_joined.tsv | Operator: AND | Top: 10 | Year: - | Min metacritic: - | Max price: -
+------------------------------------------------------------
+1. Unsorted Horror
+   App ID: 2433730 | Score: 35.9747
+   Release date: 1 Aug, 2023 | Price: 0,00 | Reviews: positive
+   Publishers: Mike Klubnika | Developers: Mike Klubnika
+   Genres: Simulation
+   Tags: Psychological Horror|Atmospheric|Simulation|First-Person|Action|Puzzle|Dystopian |Dark|Survival|Sci-fi|Interactive Fiction|3D|Exploration|Emotional|Futuristic|Old School|Psychological|Retro|Thriller|Horror
+
+2. MOLE
+   App ID: 4064510 | Score: 32.2226
+   Release date: 15 Jun, 2026 | Price: 9,36 | Reviews: positive
+   Publishers: Oro Interactive | Developers: Off Black Creations
+   Genres: Adventure|Indie|Simulation
+   Tags: Simulation|Horror|Adventure|Psychological Horror|Puzzle|Retro|Atmospheric|First-Person|Exploration|1980s|Psychedelic|Action-Adventure|Dystopian |Stylized|Emotional|Dark|Driving|Philosophical|Surreal|3D
+   Wikipedia: Mole (page 83668917)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Steam
+      Genre: Psychological horror
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2026
+      Metacritic: ** Not Provided! **
+
+3. Someday You'll Return
+   App ID: not in Steam data | Score: 31.8252
+   Genres: Psychological horror
+   Wikipedia: Someday You'll Return (page 57907584)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Jan Kavan; Lukáš Medek
+      Programmer: Jan Kavan
+      Artist: Lukáš Medek
+      Writer: Jan Kavan
+      Platforms: Windows; PlayStation 4; PlayStation 5
+      Genre: Psychological horror
+      Modes: Single-player
+      Engine: Unreal Engine 4
+      Series: ** Not Provided! **
+      Composer: Jan Kavan
+      Release year: 2020
+      Metacritic: 66
+
+4. Observer
+   App ID: not in Steam data | Score: 31.8119
+   Genres: Psychological horror
+   Wikipedia: Observer (page 50842806)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Wojciech Piejko
+      Programmer: Mariusz Szaflik
+      Artist: Mateusz Lenart
+      Writer: Andrzej Mądrzak
+      Platforms: Microsoft Windows; PlayStation 4; Xbox One; Linux; macOS; Nintendo Switch; Amazon Luna; PlayStation 5; Xbox Series X/S; Nintendo Switch 2
+      Genre: Psychological horror
+      Modes: Single-player
+      Engine: Unreal Engine 4
+      Series: ** Not Provided! **
+      Composer: Arkadiusz Reikowski
+      Release year: 2017
+      Metacritic: 78
+
+5. Dead Take
+   App ID: 3352690 | Score: 31.8052
+   Release date: 31 Jul, 2025 | Price: 9,09 | Reviews: positive
+   Publishers: Pocketpair Publishing | Developers: Surgent Studios
+   Genres: Adventure|Indie
+   Tags: Horror|Atmospheric|Story Rich|Psychological Horror|Puzzle|FMV|Walking Simulator|Singleplayer|Survival Horror|Indie|Adventure|Psychological|Dark|Surreal|First-Person|Thriller|Mystery|Narrative|Exploration|Dark Humor
+   Wikipedia: Dead Take (page 81166884)
+      Director: Abubakar Salim
+      Producer: Zoe Brown
+      Designer: ** Not Provided! **
+      Programmer: Geraldo Nascimento
+      Artist: Ackeem Durrant
+      Writer: Dana Thompson; Dominic Hodge
+      Platforms: ** Not Provided! **
+      Genre: Adventure
+      Modes: Single-player
+      Engine: Unreal Engine 5
+      Series: ** Not Provided! **
+      Composer: Ross Tregenza
+      Release year: 2025
+      Metacritic: 76
+
+6. Madison
+   App ID: not in Steam data | Score: 31.5751
+   Genres: Psychological horror
+   Wikipedia: Madison (page 71380472)
+      Director: Alexis Di Stefano
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows; PlayStation 4; PlayStation 5; Xbox Series X/S; Nintendo Switch
+      Genre: Psychological horror
+      Modes: Single-player
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: Ramiro Touron
+      Release year: 2022
+      Metacritic: 72
+
+7. Dark Fall: Lost Souls
+   App ID: not in Steam data | Score: 31.3201
+   Genres: First-person adventure, psychological horror
+   Wikipedia: Dark Fall: Lost Souls (page 25091796)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Jonathan Boakes
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: Jonathan Boakes
+      Platforms: Microsoft Windows
+      Genre: First-person adventure, psychological horror
+      Modes: Single-player
+      Engine: Wintermute Engine
+      Series: ** Not Provided! **
+      Composer: Jonathan Boakes; Ben Gammons
+      Release year: 2009
+      Metacritic: 75
+
+8. Dark Fall II: Lights Out
+   App ID: not in Steam data | Score: 31.2029
+   Genres: First-person adventure, psychological horror
+   Wikipedia: Dark Fall II: Lights Out (page 4472127)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Jonathan Boakes
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: Jonathan Boakes
+      Platforms: Microsoft Windows
+      Genre: First-person adventure, psychological horror
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: Jonathan Boakes
+      Release year: 2004
+      Metacritic: 66
+
+9. The Dark Eye
+   App ID: not in Steam data | Score: 28.9682
+   Genres: First-person adventure, psychological horror
+   Wikipedia: The Dark Eye (page 4586517)
+      Director: Russell Lees
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: Rebekah Behrendt
+      Writer: Russell Lees
+      Platforms: Windows, Mac OS
+      Genre: First-person adventure, psychological horror
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: Thomas Dolby; Chuck Mitchell; Blake Leyh
+      Release year: 1995
+      Metacritic: ** Not Provided! **
+
+10. Sad Satan
+   App ID: not in Steam data | Score: 28.4822
+   Genres: Horror, psychological horror, surrealism, postmodernism
+   Wikipedia: Sad Satan (page 48624025)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Microsoft Windows
+      Genre: Horror, psychological horror, surrealism, postmodernism
+      Modes: Single-player, first-person
+      Engine: Terror
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2015
+      Metacritic: ** Not Provided! **
+
+============================================================
+
+Query: (roguelike OR roguelite) (deckbuilder OR deckbuilding) -multiplayer
+Lucene query: +(+(((title:roguelike)^5.0 (title_wiki:roguelike)^4.0 (tags:roguelike)^2.0 (genres:roguelike)^2.0 (genre:roguelike)^2.0 (series:roguelike)^2.0 (short_description:roguelike)^1.5 (developers:roguelike)^1.0 (publishers:roguelike)^1.0 (reviews:roguelike)^1.0 (release_date:roguelike)^1.0 (price_text:roguelike)^1.0 (minimum_requirements:roguelike)^1.0 (director:roguelike)^1.0 (producer:roguelike)^1.0 (designer:roguelike)^1.0 (programmer:roguelike)^1.0 (artist:roguelike)^1.0 (writer:roguelike)^1.0 (composer:roguelike)^1.0 (platforms:roguelike)^1.0 (modes:roguelike)^1.0 (engine:roguelike)^1.0 (gameplay:roguelike)^1.0 (categories:roguelike)^1.0 (more_like_this:roguelike)^0.5) ((title:roguelite)^5.0 (title_wiki:roguelite)^4.0 (tags:roguelite)^2.0 (genres:roguelite)^2.0 (genre:roguelite)^2.0 (series:roguelite)^2.0 (short_description:roguelite)^1.5 (developers:roguelite)^1.0 (publishers:roguelite)^1.0 (reviews:roguelite)^1.0 (release_date:roguelite)^1.0 (price_text:roguelite)^1.0 (minimum_requirements:roguelite)^1.0 (director:roguelite)^1.0 (producer:roguelite)^1.0 (designer:roguelite)^1.0 (programmer:roguelite)^1.0 (artist:roguelite)^1.0 (writer:roguelite)^1.0 (composer:roguelite)^1.0 (platforms:roguelite)^1.0 (modes:roguelite)^1.0 (engine:roguelite)^1.0 (gameplay:roguelite)^1.0 (categories:roguelite)^1.0 (more_like_this:roguelite)^0.5)) +(((title:deckbuilder)^5.0 (title_wiki:deckbuilder)^4.0 (tags:deckbuilder)^2.0 (genres:deckbuilder)^2.0 (genre:deckbuilder)^2.0 (series:deckbuilder)^2.0 (short_description:deckbuilder)^1.5 (developers:deckbuilder)^1.0 (publishers:deckbuilder)^1.0 (reviews:deckbuilder)^1.0 (release_date:deckbuilder)^1.0 (price_text:deckbuilder)^1.0 (minimum_requirements:deckbuilder)^1.0 (director:deckbuilder)^1.0 (producer:deckbuilder)^1.0 (designer:deckbuilder)^1.0 (programmer:deckbuilder)^1.0 (artist:deckbuilder)^1.0 (writer:deckbuilder)^1.0 (composer:deckbuilder)^1.0 (platforms:deckbuilder)^1.0 (modes:deckbuilder)^1.0 (engine:deckbuilder)^1.0 (gameplay:deckbuilder)^1.0 (categories:deckbuilder)^1.0 (more_like_this:deckbuilder)^0.5) ((title:deckbuilding)^5.0 (title_wiki:deckbuilding)^4.0 (tags:deckbuilding)^2.0 (genres:deckbuilding)^2.0 (genre:deckbuilding)^2.0 (series:deckbuilding)^2.0 (short_description:deckbuilding)^1.5 (developers:deckbuilding)^1.0 (publishers:deckbuilding)^1.0 (reviews:deckbuilding)^1.0 (release_date:deckbuilding)^1.0 (price_text:deckbuilding)^1.0 (minimum_requirements:deckbuilding)^1.0 (director:deckbuilding)^1.0 (producer:deckbuilding)^1.0 (designer:deckbuilding)^1.0 (programmer:deckbuilding)^1.0 (artist:deckbuilding)^1.0 (writer:deckbuilding)^1.0 (composer:deckbuilding)^1.0 (platforms:deckbuilding)^1.0 (modes:deckbuilding)^1.0 (engine:deckbuilding)^1.0 (gameplay:deckbuilding)^1.0 (categories:deckbuilding)^1.0 (more_like_this:deckbuilding)^0.5)) -((title:multiplayer)^5.0 (title_wiki:multiplayer)^4.0 (tags:multiplayer)^2.0 (genres:multiplayer)^2.0 (genre:multiplayer)^2.0 (series:multiplayer)^2.0 (short_description:multiplayer)^1.5 (developers:multiplayer)^1.0 (publishers:multiplayer)^1.0 (reviews:multiplayer)^1.0 (release_date:multiplayer)^1.0 (price_text:multiplayer)^1.0 (minimum_requirements:multiplayer)^1.0 (director:multiplayer)^1.0 (producer:multiplayer)^1.0 (designer:multiplayer)^1.0 (programmer:multiplayer)^1.0 (artist:multiplayer)^1.0 (writer:multiplayer)^1.0 (composer:multiplayer)^1.0 (platforms:multiplayer)^1.0 (modes:multiplayer)^1.0 (engine:multiplayer)^1.0 (gameplay:multiplayer)^1.0 (categories:multiplayer)^1.0 (more_like_this:multiplayer)^0.5))
+Input: steam_wiki_joined.tsv | Operator: AND | Top: 10 | Year: - | Min metacritic: - | Max price: -
+------------------------------------------------------------
+1. RACCOIN: Coin Pusher Roguelike
+   App ID: 3784030 | Score: 59.4222
+   Release date: 31 Mar, 2026 | Price: 9,59 | Reviews: positive
+   Publishers: Playstack | Developers: Doraccoon
+   Genres: Casual|Indie|Simulation|Strategy
+   Tags: Strategy|Roguelike|Deckbuilding|Roguelike Deckbuilder|Singleplayer|Casual|Turn-Based Strategy|Roguelite|Colorful|2D|Procedural Generation|Cute|Physics|Card Game|Relaxing|Arcade|Choices Matter|Gambling|Pixel Graphics|Funny
+   Wikipedia: Raccoin: Coin Pusher Roguelike (page 83632444)
+      Director: ** Not Provided! **
+      Producer: (ManKemono)
+      Designer: (JoshuaRabbit)
+      Programmer: ** Not Provided! **
+      Artist: (Wolong)
+      Writer: ** Not Provided! **
+      Platforms: Windows
+      Genre: Roguelike
+      Modes: Single-player
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2026
+      Metacritic: 82
+
+2. StarVaders
+   App ID: 2097570 | Score: 39.7627
+   Release date: 30 Apr, 2025 | Price: 14,00 | Reviews: positive
+   Publishers: Joystick Ventures|Beep Japan | Developers: Pengonauts
+   Genres: Adventure|Indie|Strategy
+   Tags: Roguelike Deckbuilder|Deckbuilding|Turn-Based Tactics|Roguelite|Difficult|Visual Novel|Card Game|Turn-Based Strategy|Roguelike|Board Game|Female Protagonist|Card Battler|Strategy|2D|Mechs|Retro|Cute|Turn-Based Combat|Anime|Colorful
+   Wikipedia: StarVaders (page 82578177)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Eddie Cai
+      Programmer: Hansen Liu
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: Windows, macOS
+      Genre: Roguelike deckbuilder
+      Modes: Single-player
+      Engine: ** Not Provided! **
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2025
+      Metacritic: 85
+
+3. Combolands: Roguelike Citybuilder
+   App ID: 4075620 | Score: 32.9195
+   Release date: 24 Aug, 2026 | Price: 8,20 | Reviews: positive
+   Publishers: Crux Games | Developers: Crux Games
+   Genres: Indie|Strategy
+   Tags: Strategy|Roguelike|City Builder|Roguelite|Roguelike Deckbuilder|Pixel Graphics|Deckbuilding|2D|Singleplayer|Card Game|Turn-Based|Card Battler|Turn-Based Strategy|Replay Value|Casual|Difficult|Procedural Generation|Management|Fantasy|Indie
+
+4. Shroom and Gloom
+   App ID: 3271280 | Score: 31.6247
+   Release date: 10 Sep, 2026 | Price: 14,99 | Reviews: positive
+   Publishers: Devolver Digital | Developers: Team Lazerbeam
+   Genres: Adventure|Indie|Early Access
+   Tags: Deckbuilding|Card Game|Hand-drawn|Turn-Based Combat|Roguelike|Atmospheric|Stylized|Dungeon Crawler|Surreal|Psychedelic|Dark Fantasy|Fantasy|Underground|Roguelite|Turn-Based Tactics|Tactical|RPG|Indie|Adventure|Early Access
+   Wikipedia: Shroom and Gloom (page 80055497)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: macOS; Windows
+      Genre: First-person shooter, roguelike, Double-deckbuilder
+      Modes: Single-player
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: ** Not Provided! **
+      Metacritic: ** Not Provided! **
+
+5. Sigilfarer: A Dice-Rolling Roguelite
+   App ID: 2436870 | Score: 29.1980
+   Release date: 14 Sep, 2026 | Price: 9,99 | Reviews: positive
+   Publishers: Anshar Publishing | Developers: Viabo Games
+   Genres: Adventure|Indie|RPG
+   Tags: Dice|Roguelike Deckbuilder|Roguelite|Singleplayer|Party-Based RPG|Turn-Based Combat|Hex Grid|Procedural Generation|Deckbuilding|Fantasy|Adventure|Turn-Based Tactics|Inventory Management|RPG|Roguelike|Exploration|Turn-Based Strategy|Action Roguelike|Character Customization|Magic
+
+6. Dice Tavern: Farkle Roguelike Demo
+   App ID: 4616220 | Score: 28.2937
+   Release date: 24 Apr, 2026 | Price:  | Reviews: positive
+   Publishers: HARRISONWORLD CO.,LTD | Developers: Cavi Studio
+   Genres: Strategy
+   Tags: Roguelike|Strategy|Roguelite|Gambling|Psychological|Deckbuilding|First-Person|Medieval|Turn-Based Tactics|Indie|Adventure|Turn-Based Strategy|Logic|Singleplayer|Minimalist|Simulation|RTS|3D Platformer|Retro|Dice
+
+7. Die in the Dungeon
+   App ID: 2026820 | Score: 28.2118
+   Release date: 1 May, 2026 | Price: 8,99 | Reviews: positive
+   Publishers: HypeTrain Digital|Sidekick Publishing | Developers: ATICO
+   Genres: Indie|RPG|Strategy
+   Tags: Roguelike|Strategy|Deckbuilding|Card Game|Roguelike Deckbuilder|Turn-Based Combat|Card Battler|Indie|Dungeon Crawler|Roguelite|2D|Difficult|Singleplayer|Replay Value|Fantasy|Pixel Graphics|Procedural Generation|Turn-Based Strategy|Turn-Based|Mouse Only
+   Wikipedia: Die in the Dungeon (page 83632372)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: ** Not Provided! **
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: macOS; Nintendo Switch; Windows
+      Genre: Roguelike
+      Modes: Single-player
+      Engine: Unity
+      Series: ** Not Provided! **
+      Composer: ** Not Provided! **
+      Release year: 2026
+      Metacritic: ** Not Provided! **
+
+8. Passant: A Chess Roguelike
+   App ID: 3353100 | Score: 27.6606
+   Release date: 11 Aug, 2025 | Price: 6,48 | Reviews: positive
+   Publishers: Marc Makes Games | Developers: Marc Makes Games
+   Genres: Casual|Indie|Strategy
+   Tags: Strategy|Chess|Casual|Roguelike|Turn-Based Strategy|Singleplayer|Roguelite|Board Game|Turn-Based Tactics|Logic|Indie|3D|Deckbuilding|Choices Matter|PvE|Tabletop
+
+9. Luck be a Landlord
+   App ID: 1404850 | Score: 27.2293
+   Release date: 6 Jan, 2023 | Price: 4,99 | Reviews: positive
+   Publishers: TrampolineTales | Developers: TrampolineTales
+   Genres: Indie|Simulation|Strategy
+   Tags: Roguelike Deckbuilder|Deckbuilding|Roguelite|Strategy|Procedural Generation|Pixel Graphics|Simulation|Roguelike|Capitalism|Resource Management|Casual|Auto Battler|Management|Singleplayer|Indie|2D|Retro|Villain Protagonist|Mouse Only|Early Access
+   Wikipedia: Luck Be a Landlord (page 74503388)
+      Director: ** Not Provided! **
+      Producer: ** Not Provided! **
+      Designer: Dan DiIorio
+      Programmer: ** Not Provided! **
+      Artist: ** Not Provided! **
+      Writer: ** Not Provided! **
+      Platforms: ** Not Provided! **
+      Genre: Roguelike deck-building
+      Modes: Single-player
+      Engine: Godot
+      Series: ** Not Provided! **
+      Composer: Vincent Colavita
+      Release year: 2022
+      Metacritic: ** Not Provided! **
+
+10. HYPERDROP: A Pachinko Roguelite Demo
+   App ID: 4976710 | Score: 25.7719
+   Release date: 17 Aug, 2026 | Price:  | Reviews: positive
+   Publishers: Devolver Digital | Developers: Dark Dark Goose
+   Genres: Casual|Simulation|Strategy
+   Tags: Casual|3D|Abstract|Arcade|Simulation|Colorful|Strategy|Deckbuilding|Electronic Music|Gambling|Incremental|Physics|Roguelite|Replay Value|Singleplayer|Stylized|Turn-Based
+
 ============================================================
 

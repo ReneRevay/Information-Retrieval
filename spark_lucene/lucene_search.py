@@ -33,7 +33,7 @@ BOOSTS = {
     "artist": 1.0, "writer": 1.0, "composer": 1.0,
     "platforms": 1.0, "modes": 1.0, "engine": 1.0,
     "gameplay": 1.0, "categories": 1.0,
-    "more_like_this": 0.2,   
+    "more_like_this": 0.5,   
 }
 
 WIKI_RESULT_FIELDS = [
@@ -91,14 +91,21 @@ def build_query(args, analyzer):
 def format_result(doc, rank, score) -> list:
     price = doc.get("price")
     price = f"{float(price):.2f}".replace(".", ",") if price is not None else ""  # Steam style: 7,77
-    lines = [
-        f"{rank}. {doc.get('title')}",
-        f"   App ID: {doc.get('app_id')} | Score: {score:.4f}",
-        f"   Release date: {doc.get('release_date') or ''} | Price: {price} | Reviews: {doc.get('reviews') or ''}",
-        f"   Publishers: {doc.get('publishers') or ''} | Developers: {doc.get('developers') or ''}",
-        f"   Genres: {doc.get('genres') or ''}",
-        f"   Tags: {doc.get('tags') or ''}",
-    ]
+    if doc.get("app_id"):
+        lines = [
+            f"{rank}. {doc.get('title')}",
+            f"   App ID: {doc.get('app_id')} | Score: {score:.4f}",
+            f"   Release date: {doc.get('release_date') or ''} | Price: {price} | Reviews: {doc.get('reviews') or ''}",
+            f"   Publishers: {doc.get('publishers') or ''} | Developers: {doc.get('developers') or ''}",
+            f"   Genres: {doc.get('genres') or ''}",
+            f"   Tags: {doc.get('tags') or ''}",
+        ]
+    else:   # game only on Wikipedia (full outer join)
+        lines = [
+            f"{rank}. {doc.get('title')}",
+            f"   App ID: not in Steam data | Score: {score:.4f}",
+            f"   Genres: {doc.get('genres') or ''}",
+        ]
     if doc.get("title_wiki"):
         lines.append(f"   Wikipedia: {doc.get('title_wiki')} (page {doc.get('page_id')})")
         lines.extend(f"      {label}: {doc.get(field) or NOT_PROVIDED}" for label, field in WIKI_RESULT_FIELDS)
